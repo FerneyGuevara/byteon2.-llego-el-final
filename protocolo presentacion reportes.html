@@ -2388,14 +2388,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
         <button data-section="tipos">Tipos de protocolos</button>
         <button data-section="informatica">Elementos y estructura</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
+        <button data-section="complementarios">Documentos Complementarios</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2428,7 +2427,6 @@
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial y documento del Reto 2</button>
             <button data-goto="principal">ðŸ“˜ Material Principal - Protocolo para la presentaci&oacute;n de reportes
               (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 3 documentos de referencia en PDF</button>
             <button data-goto="tipos">📚 Tipos de protocolos — formato, contenido, audiencia y medio</button>
             <button data-goto="informatica">🧩 Elementos y estructura — ciclo de vida, elementos clave y estructura del
               protocolo</button>
@@ -2437,66 +2435,69 @@
             <button data-goto="juego">🎮 Juego — clasifica 12 casos de protocolos de reportes</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — la auditoría de reportes</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — esquema conceptual del protocolo de reportes</button>
+            <button data-goto="complementarios">📂 Documentos Complementarios — documento técnico, presentación institucional y material de apoyo</button>
             <button data-goto="aduana">🛃 Aduana — Sistema central de entrega y acumulación de NEXs</button>
           </div>
         </div>
       </div>
 
-      <!-- Cuadros de Documentos con Previsualización -->
-      <div class="intro-preview-grid">
-        <!-- Cuadro Izquierdo: Protocolo para la presentación de reportes_ informe de investigación.html -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">📑</div>
-            <div class="card-info">
-              <span class="tag">DOCUMENTO TÉCNICO DE INVESTIGACIÓN</span>
-              <h3>Protocolo para la presentación de reportes: informe de investigación</h3>
-              <p>Estructura, tipos, características, normas técnicas y directrices para la presentación estandarizada de
-                reportes en la gestión de talento humano.</p>
-            </div>
-          </div>
-          <div class="doc-actions-bar">
-            <a href="Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html"
-              target="_blank" class="doc-btn doc-btn-primary">Abrir documento ↗</a>
-            <a href="Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html"
-              download="Protocolo para la presentación de reportes_ informe de investigación.html"
-              class="doc-btn doc-btn-secondary">Descargar ⬇</a>
-            <button type="button"
-              onclick="printExternalDoc('Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html', 'frameIntroHtml')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="frameIntroHtml"
-              src="Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html"
-              class="doc-preview-frame"
-              title="Previsualización: Protocolo para la presentación de reportes - informe de investigación"></iframe>
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:24px;">
+        <div class="mapamental-header">
+          <div>
+            <span class="tag">ESQUEMA CONCEPTUAL</span>
+            <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Protocolo para la presentación de reportes</h2>
+            <p style="color:var(--ink-soft);margin-bottom:0;">Estructura visual del concepto, los tipos de protocolo, sus
+              elementos clave y sus características.</p>
           </div>
         </div>
-
-        <!-- Cuadro Derecho: Protocolos_de_Datos_Byteon.pdf -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">📊</div>
-            <div class="card-info">
-              <span class="tag">PRESENTACIÓN INSTITUCIONAL PDF</span>
-              <h3>Protocolos de Datos Byteon</h3>
-              <p>Presentación técnica institucional sobre directrices, estructura y protocolos para la presentación de
-                reportes en el planeta Byteon.</p>
+        <div class="mm">
+          <div class="mm-root">PROTOCOLO PARA LA PRESENTACIÓN DE REPORTES<br><span
+              style="font-weight:400;font-size:.85rem;">Conjunto de directrices que dictan cómo se estructura, formatea,
+              distribuye y comunica un reporte</span></div>
+          <div class="mm-branches">
+            <div class="mm-b">
+              <h4>Tipos (4 ejes)</h4>
+              <ul>
+                <li>Según el formato</li>
+                <li>Según el contenido y estructura</li>
+                <li>Según la audiencia</li>
+                <li>Según el medio de distribución</li>
+              </ul>
+            </div>
+            <div class="mm-b">
+              <h4>Elementos clave</h4>
+              <ul>
+                <li>Directrices de formato</li>
+                <li>Estándares de estructura</li>
+                <li>Lenguaje y tono</li>
+                <li>Presentación visual</li>
+                <li>Distribución y entrega</li>
+                <li>Accesibilidad y metadatos</li>
+              </ul>
+            </div>
+            <div class="mm-b">
+              <h4>Características</h4>
+              <ul>
+                <li>Claridad y consistencia</li>
+                <li>Profesionalismo</li>
+                <li>Accesibilidad y usabilidad</li>
+                <li>Adaptabilidad</li>
+                <li>Documentación y actualización</li>
+              </ul>
+            </div>
+            <div class="mm-b">
+              <h4>Estructura y fases</h4>
+              <ul>
+                <li>Encabezado, objetivo, alcance</li>
+                <li>Base legal, glosario, responsabilidades</li>
+                <li>Paso a paso y anexos</li>
+                <li>Diagnóstico → normativa → diseño → aprobación → socialización</li>
+              </ul>
             </div>
           </div>
-          <div class="doc-actions-bar">
-            <a href="Protocolos_de_Datos_Byteon.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir presentación
-              ↗</a>
-            <a href="Protocolos_de_Datos_Byteon.pdf" download="Protocolos_de_Datos_Byteon.pdf"
-              class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
-            <button type="button" onclick="printExternalDoc('Protocolos_de_Datos_Byteon.pdf', 'frameIntroPdf')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="frameIntroPdf" src="Protocolos_de_Datos_Byteon.pdf#toolbar=1&navpanes=0"
-              class="doc-preview-frame" title="Previsualización: Protocolos de Datos Byteon"></iframe>
-          </div>
+          <div class="mm-root" style="background:var(--teal);font-size:.95rem;">Beneficios: interoperabilidad · reducción
+            de errores · profesionalismo y transparencia</div>
         </div>
       </div>
     </section>
@@ -2526,47 +2527,6 @@
               href="Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes.pdf" target="_blank">Haz clic aquí para
               abrirlo</a>.</p>
         </iframe>
-      </div>
-    </section>
-
-    <!-- MATERIAL DE APOYO -->
-    <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia sobre el concepto
-        de protocolo y su elaboración en Talento Humano.</p>
-      <img src="protocolo3.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
-        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../protocolo3.png';}">
-      <div class="material-grid">
-        <a href="700129595-QUE-ES-EL-PROTOCOLO-1.pdf" target="_blank" class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 01</span>
-            <h3>Material de Apoyo No 1</h3>
-            <p>Definición de protocolo — etimología, tipos de normas (familiar, social, internacional) y utilidad.</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-        <a href="Gu%C3%ADa_para_la_Estructuraci%C3%B3n_de_Protocolos_en_Talento_Humano.pdf" target="_blank"
-          class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 02</span>
-            <h3>Material de Apoyo No 2</h3>
-            <p>Guía para la estructuración de protocolos en Talento Humano — 5 fases y estructura obligatoria del
-              documento.</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-        <a href="Manual_de_Elaboraci%C3%B3n_de_Protocolos_en_RRHH.pdf" target="_blank" class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 03</span>
-            <h3>Material de Apoyo No 3</h3>
-            <p>Manual de elaboración de protocolos en RRHH — definición, fases, estructura y pautas para un buen
-              protocolo.</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
       </div>
     </section>
 
@@ -3039,63 +2999,114 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Protocolo para la presentación de reportes</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">Estructura visual del concepto, los tipos de protocolo, sus
-            elementos clave y sus características.</p>
-        </div>
-      </div>
-      <div class="mm">
-        <div class="mm-root">PROTOCOLO PARA LA PRESENTACIÓN DE REPORTES<br><span
-            style="font-weight:400;font-size:.85rem;">Conjunto de directrices que dictan cómo se estructura, formatea,
-            distribuye y comunica un reporte</span></div>
-        <div class="mm-branches">
-          <div class="mm-b">
-            <h4>Tipos (4 ejes)</h4>
-            <ul>
-              <li>Según el formato</li>
-              <li>Según el contenido y estructura</li>
-              <li>Según la audiencia</li>
-              <li>Según el medio de distribución</li>
-            </ul>
+    <!-- DOCUMENTOS COMPLEMENTARIOS -->
+    <section data-section="complementarios">
+      <img src="protocolo3.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
+        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../protocolo3.png';}">
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede al documento técnico de investigación, a la presentación
+        institucional y a los documentos de apoyo sobre el concepto de protocolo y su elaboración en Talento Humano.</p>
+      <div class="intro-preview-grid">
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📑</div>
+            <div class="card-info">
+              <span class="tag">DOCUMENTO TÉCNICO DE INVESTIGACIÓN</span>
+              <h3>Protocolo para la presentación de reportes: informe de investigación</h3>
+              <p>Estructura, tipos, características, normas técnicas y directrices para la presentación estandarizada de reportes en la gestión de talento humano.</p>
+            </div>
           </div>
-          <div class="mm-b">
-            <h4>Elementos clave</h4>
-            <ul>
-              <li>Directrices de formato</li>
-              <li>Estándares de estructura</li>
-              <li>Lenguaje y tono</li>
-              <li>Presentación visual</li>
-              <li>Distribución y entrega</li>
-              <li>Accesibilidad y metadatos</li>
-            </ul>
+          <div class="doc-actions-bar">
+            <a href="Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html" target="_blank" class="doc-btn doc-btn-primary">Abrir documento ↗</a>
+            <a href="Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html" download="Protocolo para la presentación de reportes_ informe de investigación.html" class="doc-btn doc-btn-secondary">Descargar ⬇</a>
+            <button type="button" onclick="printExternalDoc('Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html', 'frameIntroHtml')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
           </div>
-          <div class="mm-b">
-            <h4>Características</h4>
-            <ul>
-              <li>Claridad y consistencia</li>
-              <li>Profesionalismo</li>
-              <li>Accesibilidad y usabilidad</li>
-              <li>Adaptabilidad</li>
-              <li>Documentación y actualización</li>
-            </ul>
-          </div>
-          <div class="mm-b">
-            <h4>Estructura y fases</h4>
-            <ul>
-              <li>Encabezado, objetivo, alcance</li>
-              <li>Base legal, glosario, responsabilidades</li>
-              <li>Paso a paso y anexos</li>
-              <li>Diagnóstico → normativa → diseño → aprobación → socialización</li>
-            </ul>
+          <div class="doc-preview-container">
+            <iframe id="frameIntroHtml" src="Protocolo%20para%20la%20presentaci%C3%B3n%20de%20reportes_%20informe%20de%20investigaci%C3%B3n.html" class="doc-preview-frame"
+              title="Previsualización: Protocolo para la presentación de reportes - informe de investigación"></iframe>
           </div>
         </div>
-        <div class="mm-root" style="background:var(--teal);font-size:.95rem;">Beneficios: interoperabilidad · reducción
-          de errores · profesionalismo y transparencia</div>
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📊</div>
+            <div class="card-info">
+              <span class="tag">PRESENTACIÓN INSTITUCIONAL PDF</span>
+              <h3>Protocolos de Datos Byteon</h3>
+              <p>Presentación técnica institucional sobre directrices, estructura y protocolos para la presentación de reportes en el planeta Byteon.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Protocolos_de_Datos_Byteon.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir presentación ↗</a>
+            <a href="Protocolos_de_Datos_Byteon.pdf" download="Protocolos_de_Datos_Byteon.pdf" class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
+            <button type="button" onclick="printExternalDoc('Protocolos_de_Datos_Byteon.pdf', 'frameIntroPdf')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameIntroPdf" src="Protocolos_de_Datos_Byteon.pdf#toolbar=1&navpanes=0" class="doc-preview-frame"
+              title="Previsualización: Protocolos de Datos Byteon"></iframe>
+          </div>
+        </div>
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📄</div>
+            <div class="card-info">
+              <span class="tag">DOCUMENTO 01</span>
+              <h3>Material de Apoyo No 1</h3>
+              <p>Definición de protocolo — etimología, tipos de normas (familiar, social, internacional) y utilidad.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="700129595-QUE-ES-EL-PROTOCOLO-1.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir documento PDF ↗</a>
+            <a href="700129595-QUE-ES-EL-PROTOCOLO-1.pdf" download="700129595-QUE-ES-EL-PROTOCOLO-1.pdf" class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
+            <button type="button" onclick="printExternalDoc('700129595-QUE-ES-EL-PROTOCOLO-1.pdf', 'frameApoyo1')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameApoyo1" src="700129595-QUE-ES-EL-PROTOCOLO-1.pdf#toolbar=1&navpanes=0" class="doc-preview-frame"
+              title="Previsualización: Material de Apoyo No 1"></iframe>
+          </div>
+        </div>
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📄</div>
+            <div class="card-info">
+              <span class="tag">DOCUMENTO 02</span>
+              <h3>Material de Apoyo No 2</h3>
+              <p>Guía para la estructuración de protocolos en Talento Humano — 5 fases y estructura obligatoria del documento.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Gu%C3%ADa%20para%20la%20Estructuraci%C3%B3n%20de%20Protocolos%20en%20Talento%20Humano.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir documento PDF ↗</a>
+            <a href="Gu%C3%ADa%20para%20la%20Estructuraci%C3%B3n%20de%20Protocolos%20en%20Talento%20Humano.pdf" download="Guía para la Estructuración de Protocolos en Talento Humano.pdf" class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
+            <button type="button" onclick="printExternalDoc('Gu%C3%ADa%20para%20la%20Estructuraci%C3%B3n%20de%20Protocolos%20en%20Talento%20Humano.pdf', 'frameApoyo2')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameApoyo2" src="Gu%C3%ADa%20para%20la%20Estructuraci%C3%B3n%20de%20Protocolos%20en%20Talento%20Humano.pdf#toolbar=1&navpanes=0" class="doc-preview-frame"
+              title="Previsualización: Material de Apoyo No 2"></iframe>
+          </div>
+        </div>
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📄</div>
+            <div class="card-info">
+              <span class="tag">DOCUMENTO 03</span>
+              <h3>Material de Apoyo No 3</h3>
+              <p>Manual de elaboración de protocolos en RRHH — definición, fases, estructura y pautas para un buen protocolo.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Manual%20de%20Elaboraci%C3%B3n%20de%20Protocolos%20en%20RRHH.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir documento PDF ↗</a>
+            <a href="Manual%20de%20Elaboraci%C3%B3n%20de%20Protocolos%20en%20RRHH.pdf" download="Manual de Elaboración de Protocolos en RRHH.pdf" class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
+            <button type="button" onclick="printExternalDoc('Manual%20de%20Elaboraci%C3%B3n%20de%20Protocolos%20en%20RRHH.pdf', 'frameApoyo3')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameApoyo3" src="Manual%20de%20Elaboraci%C3%B3n%20de%20Protocolos%20en%20RRHH.pdf#toolbar=1&navpanes=0" class="doc-preview-frame"
+              title="Previsualización: Material de Apoyo No 3"></iframe>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -3270,12 +3281,12 @@
       { text: "Se establece que el reporte de Clima Laboral se presente como dashboard interactivo, con requisitos de accesibilidad web.", type: "formato", explain: "Define el formato digital (dashboard), su interactividad y su accesibilidad." },
       { text: "Se indica cómo diseñar las diapositivas y usar multimedia en una presentación de resultados.", type: "formato", explain: "El diseño de diapositivas corresponde al formato de presentación." },
       { text: "Se exige que todo reporte gerencial tenga resumen ejecutivo, objetivo, metodología, hallazgos y recomendaciones.", type: "contenido", explain: "Es la organización de las secciones del reporte: contenido y estructura." },
-      { text: "Se fija qué tipo de gráfico usar, cómo titular las tablas y cómo escribir sus leyendas.", type: "contenido", explain: "La inclusión de elementos visuales hace parte del contenido y la estructura." },
+      { text: "Se definen los elementos visuales que incluye el reporte, como el tipo de gráfico y sus leyendas.", type: "contenido", explain: "La inclusión de elementos visuales hace parte del contenido y la estructura." },
       { text: "Se determina cómo citar y referenciar las fuentes dentro del informe.", type: "contenido", explain: "La citación y referenciación de fuentes se regula en el eje de contenido y estructura." },
       { text: "El reporte de enfermedades laborales (SST) para el Ministerio de Trabajo exige mayor formalidad que el resumen para supervisores.", type: "audiencia", explain: "Cambia según quién recibe el reporte: un destinatario externo, como el Ministerio, exige un protocolo más estricto." },
       { text: "Un reporte interno debe ser conciso y relevante para que los jefes tomen decisiones.", type: "audiencia", explain: "La concisión para decisiones internas es una regla propia de la audiencia interna." },
       { text: "Un informe de sostenibilidad debe ser claro y accesible para un público amplio.", type: "audiencia", explain: "Los reportes públicos priorizan la claridad y accesibilidad para muchos lectores." },
-      { text: "Se especifican los plazos y pasos para enviar el reporte por correo electrónico a la gerencia.", type: "medio", explain: "Regula el canal (correo), el plazo y el destinatario: medio de distribución." },
+      { text: "Se especifican los plazos y el canal para enviar el reporte por correo electrónico a la gerencia.", type: "medio", explain: "Regula el canal (correo), el plazo y el destinatario: medio de distribución." },
       { text: "Se regula la publicación del reporte en la intranet y en plataformas digitales de la empresa.", type: "medio", explain: "La publicación en intranet o plataformas es un medio de distribución." },
       { text: "Se define cómo se hace la entrega física del reporte y cómo se realiza su presentación oral.", type: "medio", explain: "Entrega física y presentación oral son medios de distribución." }
     ];
@@ -3372,51 +3383,51 @@
       general: {
         max: 12, qs: [
           {
-            t: 'mc', topic: 'Definición de protocolo', title: 'Definición', q: '¿Cuál definición describe mejor un protocolo en el área de Talento Humano?', a: 0,
-            opts: ['Un documento normativo e instructivo que estandariza, paso a paso, cómo ejecutar un proceso o actuar ante una situación específica.', 'Un conjunto de normas de etiqueta para ceremonias y actos oficiales.', 'Una carta informal de recomendaciones que cada jefe aplica según su criterio.', 'Un informe anual con los resultados financieros de la empresa.'],
-            why: 'En Talento Humano elimina la improvisación, asegura trato equitativo y cumplimiento de la ley laboral.'
+            t: 'mc', topic: 'Definición de protocolo', title: 'Definición', q: '¿Cuál definición describe mejor un protocolo organizacional en el área de Talento Humano?', a: 0,
+            opts: ['Un documento normativo que estandariza un proceso mediante una estructura documental definida.', 'Un conjunto de normas de etiqueta que regula el trato en ceremonias y actos formales.', 'Una carta informal de recomendaciones que cada jefe aplica según su criterio.', 'Un informe anual con los resultados financieros de la empresa.'],
+            why: 'El protocolo organizacional de Talento Humano es un documento normativo que estandariza un proceso; el protocolo social es el que regula ceremonias y actos formales.'
           },
           {
             t: 'tf', topic: 'Pautas de un buen protocolo', title: 'Falso o verdadero', q: 'Marca si cada afirmación sobre las pautas de un buen protocolo es verdadera o falsa.', items: [
-              { s: 'Un buen protocolo usa lenguaje imperativo, por ejemplo “el analista enviará el informe”, y evita sugerencias ambiguas.', a: true, why: 'Las instrucciones deben ser mandatorias y no dejar margen a interpretaciones.' },
-              { s: 'Mientras más extenso sea un protocolo (30 páginas o más), más útil y profesional resulta.', a: false, why: 'Esa “obesidad documental” hace que nadie lo lea; debe ser conciso, con listas, viñetas y tablas.' },
-              { s: 'Todo paso crítico debe generar un registro, porque sin registro no hay prueba de que el protocolo se cumplió.', a: true, why: 'Es la orientación a la evidencia o trazabilidad.' }]
+              { s: 'Un buen protocolo usa lenguaje imperativo y claro, por ejemplo “el analista enviará el informe”.', a: true, why: 'Es una de las pautas de oro: lenguaje imperativo y claro.' },
+              { s: 'Mientras más extenso sea un protocolo y menos use listas, viñetas y tablas, más profesional resulta.', a: false, why: 'Se debe evitar la obesidad documental: se usan listas, viñetas y tablas.' },
+              { s: 'Todo paso crítico de un protocolo deja un registro.', a: true, why: 'Es la pauta de orientación a la evidencia.' }]
           },
           {
             t: 'dd', topic: 'Estructura del documento', title: 'Une la sección con su descripción', q: 'En cada lista desplegable elige la sección del protocolo que corresponde a la descripción.',
-            opts: ['Objetivo', 'Alcance', 'Marco normativo / Base legal', 'Glosario / Definiciones', 'Anexos y formatos'], items: [
-              { s: 'Delimita a qué áreas, sedes o tipos de contrato aplica y a quiénes excluye: {}', a: 'Alcance', why: 'El alcance define a quiénes aplica y a quiénes excluye.' },
-              { s: 'Leyes, decretos y políticas internas que respaldan los procedimientos: {}', a: 'Marco normativo / Base legal', why: 'La base legal fundamenta el protocolo, por ejemplo el Código Sustantivo del Trabajo.' },
-              { s: 'Aclara términos técnicos o siglas como EPS, ARL o KPI: {}', a: 'Glosario / Definiciones', why: 'El glosario permite que cualquier empleado entienda el documento.' }]
+            opts: ['Objetivo', 'Alcance', 'Marco normativo', 'Glosario', 'Anexos y formatos'], items: [
+              { s: 'A quiénes aplica el protocolo y a quiénes excluye: {}', a: 'Alcance', why: 'El alcance define a quiénes aplica y a quiénes excluye.' },
+              { s: 'Leyes, decretos y políticas que respaldan el protocolo: {}', a: 'Marco normativo', why: 'El marco normativo reúne las leyes, decretos y políticas que lo respaldan, por ejemplo el Código Sustantivo del Trabajo.' },
+              { s: 'Términos técnicos o siglas, como EPS, ARL o KPI: {}', a: 'Glosario', why: 'El glosario reúne los términos técnicos o siglas del protocolo.' }]
           },
           {
             t: 'drag', topic: 'Fases de creación', title: 'Ordena las fases de creación', q: 'Arrastra las tarjetas (o toca una tarjeta y luego el espacio) para ubicar las 5 fases en el orden correcto.', items: [
-              'Diagnóstico e identificación de la necesidad', 'Revisión normativa', 'Diseño y redacción', 'Validación y aprobación', 'Socialización e implementación']
+              'Diagnóstico e identificación', 'Revisión normativa', 'Diseño y redacción', 'Validación y aprobación', 'Socialización e implementación']
           }
         ]
       },
       tecnico: {
         max: 12, qs: [
           {
-            t: 'mc', topic: 'Protocolo de presentación', title: 'Enfoque del protocolo', q: '¿En qué se centra un protocolo de presentación de reportes, a diferencia de las normas técnicas de elaboración de informes?', a: 1,
-            opts: ['En calcular y validar los datos de origen.', 'En el cómo se estructura, formatea, distribuye y comunica la información una vez elaborada.', 'En definir la metodología estadística del análisis.', 'En reemplazar el criterio profesional de quien analiza los datos.'],
-            why: 'Los protocolos de presentación se centran en el cómo se presenta la información una vez elaborada.'
+            t: 'mc', topic: 'Protocolo de presentación', title: 'Enfoque del protocolo', q: '¿Qué es un protocolo de presentación de reportes?', a: 1,
+            opts: ['Un reglamento de etiqueta que regula el trato en ceremonias y actos formales.', 'Un conjunto de directrices que dictan cómo se estructura, formatea, distribuye y comunica la información de un reporte.', 'Una carta informal de recomendaciones que cada analista aplica según su criterio.', 'Un informe anual con los resultados financieros de la empresa.'],
+            why: 'Es un conjunto de directrices que dictan cómo se estructura, formatea, distribuye y comunica la información de un reporte.'
           },
           {
-            t: 'mc', topic: 'Aplicación del protocolo', title: 'Caso: rotación de personal', q: 'Un analista escribe: “Tuvimos mucha rotación, se fueron 5 de ventas y 2 de bodega. Adjunto Excel”. ¿Qué exige el protocolo?', a: 2,
-            opts: ['Enviar el mismo Excel por WhatsApp para que llegue más rápido.', 'Agregar más adjetivos para que se entienda la gravedad.', 'Generar un reporte con resumen ejecutivo, tabla del índice de rotación y gráfico comparativo, y enviarlo en PDF protegido.', 'Mantener el correo y esperar que gerencia pregunte los detalles.'],
-            why: 'El ejemplo con protocolo incluye resumen ejecutivo, índice de rotación (retiros / promedio de empleados), gráfico comparativo y PDF con contraseña.'
+            t: 'mc', topic: 'Aplicación del protocolo', title: 'Caso: rotación de personal', q: 'Un analista escribe: “Hubo mucha rotación este mes” y envía un Excel por correo. ¿Qué exige el protocolo?', a: 2,
+            opts: ['Enviar el mismo Excel por WhatsApp para que llegue más rápido.', 'Agregar más adjetivos para que se entienda la gravedad.', 'Reemplazar el adjetivo por un dato (“la rotación incrementó un 15%”), incluir resumen ejecutivo y enviar un PDF protegido con contraseña.', 'Mantener el correo y esperar que gerencia pregunte los detalles.'],
+            why: 'Se eliminan los adjetivos subjetivos, se incluye un resumen ejecutivo y el reporte se entrega en PDF protegido con contraseña.'
           },
           {
             t: 'mc', topic: 'Formato y audiencia', title: 'Caso: reporte al Ministerio', q: 'El reporte de enfermedades laborales (SST) para el Ministerio de Trabajo debe seguir…', a: 3,
             opts: ['El mismo resumen informal que se entrega a los supervisores.', 'Un formato libre, decidido por cada analista.', 'Solo un mensaje de texto con las cifras principales.', 'Un protocolo externo estricto, distinto al resumen interno.'],
-            why: 'Según la audiencia, un reporte externo obedece a un protocolo más formal y estricto.'
+            why: 'Según la audiencia, los reportes externos (auditores, Ministerio de Trabajo) exigen mayor formalidad: un protocolo externo estricto.'
           },
           {
             t: 'tf', topic: 'Lenguaje, visuales y metadatos', title: 'Falso o verdadero', q: 'Marca si cada afirmación es verdadera o falsa.', items: [
               { s: 'Los gráficos de pastel se limitan a máximo 4 categorías; con más categorías se exige un gráfico de barras.', a: true, why: 'Es una de las normas de presentación visual.' },
               { s: 'Es correcto escribir “hubo mucha rotación”, porque el lector entiende la idea.', a: false, why: 'Se eliminan los adjetivos subjetivos: “la rotación incrementó un 15%”.' },
-              { s: 'Los metadatos incluyen autor, fecha de extracción de los datos, sistema fuente y nivel de confidencialidad.', a: true, why: 'Aseguran la trazabilidad del reporte.' }]
+              { s: 'Los metadatos incluyen autor, fecha de extracción de los datos, sistema fuente y nivel de confidencialidad.', a: true, why: 'Son los metadatos que establece el protocolo: autor, fecha de extracción, sistema fuente y nivel de confidencialidad.' }]
           },
           {
             t: 'dd', topic: 'Directrices de formato y estructura', title: 'Completa la regla', q: 'Elige el valor correcto para cada regla del protocolo.', items: [

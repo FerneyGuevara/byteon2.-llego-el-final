@@ -2748,14 +2748,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="documentos">Documentos Complementarios</button>
         <button data-section="informes">Informes (NTC 3588)</button>
         <button data-section="gtcapa">GTC 185 y APA</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: ¿qué norma es?</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2767,8 +2766,8 @@
     <section data-section="introduccion" class="active">
       <div class="intro-grid">
         <div class="card-basic">
-          <img src="norma1.png" alt="&iquest;Por qu&eacute; importan las normas t&eacute;cnicas de los informes?"
-            class="card-intro-img" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../norma1.png';}">
+          <img src="norma2.png" alt="&iquest;Por qu&eacute; importan las normas t&eacute;cnicas de los informes?"
+            class="card-intro-img" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../norma2.png';}">
           <h2 style="font-size:1.4rem;margin-bottom:10px;">¿Por qué importan las normas técnicas de los informes?</h2>
           <p>En cualquier área de talento humano —selección, nómina, clima organizacional, seguridad y salud en el
             trabajo— la información pierde su valor si no se puede transmitir con claridad. La normalización no busca
@@ -2789,72 +2788,73 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial para consultas</button>
             <button data-goto="principal">&#128214; Material Principal - Normas T&eacute;cnicas (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 4 documentos de referencia en PDF</button>
+            <button data-goto="documentos">📂 Documentos Complementarios — documento técnico, presentación y material de apoyo</button>
             <button data-goto="informes">📑 Informes (NTC 3588) — resumen ejecutivo, corto y extenso</button>
             <button data-goto="gtcapa">🗂️ GTC 185 y APA — documentos, citas, referencias y buenas prácticas</button>
             <button data-goto="evaluador">🧭 Evaluador — preguntas para medir tu dominio de las normas</button>
             <button data-goto="juego">🎮 Juego — ¿NTC 3588, GTC 185 o APA? Clasifica 12 situaciones</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — la comisión auditora de informes</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — esquema conceptual de las normas</button>
             <button data-goto="aduana">🛃 Aduana — Sistema central de entrega y acumulación de NEXs</button>
           </div>
         </div>
       </div>
 
-      <!-- Cuadros con previsualización, descarga, apertura e impresión de documentos -->
-      <div class="intro-preview-grid">
-        <!-- Cuadro Izquierdo: Normas técnicas para informes_ informe de investigación.html -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">📑</div>
-            <div class="card-info">
-              <span class="tag">DOCUMENTO TÉCNICO DE INVESTIGACIÓN</span>
-              <h3>Normas técnicas para informes: informe de investigación</h3>
-              <p>Estructura, tipos, características, normas ICONTEC (NTC 1486, NTC 3588, GTC 185), citación APA y
-                aplicación en novedades de talento humano.</p>
-            </div>
+
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:32px;">
+        <div class="mapamental-header">
+          <div>
+            <span class="tag">ESQUEMA CONCEPTUAL</span>
+            <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Normas técnicas para informes</h2>
+            <p style="color:var(--ink-soft);margin-bottom:0;">
+              Estructura visual de las tres normas (NTC 3588, GTC 185 y APA) y de las buenas prácticas de lenguaje,
+              visualización y audiencia.
+            </p>
           </div>
-          <div class="doc-actions-bar">
-            <a href="Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html" target="_blank"
-              class="doc-btn doc-btn-primary">Abrir documento ↗</a>
-            <a href="Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html"
-              download="Normas técnicas para informes_ informe de investigación.html"
-              class="doc-btn doc-btn-secondary">Descargar ⬇</a>
-            <button type="button"
-              onclick="printExternalDoc('Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html', 'frameIntroHtml')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="frameIntroHtml"
-              src="Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html"
-              class="doc-preview-frame"
-              title="Previsualización: Normas técnicas para informes - informe de investigación"></iframe>
+          <div class="mapamental-actions">
+            <button type="button" class="mapa-btn-open" id="mapaOpenBtn" title="Abrir en pestaña nueva">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              Abrir original
+            </button>
+            <button type="button" class="mapa-btn-dl" id="mapaDlBtn" title="Descargar imagen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Descargar
+            </button>
           </div>
         </div>
 
-        <!-- Cuadro Derecho: Byteon_HR_Standardization_Protocol.pdf -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">📊</div>
-            <div class="card-info">
-              <span class="tag">PRESENTACIÓN INSTITUCIONAL PDF</span>
-              <h3>Byteon HR Standardization Protocol</h3>
-              <p>Presentación técnica institucional sobre directrices, estructura y protocolos de estandarización
-                documental en el planeta Byteon.</p>
+        <div class="mapamental-card">
+          <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar el mapa en pantalla completa">
+            <div id="mapaInline" style="width:100%;"></div>
+            <div class="mapa-zoom-overlay">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>Clic para ampliar</span>
             </div>
           </div>
-          <div class="doc-actions-bar">
-            <a href="Byteon_HR_Standardization_Protocol.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir
-              presentación ↗</a>
-            <a href="Byteon_HR_Standardization_Protocol.pdf" download="Byteon_HR_Standardization_Protocol.pdf"
-              class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
-            <button type="button" onclick="printExternalDoc('Byteon_HR_Standardization_Protocol.pdf', 'frameIntroPdf')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="frameIntroPdf" src="Byteon_HR_Standardization_Protocol.pdf#toolbar=1&navpanes=0"
-              class="doc-preview-frame" title="Previsualización: Byteon HR Standardization Protocol"></iframe>
+          <div class="mapamental-footer">
+            <div class="mapa-badges">
+              <span class="mapa-badge b-primary">NTC 3588</span>
+              <span class="mapa-badge b-secondary">GTC 185</span>
+              <span class="mapa-badge b-tertiary">APA</span>
+            </div>
+            <span class="mapa-note">Mapa generado con los contenidos de la misión</span>
           </div>
         </div>
       </div>
@@ -2936,16 +2936,69 @@
       </div>
     </section>
 
-    <!-- MATERIAL DE APOYO -->
-    <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia sobre normas
-        técnicas, documentación organizacional y estilo APA. Las preguntas del Evaluador y del juego se basan en estos
-        textos.</p>
-      <img src="norma2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
-        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../norma2.png';}">
+    <!-- DOCUMENTOS COMPLEMENTARIOS -->
+    <section data-section="documentos">
+      <img src="norma1.png" alt="Documentos Complementarios" class="material-banner-img"
+        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../norma1.png';}">
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <!-- Cuadros con previsualización, descarga, apertura e impresión de documentos -->
+      <div class="intro-preview-grid">
+        <!-- Cuadro Izquierdo: Normas técnicas para informes_ informe de investigación.html -->
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📑</div>
+            <div class="card-info">
+              <span class="tag">DOCUMENTO TÉCNICO DE INVESTIGACIÓN</span>
+              <h3>Normas técnicas para informes: informe de investigación</h3>
+              <p>Estructura, tipos, características, normas ICONTEC (NTC 1486, NTC 3588, GTC 185), citación APA y
+                aplicación en novedades de talento humano.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html" target="_blank"
+              class="doc-btn doc-btn-primary">Abrir documento ↗</a>
+            <a href="Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html"
+              download="Normas técnicas para informes_ informe de investigación.html"
+              class="doc-btn doc-btn-secondary">Descargar ⬇</a>
+            <button type="button"
+              onclick="printExternalDoc('Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html', 'frameIntroHtml')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameIntroHtml"
+              src="Normas%20t%C3%A9cnicas%20para%20informes_%20informe%20de%20investigaci%C3%B3n.html"
+              class="doc-preview-frame"
+              title="Previsualización: Normas técnicas para informes - informe de investigación"></iframe>
+          </div>
+        </div>
 
-      <div class="material-grid">
+        <!-- Cuadro Derecho: Byteon_HR_Standardization_Protocol.pdf -->
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📊</div>
+            <div class="card-info">
+              <span class="tag">PRESENTACIÓN INSTITUCIONAL PDF</span>
+              <h3>Byteon HR Standardization Protocol</h3>
+              <p>Presentación técnica institucional sobre directrices, estructura y protocolos de estandarización
+                documental en el planeta Byteon.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Byteon_HR_Standardization_Protocol.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir
+              presentación ↗</a>
+            <a href="Byteon_HR_Standardization_Protocol.pdf" download="Byteon_HR_Standardization_Protocol.pdf"
+              class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
+            <button type="button" onclick="printExternalDoc('Byteon_HR_Standardization_Protocol.pdf', 'frameIntroPdf')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameIntroPdf" src="Byteon_HR_Standardization_Protocol.pdf#toolbar=1&navpanes=0"
+              class="doc-preview-frame" title="Previsualización: Byteon HR Standardization Protocol"></iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="material-grid" style="margin-top:24px;">
         <a href="Manual_de_Normas_T%C3%A9cnicas_para_Informes_de_Talento_Humano.pdf" target="_blank"
           class="material-card">
           <div class="material-icon">&#128214;</div>
@@ -3584,64 +3637,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Normas técnicas para informes</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual de las tres normas (NTC 3588, GTC 185 y APA) y de las buenas prácticas de lenguaje,
-            visualización y audiencia.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <button type="button" class="mapa-btn-open" id="mapaOpenBtn" title="Abrir en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </button>
-          <button type="button" class="mapa-btn-dl" id="mapaDlBtn" title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar
-          </button>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar el mapa en pantalla completa">
-          <div id="mapaInline" style="width:100%;"></div>
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">NTC 3588</span>
-            <span class="mapa-badge b-secondary">GTC 185</span>
-            <span class="mapa-badge b-tertiary">APA</span>
-          </div>
-          <span class="mapa-note">Mapa generado con los contenidos de la misión</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA DE EVIDENCIAS BYTEON -->
     <section data-section="aduana">
       <div class="aduana-wrapper">
@@ -3897,14 +3892,14 @@
     };
 
     const ITEMS = [
-      { text: "Necesitas saber en qué orden van los preliminares (portada, resumen), el texto principal (introducción, metodología, resultados) y los complementos (anexos) de un informe técnico.", type: "ntc", explain: "La NTC 3588 define la arquitectura del informe: preliminares, desarrollo y material complementario." },
+      { text: "Necesitas saber en qué orden van los preliminares (portada, tabla de contenido y glosario), el texto principal (introducción y núcleo del informe) y los complementos (anexos y bibliografía) de un informe extenso.", type: "ntc", explain: "La NTC 3588 define la estructura del informe: preliminares, cuerpo del informe y material complementario." },
       { text: "Vas a armar un informe extenso y debes incluir portada, tabla de contenido y glosario antes de la introducción.", type: "ntc", explain: "Los preliminares del informe extenso hacen parte de la estructura que define la NTC 3588." },
       { text: "Debes ubicar dónde van las conclusiones, la firma y el material complementario (anexos, bibliografía e índice) de un informe administrativo.", type: "ntc", explain: "La NTC 3588 organiza el cuerpo del informe y su material complementario." },
       { text: "Quieres numerar los capítulos y subdivisiones de un informe con números arábigos, sin pasar de cuatro niveles.", type: "ntc", explain: "La numeración de capítulos y subdivisiones (hasta 4 niveles) se establece en la estructura del informe de la NTC 3588." },
       { text: "Vas a redactar un memorando para tratar un asunto interno con otra dependencia de la organización.", type: "gtc", explain: "El memorando es uno de los documentos organizacionales que regula la GTC 185: sirve para asuntos internos." },
       { text: "Debes definir los márgenes y las zonas de la hoja: membrete, dirección al pie y radicación del documento.", type: "gtc", explain: "La GTC 185 regula los márgenes y las zonas de la hoja (zona 1, 2 y 3)." },
       { text: "Vas a elaborar un acta de descargos y debes cuidar el tiempo verbal en que se redacta.", type: "gtc", explain: "La GTC 185 indica que las actas se redactan en pasado, excepto las de descargo, que van en presente." },
-      { text: "Necesitas enviar el mismo texto a un grupo específico de personas, dentro y fuera de la empresa.", type: "gtc", explain: "Es una circular: la GTC 185 define su estructura y sus clases." },
+      { text: "Necesitas enviar el mismo texto a un grupo específico de personas, dentro y fuera de la empresa.", type: "gtc", explain: "Es una circular: la GTC 185 la describe como una comunicación de interés común dirigida a un grupo específico de personas." },
       { text: "Copiaste una frase de un autor y debes citarla entre comillas indicando autor, año y página.", type: "apa", explain: "La cita textual de menos de 40 palabras va entre comillas, con autor, año y página (estilo APA)." },
       { text: "Debes armar la lista de referencias en orden alfabético por el apellido del primer autor.", type: "apa", explain: "La lista de referencias al final del documento es una exigencia del estilo APA." },
       { text: "Parafraseaste a un autor con tus propias palabras y necesitas darle crédito para evitar el plagio.", type: "apa", explain: "En APA también se cita cuando se parafrasea o traduce un texto." },
@@ -3926,7 +3921,7 @@
           {
             id: 'g1', type: 'single', topic: 'Qué regula cada norma',
             title: 'Cada norma tiene su terreno',
-            prompt: 'Según el manual de la misión, ¿qué regula principalmente la GTC 185?',
+            prompt: 'Según las pestañas de estudio, ¿qué regula principalmente la GTC 185?',
             options: [
               'La arquitectura de los informes investigativos y técnicos: preliminares, desarrollo y complementos.',
               'Los márgenes, las zonas de la hoja y la estructura de cartas, memorandos, circulares y actas.',
@@ -3983,17 +3978,17 @@
             explain: 'Conocer el uso de cada documento evita errores que pueden restarle validez ante una auditoría.'
           },
           {
-            id: 'g6', type: 'match', topic: 'Vocabulario técnico de la GTC 185',
-            title: 'Concéntrese: términos y definiciones',
-            prompt: 'Encuentra las parejas de cada término con su definición.',
+            id: 'g6', type: 'match', topic: 'Zonas de la hoja y documentos probatorios (GTC 185)',
+            title: 'Concéntrese: zonas y documentos de la GTC 185',
+            prompt: 'Encuentra las parejas de cada zona o documento con su descripción.',
             pairs: [
-              ['Razón social', 'Nombre que identifica a una organización'],
-              ['Anexo', 'Documento o elemento que se adjunta para complementar y aclarar'],
-              ['Glosario', 'Lista alfabética de términos con sus definiciones'],
-              ['Rúbrica', 'Rasgo o rasgos que cada persona escribe como parte de su firma'],
-              ['Transcriptor', 'Persona responsable de elaborar, digitar o transcribir la comunicación']
+              ['Zona 1', 'Membrete: razón social, sigla, logotipo y NIT'],
+              ['Zona 2', 'Dirección, correo, sitio web, teléfono y lugar de origen, al pie y centrada'],
+              ['Zona 3', 'Registro y radicación del documento, en el espacio superior derecho'],
+              ['Certificado', 'Documento probatorio que asegura la veracidad y legalidad de un hecho'],
+              ['Constancia', 'Documento probatorio que no requiere solemnidad']
             ],
-            explain: 'Dominar el vocabulario de la GTC 185 te permite leer y aplicar la norma sin ambigüedades. Tu puntaje depende del número de intentos.'
+            explain: 'Conocer las zonas de la hoja y la diferencia entre certificado y constancia te permite aplicar la GTC 185 sin ambigüedades. Tu puntaje depende del número de intentos.'
           }
         ]
       },
@@ -4005,13 +4000,13 @@
             title: 'El momento de dar crédito',
             prompt: 'Según el instructivo APA del SENA, ¿en cuál de estos casos es necesario dar crédito al autor?',
             options: [
-              'Cuando afirmas que Gabriel García Márquez escribió «Cien años de soledad», por ser un hecho conocido.',
+              'Cuando mencionas información que es de conocimiento general.',
               'Cuando parafraseas con tus propias palabras lo que dijo un autor.',
               'Solo cuando copias el texto de forma literal.',
               'Nunca, si el documento es de uso interno.'
             ],
             correct: 1,
-            explain: 'Se cita cuando tu trabajo está influenciado por otra persona, cuando usas datos o definiciones, cuando la información no es de conocimiento general y cuando parafraseas o traduces. El ejemplo de García Márquez es de conocimiento general y no requiere cita.'
+            explain: 'Se cita cuando tu trabajo está influenciado por otra persona, cuando usas datos o definiciones, cuando la información no es de conocimiento general y cuando parafraseas o traduces. La información de conocimiento general no requiere cita.'
           },
           {
             id: 't2', type: 'cloze', topic: 'Citas textuales (APA)',
@@ -4023,7 +4018,7 @@
               ' se separa del texto con una sangría de ', { o: ['0,5 cm', '1,27 cm', '2,54 cm', '4 cm'], a: 1 },
               ' y se escribe ', { o: ['con comillas', 'sin comillas'], a: 1 }, '.'
             ],
-            explain: 'Menos de 40 palabras: entre comillas y con punto al final. Más de 40 palabras: bloque aparte con sangría de 0,5 pulgadas (1,27 cm), sin comillas y con el mismo tipo y tamaño de fuente.'
+            explain: 'Menos de 40 palabras: entre comillas, con autor, año y página. Más de 40 palabras: bloque aparte con sangría de 0,5 pulgadas (1,27 cm) y sin comillas.'
           },
           {
             id: 't3', type: 'drag', topic: 'Citas según el número de autores',
@@ -4045,7 +4040,7 @@
             title: 'Anatomía de una tabla APA',
             prompt: 'Ordena los elementos de una tabla en APA, de arriba hacia abajo.',
             items: ['Número de la tabla («Tabla 1») en negrita', 'Título breve y descriptivo en cursiva', 'Cuerpo de la tabla con tres líneas horizontales', 'Nota de la tabla, después de la línea inferior'],
-            explain: 'En APA el número de la tabla va en negrita arriba, luego el título en cursiva, después el cuerpo con solo tres líneas horizontales (superior, inferior y la que separa la cabecera) y, al final, la nota.'
+            explain: 'En APA el número de la tabla va en negrita arriba, luego el título breve en cursiva, después el cuerpo con solo tres líneas horizontales y, al final, la nota después de la línea inferior.'
           },
           {
             id: 't5', type: 'cloze', topic: 'Formato del documento (APA)',
@@ -4054,10 +4049,10 @@
             parts: [
               'En APA los márgenes son de ', { o: ['2,54 cm', '3 cm a 4 cm', '5 cm'], a: 0 },
               ', el texto se escribe a ', { o: ['espacio sencillo', 'doble espacio'], a: 1 },
-              ', la sangría de párrafo es de ', { o: ['1,27 cm', '2,54 cm', '4 cm'], a: 0 },
+              ', el número de página va en la ', { o: ['esquina superior derecha', 'esquina inferior derecha', 'parte central del pie de página'], a: 0 },
               ' y los títulos ', { o: ['sí', 'no'], a: 1 }, ' se escriben en mayúscula sostenida.'
             ],
-            explain: 'Márgenes uniformes de 2,54 cm, doble espacio, sangría de 1,27 cm (cinco espacios) en la primera línea de cada párrafo y títulos sin mayúscula sostenida.'
+            explain: 'Márgenes de 2,54 cm en todos los lados, doble espacio alineado a la izquierda, numeración de páginas en la esquina superior derecha desde la portada y títulos sin mayúscula sostenida.'
           },
           {
             id: 't6', type: 'tf', topic: 'Lenguaje, visualización y audiencias',
@@ -4065,20 +4060,20 @@
             prompt: 'Marca cada afirmación sobre lenguaje, visualización de datos y audiencias.',
             items: [
               { t: 'Es mejor escribir «El empleado manifestó dificultades para adaptarse al software contable» que «El colaborador presentó una disonancia con el entorno sistémico».', v: true, why: 'La claridad y la precisión piden evitar la jerga innecesaria.' },
-              { t: 'Para mostrar qué días concentran más ausentismo, una tabla densa de fechas y nombres es más eficiente que un diagrama de Pareto o de barras.', v: false, why: 'Los gráficos aceleran el procesamiento visual y facilitan la toma de decisiones.' },
-              { t: 'Un informe de accidentes laborales dirigido a la junta directiva se adapta con un resumen ejecutivo que resalte los impactos legales y financieros.', v: true, why: 'Se mantiene la estructura normativa, pero se ajusta el nivel de detalle a la audiencia.' },
+              { t: 'Para mostrar qué días concentran más ausentismo, una tabla densa de fechas y nombres es más eficiente que un diagrama de Pareto o de barras.', v: false, why: 'Un diagrama de Pareto o un gráfico de barras muestra qué días concentran más ausentismo; una tabla densa de fechas y nombres es ineficiente.' },
+              { t: 'Un informe de accidentes laborales dirigido a la junta directiva se adapta con un resumen ejecutivo que resalte los impactos legales y financieros.', v: true, why: 'Para la junta directiva el informe se adapta con un resumen ejecutivo que resalte los impactos legales y financieros.' },
               { t: 'Los dashboards de Power BI o Tableau quedan exentos de los principios de claridad y coherencia visual.', v: false, why: 'Esos principios también deben aplicarse a los tableros interactivos.' }
             ],
             explain: 'Un buen informe combina lenguaje directo, visualización estratégica y un nivel de detalle ajustado a quien lo lee.'
           },
           {
-            id: 't7', type: 'match', topic: 'Plagio, referencias y vocabulario APA',
-            title: 'Concéntrese: conceptos del estilo APA',
+            id: 't7', type: 'match', topic: 'Citas, referencias y DOI (APA)',
+            title: 'Concéntrese: citas y referencias del estilo APA',
             prompt: 'Encuentra las parejas de cada concepto con su significado.',
             pairs: [
-              ['Plagio', 'Usar palabras o ideas de otra persona sin reconocerlo abiertamente'],
+              ['Cita textual de menos de 40 palabras', 'Va entre comillas, con autor, año y página'],
+              ['Cita textual de más de 40 palabras', 'Va en bloque aparte con sangría de 1,27 cm, sin comillas'],
               ['Parafraseo', 'Decir con tus propias palabras lo que dijo un autor, citándolo'],
-              ['Autoplagio', 'No reconocer las ideas propias que ya usaste en otros trabajos'],
               ['Lista de referencias', 'Va al final del documento, en orden alfabético por el apellido del primer autor'],
               ['DOI', 'Enlace permanente de un artículo; si existe, se puede omitir la URL']
             ],

@@ -2795,14 +2795,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Etapas del ciclo</button>
         <button data-section="informatica">Marcos y métodos</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2856,7 +2855,7 @@
               Byteon</button>
             <button data-goto="principal">📖 Material Principal — Comprobación de la operatividad
               (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 3 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — investigación, presentación y 3 documentos de referencia</button>
             <button data-goto="tipos">🔄 Etapas del ciclo — recolección, registro, producción,
               almacenamiento,
               transmisión</button>
@@ -2870,65 +2869,68 @@
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos, análisis y
               recompensa</button>
             <button data-goto="fisica">✋ Actividad presencial — la cadena humana del dato</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — esquema conceptual de la operatividad</button>
             <button data-goto="aduana">🛃 Aduana — Punto de control, inspección y validación de datos</button>
           </div>
         </div>
       </div>
 
-      <!-- Cuadros con previsualización: Investigación y Presentación Byteon -->
-      <div class="intro-preview-grid">
-        <!-- Cuadro Izquierdo: Investigación (HTML) -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">🌐</div>
-            <div class="card-info">
-              <span class="tag">DOCUMENTO WEB · INVESTIGACIÓN</span>
-              <h3>Comprobación de la operatividad del sistema de información</h3>
-              <p>Documento de investigación sobre recolección, registro, producción, almacenamiento y transmisión de la
-                información aplicados a Talento Humano.</p>
-            </div>
-          </div>
-          <div class="doc-actions-bar">
-            <a href="Operatividad_Sistema_de_Informacion_Investigacion.html" target="_blank"
-              class="doc-btn doc-btn-primary">Abrir documento ↗</a>
-            <a href="Operatividad_Sistema_de_Informacion_Investigacion.html"
-              download="Operatividad_Sistema_de_Informacion_Investigacion.html"
-              class="doc-btn doc-btn-secondary">Descargar HTML ⬇</a>
-            <button type="button"
-              onclick="printExternalDoc('Operatividad_Sistema_de_Informacion_Investigacion.html', 'frameInvestigacion')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-frame-wrap">
-            <iframe src="Operatividad_Sistema_de_Informacion_Investigacion.html" id="frameInvestigacion"
-              class="doc-preview-frame" title="Investigación: Comprobación de la operatividad"></iframe>
-          </div>
+      <!-- MAPA MENTAL -->
+      <div class="mapa-en-introduccion" style="margin-top:28px;">
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Comprobación de la Operatividad</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual de las cinco etapas del ciclo de vida de la información, sus aspectos a
+            comprobar, los
+            marcos teóricos, las pruebas técnicas y los roles de gobernanza.
+          </p>
         </div>
+        <div class="mapamental-actions">
+          <button type="button" id="mapaOpenBtn" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            Abrir original
+          </button>
+          <button type="button" id="mapaDownloadBtn" class="mapa-btn-dl" title="Descargar imagen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar
+          </button>
+        </div>
+      </div>
 
-        <!-- Cuadro Derecho: Presentación PDF -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">📑</div>
-            <div class="card-info">
-              <span class="tag">PRESENTACIÓN PDF · BYTEON</span>
-              <h3>Diagnóstico de Datos Byteon</h3>
-              <p>Presentación oficial en PDF con el diagnóstico de datos, modelo del ciclo de vida y criterios
-                metodológicos de comprobación en Byteon.</p>
-            </div>
-          </div>
-          <div class="doc-actions-bar">
-            <a href="Diagn%C3%B3stico_de_Datos_Byteon.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir
-              presentación ↗</a>
-            <a href="Diagn%C3%B3stico_de_Datos_Byteon.pdf" download="Diagnóstico_de_Datos_Byteon.pdf"
-              class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
-            <button type="button" onclick="printExternalDoc('Diagn%C3%B3stico_de_Datos_Byteon.pdf', 'frameDiagnostico')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-frame-wrap">
-            <iframe src="Diagn%C3%B3stico_de_Datos_Byteon.pdf#toolbar=1&navpanes=0" id="frameDiagnostico"
-              class="doc-preview-frame" title="Diagnóstico de Datos Byteon — Presentación PDF"></iframe>
+      <div class="mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+          <div class="mapa-svg-host" id="mapaHost"></div>
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
           </div>
         </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Recolección · Registro · Producción</span>
+            <span class="mapa-badge b-secondary">Almacenamiento · Transmisión</span>
+            <span class="mapa-badge b-tertiary">Marcos, pruebas y roles</span>
+          </div>
+          <span class="mapa-note">Mapa generado con los contenidos del Reto No 2</span>
+        </div>
+      </div>
       </div>
     </section>
 
@@ -3015,6 +3017,61 @@
             <span class="material-btn">Abrir documento PDF ↗</span>
           </div>
         </a>
+      </div>
+
+      <!-- Cuadros con previsualización: Investigación y Presentación Byteon -->
+      <div class="intro-preview-grid">
+        <!-- Cuadro Izquierdo: Investigación (HTML) -->
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">🌐</div>
+            <div class="card-info">
+              <span class="tag">DOCUMENTO WEB · INVESTIGACIÓN</span>
+              <h3>Comprobación de la operatividad del sistema de información</h3>
+              <p>Documento de investigación sobre recolección, registro, producción, almacenamiento y transmisión de la
+                información aplicados a Talento Humano.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Operatividad_Sistema_de_Informacion_Investigacion.html" target="_blank"
+              class="doc-btn doc-btn-primary">Abrir documento ↗</a>
+            <a href="Operatividad_Sistema_de_Informacion_Investigacion.html"
+              download="Operatividad_Sistema_de_Informacion_Investigacion.html"
+              class="doc-btn doc-btn-secondary">Descargar HTML ⬇</a>
+            <button type="button"
+              onclick="printExternalDoc('Operatividad_Sistema_de_Informacion_Investigacion.html', 'frameInvestigacion')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-frame-wrap">
+            <iframe src="Operatividad_Sistema_de_Informacion_Investigacion.html" id="frameInvestigacion"
+              class="doc-preview-frame" title="Investigación: Comprobación de la operatividad"></iframe>
+          </div>
+        </div>
+
+        <!-- Cuadro Derecho: Presentación PDF -->
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📑</div>
+            <div class="card-info">
+              <span class="tag">PRESENTACIÓN PDF · BYTEON</span>
+              <h3>Diagnóstico de Datos Byteon</h3>
+              <p>Presentación oficial en PDF con el diagnóstico de datos, modelo del ciclo de vida y criterios
+                metodológicos de comprobación en Byteon.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Diagn%C3%B3stico_de_Datos_Byteon.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir
+              presentación ↗</a>
+            <a href="Diagn%C3%B3stico_de_Datos_Byteon.pdf" download="Diagnóstico_de_Datos_Byteon.pdf"
+              class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
+            <button type="button" onclick="printExternalDoc('Diagn%C3%B3stico_de_Datos_Byteon.pdf', 'frameDiagnostico')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-frame-wrap">
+            <iframe src="Diagn%C3%B3stico_de_Datos_Byteon.pdf#toolbar=1&navpanes=0" id="frameDiagnostico"
+              class="doc-preview-frame" title="Diagnóstico de Datos Byteon — Presentación PDF"></iframe>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -3718,65 +3775,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Comprobación de la Operatividad</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual de las cinco etapas del ciclo de vida de la información, sus aspectos a
-            comprobar, los
-            marcos teóricos, las pruebas técnicas y los roles de gobernanza.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <button type="button" id="mapaOpenBtn" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </button>
-          <button type="button" id="mapaDownloadBtn" class="mapa-btn-dl" title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar
-          </button>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <div class="mapa-svg-host" id="mapaHost"></div>
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Recolección · Registro · Producción</span>
-            <span class="mapa-badge b-secondary">Almacenamiento · Transmisión</span>
-            <span class="mapa-badge b-tertiary">Marcos, pruebas y roles</span>
-          </div>
-          <span class="mapa-note">Mapa generado con los contenidos del Reto No 2</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <iframe src="aduana.html" id="aduanaFrame"
@@ -4341,21 +4339,21 @@
 
     const ITEMS = [
       { text: "El formulario de postulación del ATS impide subir archivos de más de 5 MB y valida que el correo electrónico tenga el formato «@dominio.com».", type: "recoleccion", explain: "Es una validación en la captura del dato: evita que entre «basura» al sistema (principio GIGO)." },
-      { text: "Un auditor revisa los registros de consentimiento firmados por los candidatos antes de recopilar y usar sus datos personales.", type: "recoleccion", explain: "Comprueba la conformidad con las políticas de privacidad durante la recolección de la información." },
+      { text: "Se comprueba que la captura de los datos de los candidatos cumpla las políticas de privacidad.", type: "recoleccion", explain: "Es la conformidad de la recolección: la captura de datos debe cumplir las políticas de privacidad." },
       { text: "El sistema impide crear a un empleado en el «Departamento Y» porque esa área todavía no existe en la tabla de áreas corporativas.", type: "registro", explain: "Es una prueba de integridad referencial, propia del registro estructurado en la base de datos." },
-      { text: "Se realizan pruebas de escritura y lectura en la base de datos para verificar que los datos se almacenan sin corrupción ni pérdida.", type: "registro", explain: "Verifica la integridad del registro: que lo guardado sea igual a lo capturado." },
-      { text: "Se revisan los logs de la base de datos para rastrear quién modificó o accedió a la información de un empleado.", type: "registro", explain: "Es la auditabilidad del registro: mantener rastros de las operaciones para identificar actividad sospechosa." },
+      { text: "Se verifica que los datos registrados en la base de datos no sufran corrupción ni pérdida.", type: "registro", explain: "Es la integridad del registro: los datos pasan a ser persistentes sin corrupción ni pérdida." },
+      { text: "Se revisan los logs de la base de datos para rastrear quién modificó o accedió a la información de un empleado.", type: "registro", explain: "Es la auditabilidad del registro: los logs permiten rastrear los cambios." },
       { text: "Un analista compara a mano el Índice de Rotación que muestra el dashboard con la fórmula (bajas del mes ÷ empleados promedio) × 100.", type: "produccion", explain: "Audita la exactitud del procesamiento: los datos se transformaron en información y el cálculo debe ser correcto." },
-      { text: "Se asegura que todas las novedades de nómina del mes entren en el cálculo del informe de costos laborales, sin omisiones.", type: "produccion", explain: "Es la integridad de la producción: usar todos los datos relevantes al generar la información." },
-      { text: "Se recoge la opinión de los líderes de área sobre la utilidad y el formato de los informes de desempeño que genera el sistema.", type: "produccion", explain: "Evalúa la relevancia de la información producida: que satisfaga las necesidades de los usuarios y apoye decisiones." },
-      { text: "Se simula la caída del servidor principal y se mide cuánto tarda en restablecerse el sistema (RTO) y cuántos datos se pierden (RPO).", type: "almacenamiento", explain: "Es un simulacro de recuperación ante desastres (Disaster Recovery Test), propio de la seguridad y disponibilidad del almacenamiento." },
+      { text: "Se comprueba que en la generación de un informe se usen todos los datos relevantes, sin omitir ninguno.", type: "produccion", explain: "Es la integridad de la producción: se usan todos los datos relevantes." },
+      { text: "Se verifica que los informes que genera el sistema satisfagan a los usuarios.", type: "produccion", explain: "Evalúa la relevancia de la información producida: debe satisfacer a los usuarios." },
+      { text: "Se realiza un simulacro de recuperación ante desastres midiendo el RTO (tiempo de restablecimiento) y el RPO (máxima pérdida de datos permitida).", type: "almacenamiento", explain: "Es el simulacro de recuperación ante desastres del almacenamiento: mide el RTO y el RPO." },
       { text: "Se comprueba que existan 3 copias de los datos de nómina, en 2 medios distintos y 1 copia fuera de las instalaciones.", type: "almacenamiento", explain: "Es la estrategia de respaldo 3-2-1 para proteger la información almacenada." },
-      { text: "Un analizador de protocolos confirma que las calificaciones enviadas al sistema de pagos viajan por un túnel encriptado TLS 1.3.", type: "transmision", explain: "Comprueba la seguridad de la transmisión: datos protegidos contra interceptación mientras viajan por la red." },
-      { text: "Se mide la latencia para asegurar que las sucursales remotas accedan al ERP sin «tiempos de espera agotados» (timeouts).", type: "transmision", explain: "Evalúa la velocidad y confiabilidad de la transmisión a través de la red." }
+      { text: "Se comprueba que las calificaciones de desempeño enviadas al sistema de pagos viajen por un túnel cifrado (TLS 1.3).", type: "transmision", explain: "Comprueba la seguridad de la transmisión: cifrado en tránsito." },
+      { text: "Se mide la latencia para asegurar que las sucursales remotas accedan al ERP sin «tiempos de espera agotados» (timeouts).", type: "transmision", explain: "Evalúa la velocidad de la transmisión (tiempo de respuesta y latencia) a través de las redes." }
     ];
 
     // =====================================================================
-    //  DATOS: banco de preguntas del Evaluador (tomadas de las lecturas)
+    //  DATOS: banco de preguntas del Evaluador (tomadas de las pestañas «Etapas del ciclo» y «Marcos y métodos»)
     // =====================================================================
     const QUIZ = {
       general: {
@@ -4365,7 +4363,7 @@
             id: 'g1', type: 'single', points: 1,
             topic: 'Gestión del conocimiento en la industria',
             title: '1. Un hallazgo sobre las empresas industriales',
-            context: 'LECTURA · Vásconez-Barrera et al. (2020), Conclusiones',
+            context: 'PESTAÑA · Marcos y métodos — Del dato al conocimiento · Gestión en empresas industriales',
             prompt: 'Tras su análisis documental, ¿qué concluyen los autores sobre el papel de la gestión del conocimiento en las empresas industriales?',
             options: [
               'Es un asunto secundario: lo único importante es comprar más hardware.',
@@ -4374,36 +4372,36 @@
               'Depende exclusivamente de tener acceso a internet.'
             ],
             answer: 1,
-            explain: 'El artículo concluye que la gestión del conocimiento adquiere un papel central y genera ventajas competitivas. Además, invertir en TIC no es solo comprar software y hardware: exige sistemas de gestión y capacitar al personal.'
+            explain: 'La gestión del conocimiento tiene un papel central y da ventajas competitivas. Además, invertir en TIC es también tener sistemas de gestión y capacitar al personal.'
           },
           {
             id: 'g2', type: 'tf', points: 2,
             topic: 'TIC y gestión del conocimiento',
             title: '2. Verdadero o falso: las TIC en las empresas',
-            context: 'LECTURA · Vásconez-Barrera et al. (2020), citando a Davenport y Prusak (1998) y al INEC',
+            context: 'PESTAÑA · Marcos y métodos — Del dato al conocimiento · Gestión en empresas industriales',
             intro: 'Decide si cada afirmación es verdadera o falsa.',
             statements: [
-              { text: 'La tecnología por sí sola transforma a una empresa en creadora de conocimiento.', answer: false, explain: 'Falso. Los sistemas de información solo son útiles si los datos, la información y las bases de conocimiento que los alimentan son fiables, pertinentes y actualizados.' },
-              { text: 'En Ecuador el 66,7 % de las empresas invierte en TIC, pero apenas cerca del 33 % de sus trabajadores usa internet como herramienta de trabajo.', answer: true, explain: 'Verdadero. Es una de las conclusiones del artículo: invertir en TIC no garantiza su aprovechamiento; hace falta capacitar al personal.' }
+              { text: 'La tecnología por sí sola transforma a una empresa en creadora de conocimiento.', answer: false, explain: 'Falso. La tecnología por sí sola no crea conocimiento: los datos deben ser fiables, pertinentes y actualizados.' },
+              { text: 'En Ecuador el 66,7 % de las empresas invierte en TIC, pero apenas cerca del 33 % de sus trabajadores usa internet como herramienta de trabajo.', answer: true, explain: 'Verdadero. Invertir en TIC es también tener sistemas de gestión y capacitar al personal.' }
             ]
           },
           {
             id: 'g3', type: 'select', points: 2,
             topic: 'Información vs. conocimiento',
             title: '3. ¿Información o conocimiento?',
-            context: 'LECTURA · Rivera Berrío (2006), Tabla 1 (Araujo, 2003)',
+            context: 'PESTAÑA · Marcos y métodos — Del dato al conocimiento · Información vs. conocimiento',
             intro: 'En cada lista desplegable elige el concepto que corresponde a la característica.',
             options: ['Información', 'Conocimiento', 'Capital estructural'],
             items: [
-              { text: 'Es estático, explícito, objetivo y fácil de duplicar y difundir.', answer: 'Información', explain: 'Según la Tabla 1, la información es estática, explícita, objetiva y fácil de duplicar y de difundir.' },
-              { text: 'Es dinámico, tácito, subjetivo y se transmite básicamente cara a cara.', answer: 'Conocimiento', explain: 'El conocimiento está ligado al individuo: es dinámico, tácito y se necesita recrear; se transmite persona a persona.' }
+              { text: 'Es estático, explícito, objetivo y fácil de duplicar y difundir.', answer: 'Información', explain: 'Según el cuadro Información vs. conocimiento, la información es estática, explícita, objetiva, fácil de duplicar y fácil de difundir.' },
+              { text: 'Es dinámico, tácito, subjetivo y se transmite básicamente cara a cara.', answer: 'Conocimiento', explain: 'Según el cuadro Información vs. conocimiento, el conocimiento es dinámico, tácito, subjetivo, se necesita recrear y se transmite básicamente cara a cara.' }
             ]
           },
           {
             id: 'g4', type: 'drag', points: 4,
             topic: 'Espiral del conocimiento (Nonaka y Takeuchi)',
             title: '4. Arrastra cada situación a su modo de conversión del conocimiento',
-            context: 'LECTURA · Rivera Berrío (2006), sección 2 y Figura 2',
+            context: 'PESTAÑA · Marcos y métodos — Del dato al conocimiento · Espiral del conocimiento (Nonaka y Takeuchi)',
             intro: 'Arrastra cada tarjeta a su casilla. En pantallas táctiles: toca la tarjeta y luego toca la casilla. Toca una tarjeta ya colocada para devolverla.',
             zones: [
               { key: 'socializacion', label: 'Socialización (tácito → tácito)' },
@@ -4412,25 +4410,25 @@
               { key: 'internalizacion', label: 'Internalización (explícito → tácito)' }
             ],
             cards: [
-              { text: 'Un técnico veterano comparte su experiencia con un compañero mediante una exposición oral.', zone: 'socializacion' },
-              { text: 'Un experto explica lo que sabe usando metáforas, analogías y modelos, y lo convierte en un manual.', zone: 'externalizacion' },
-              { text: 'Se clasifican y reúnen informes de distintas áreas en un sistema de conocimiento.', zone: 'combinacion' },
-              { text: 'Un analista aprende haciendo, mediante rotación de cargos y experimentación.', zone: 'internalizacion' }
+              { text: 'Un técnico veterano comparte sus experiencias con un compañero.', zone: 'socializacion' },
+              { text: 'Un experto explica lo que sabe usando metáforas y modelos, y lo convierte en un manual.', zone: 'externalizacion' },
+              { text: 'Se sistematiza y reconfigura conocimiento explícito de distintas áreas.', zone: 'combinacion' },
+              { text: 'Un analista incorpora conocimiento explícito «aprendiendo haciendo».', zone: 'internalizacion' }
             ],
-            explain: 'Socialización = compartir experiencias entre personas. Externalización = articular lo tácito en conceptos explícitos (metáforas, modelos, manuales). Combinación = sistematizar y reconfigurar conocimiento explícito. Internalización = «aprender haciendo».'
+            explain: 'Socialización = compartir experiencias (tácito → tácito). Externalización = metáforas, modelos y manuales (tácito → explícito). Combinación = sistematizar y reconfigurar (explícito → explícito). Internalización = «aprender haciendo» (explícito → tácito).'
           },
           {
             id: 'g5', type: 'memory', points: 3,
             topic: 'Capital intelectual',
             title: '5. Concéntrese: el capital intelectual (modelo Intelect)',
-            context: 'LECTURA · Rivera Berrío (2006), sección 3 (Navas, 2002)',
+            context: 'PESTAÑA · Marcos y métodos — Del dato al conocimiento · Capital intelectual (modelo Intelect)',
             intro: 'Voltea de a dos cartas y encuentra cada tipo de capital con su descripción. Cada 2 intentos fallidos restan 1 punto.',
             pairs: [
-              { a: 'Capital humano', b: 'Conocimiento útil que poseen las personas: aptitudes, actitudes, liderazgo y trabajo en equipo.' },
-              { a: 'Capital estructural', b: 'Conocimiento propiedad de la empresa, independiente de las personas: cultura, procesos y propiedad intelectual.' },
-              { a: 'Capital relacional', b: 'Relaciones con el exterior: lealtad y satisfacción de clientes, imagen de marca y proveedores.' }
+              { a: 'Capital humano', b: 'Conocimiento de las personas.' },
+              { a: 'Capital estructural', b: 'Conocimiento propiedad de la empresa.' },
+              { a: 'Capital relacional', b: 'Relaciones con el exterior.' }
             ],
-            explain: 'El modelo Intelect divide el capital intelectual en humano (lo que saben las personas), estructural (lo que es propiedad de la empresa) y relacional (los vínculos con clientes, proveedores y otros agentes).'
+            explain: 'El modelo Intelect divide el capital intelectual en humano (conocimiento de las personas), estructural (propiedad de la empresa) y relacional (relaciones con el exterior).'
           }
         ]
       },
@@ -4442,7 +4440,7 @@
             id: 't1', type: 'single', points: 1,
             topic: 'Teoría General de Sistemas',
             title: '1. El sistema visto como un todo',
-            context: 'LECTURA · Reto No 2 y Matriz Byteon (fundamentos teóricos)',
+            context: 'PESTAÑA · Marcos y métodos — Marcos teóricos de la comprobación',
             prompt: 'El lector biométrico falla al registrar la salida de un empleado y por eso el módulo de nómina calcula horas incompletas. ¿Qué marco teórico explica que la comprobación deba evaluar todo el ecosistema (hardware, software, datos, personas) y no solo un componente aislado?',
             options: [
               'Teoría General de Sistemas (TGS)',
@@ -4451,37 +4449,37 @@
               'Teoría de la Información'
             ],
             answer: 0,
-            explain: 'La TGS entiende el sistema de información como elementos interdependientes que trabajan por un objetivo común. Por eso se verifica cada componente y también la fluidez de la información entre ellos (por ejemplo, entre el biométrico y la nómina).'
+            explain: 'Según la TGS, el sistema es más que la suma de sus partes: hardware, software, datos, personas y procesos interdependientes. Si el lector biométrico falla, la nómina calcula horas incompletas.'
           },
           {
             id: 't2', type: 'tf', points: 2,
             topic: 'Almacenamiento y recuperación',
             title: '2. Verdadero o falso: respaldos y recuperación',
-            context: 'LECTURA · Informe «Expansión Operativa» — Análisis de almacenamiento seguro',
+            context: 'PESTAÑA · Etapas del ciclo — Almacenamiento de información',
             intro: 'Decide si cada afirmación es verdadera o falsa.',
             statements: [
-              { text: 'La estrategia 3-2-1 exige 3 copias de los datos, en 2 medios distintos y 1 copia fuera de las instalaciones.', answer: true, explain: 'Verdadero. Es la estrategia recomendada para los datos de nómina: variedad de medios y una copia externa o en la nube.' },
-              { text: 'El RPO (Recovery Point Objective) mide el tiempo que toma restablecer el sistema después de una caída.', answer: false, explain: 'Falso. El tiempo de restablecimiento es el RTO. El RPO es la cantidad máxima de datos perdidos que se permite.' }
+              { text: 'La estrategia 3-2-1 exige 3 copias de los datos, en 2 medios distintos y 1 copia fuera de las instalaciones.', answer: true, explain: 'Verdadero. Es la estrategia de respaldo 3-2-1: 3 copias de la nómina, en 2 medios distintos, 1 fuera de las instalaciones.' },
+              { text: 'El RPO mide el tiempo que toma restablecer el sistema después de una caída.', answer: false, explain: 'Falso. El tiempo de restablecimiento es el RTO. El RPO es la máxima pérdida de datos permitida.' }
             ]
           },
           {
             id: 't3', type: 'select', points: 3,
             topic: 'Métodos de comprobación',
             title: '3. ¿Qué prueba aplicarías?',
-            context: 'LECTURA · Informe «Expansión Operativa» y Matriz Byteon — Métodos de comprobación técnica',
+            context: 'PESTAÑA · Marcos y métodos — Métodos técnicos de comprobación avanzada',
             intro: 'Relaciona cada situación con la prueba más adecuada usando la lista desplegable.',
             options: ['Pruebas de caja negra', 'Pruebas de rendimiento y estrés', 'Pruebas de penetración (seguridad)', 'Pruebas de regresión'],
             items: [
-              { text: 'Un reclutador simula ser candidato e ingresa datos erróneos a propósito en el portal de empleo, sin conocer el código, para ver si el sistema bloquea y muestra mensajes de error.', answer: 'Pruebas de caja negra', explain: 'Caja negra: se evalúa la funcionalidad sin mirar el código interno, simulando a un usuario final.' },
-              { text: 'Con una herramienta como JMeter se simula que 500 empleados descargan su desprendible de pago a la misma hora el día de quincena.', answer: 'Pruebas de rendimiento y estrés', explain: 'Rendimiento y estrés: llevan el sistema a su punto de quiebre para medir estabilidad, latencia y tiempos de respuesta.' },
-              { text: 'Se intenta una inyección SQL en los campos de usuario y contraseña de la intranet para asegurar que agentes externos no extraigan la base de datos de los trabajadores.', answer: 'Pruebas de penetración (seguridad)', explain: 'Penetración: simulación de ciberataques (hacking ético) para detectar vulnerabilidades.' }
+              { text: 'Un reclutador ingresa datos erróneos a propósito en el portal de empleo y verifica que el sistema bloquee y muestre mensajes de error claros.', answer: 'Pruebas de caja negra', explain: 'Caja negra: evalúa la funcionalidad, sin conocer el código interno.' },
+              { text: 'Con Apache JMeter se simula que 500 empleados descargan su desprendible a la misma hora, con respuesta menor a 3 segundos.', answer: 'Pruebas de rendimiento y estrés', explain: 'Rendimiento y estrés: evalúan el punto de quiebre, la latencia y la estabilidad bajo carga.' },
+              { text: 'Se hacen intentos de inyección SQL en usuario y contraseña de la intranet para evitar la extracción de la base de datos.', answer: 'Pruebas de penetración (seguridad)', explain: 'Penetración (seguridad): detecta vulnerabilidades mediante hacking ético.' }
             ]
           },
           {
             id: 't4', type: 'drag', points: 5,
             topic: 'Etapas del ciclo de vida',
             title: '4. Arrastra cada comprobación a su etapa del ciclo',
-            context: 'LECTURA · Reto No 2 — Etapas de la operatividad y aspectos a comprobar',
+            context: 'PESTAÑA · Etapas del ciclo — Aspectos a comprobar en cada etapa',
             intro: 'Arrastra cada tarjeta a la etapa donde se realiza esa comprobación. En pantallas táctiles: toca la tarjeta y luego la etapa. Toca una tarjeta colocada para devolverla.',
             zones: [
               { key: 'recoleccion', label: 'Recolección' },
@@ -4491,26 +4489,26 @@
               { key: 'transmision', label: 'Transmisión' }
             ],
             cards: [
-              { text: 'Asegurar que todos los campos obligatorios de un formulario de ingreso de datos sean completados.', zone: 'recoleccion' },
-              { text: 'Revisar los logs de la base de datos para identificar cualquier actividad sospechosa.', zone: 'registro' },
-              { text: 'Verificar la lógica de cálculo de un informe o de un modelo predictivo.', zone: 'produccion' },
-              { text: 'Monitorear la utilización del espacio de almacenamiento en los servidores.', zone: 'almacenamiento' },
-              { text: 'Verificar la interoperabilidad de diferentes aplicaciones a través de APIs.', zone: 'transmision' }
+              { text: 'Comprobar que se capturen todos los campos necesarios (integridad).', zone: 'recoleccion' },
+              { text: 'Mantener logs para rastrear los cambios realizados en los datos (auditabilidad).', zone: 'registro' },
+              { text: 'Verificar que las fórmulas del procesamiento sean correctas (exactitud).', zone: 'produccion' },
+              { text: 'Comprobar que haya espacio para el crecimiento de los datos (capacidad).', zone: 'almacenamiento' },
+              { text: 'Comprobar la compatibilidad de formatos, protocolos y APIs.', zone: 'transmision' }
             ],
-            explain: 'Recolección: integridad de lo capturado. Registro: auditabilidad mediante logs. Producción: exactitud del procesamiento. Almacenamiento: capacidad del espacio disponible. Transmisión: compatibilidad de formatos y protocolos entre sistemas.'
+            explain: 'Recolección: integridad (se capturan todos los campos necesarios). Registro: auditabilidad (logs para rastrear cambios). Producción: exactitud del procesamiento (fórmulas correctas). Almacenamiento: capacidad (espacio para el crecimiento de datos). Transmisión: compatibilidad (formatos, protocolos y APIs).'
           },
           {
             id: 't5', type: 'memory', points: 3,
             topic: 'Roles de gobernanza de datos',
             title: '5. Concéntrese: roles de gobernanza de datos',
-            context: 'LECTURA · Informe «Expansión Operativa» — Consideraciones organizacionales y factor humano',
+            context: 'PESTAÑA · Marcos y métodos — Roles de gobernanza y consideraciones organizacionales',
             intro: 'Voltea de a dos cartas y une cada rol con su responsabilidad. Cada 2 intentos fallidos restan 1 punto.',
             pairs: [
               { a: 'Data Owner (propietario del dato)', b: 'Decide quién tiene acceso y dicta las reglas de calidad. Ej.: el Director de RR.HH. aprueba quién ve la estructura salarial.' },
               { a: 'Data Steward (custodio del dato)', b: 'Asegura a diario la calidad y limpieza de los datos. Ej.: el analista de selección que verifica que no haya hojas de vida duplicadas.' },
               { a: 'System Admin (administrador)', b: 'Garantiza la infraestructura, la disponibilidad (uptime) y la seguridad técnica. Ej.: el ingeniero de TI que configura firewalls y respaldos nocturnos.' }
             ],
-            explain: 'Los tres roles colaboran: el Data Owner define las reglas, el Data Steward vigila su cumplimiento diario y el System Admin sostiene la infraestructura técnica que hace posible la operatividad.'
+            explain: 'Data Owner: decide quién accede y dicta las reglas de calidad. Data Steward: asegura a diario la calidad y limpieza de los datos. System Admin: garantiza infraestructura, disponibilidad (uptime) y seguridad técnica.'
           }
         ]
       }

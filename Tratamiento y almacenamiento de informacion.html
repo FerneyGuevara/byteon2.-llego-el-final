@@ -343,7 +343,7 @@
       height: auto;
       border-radius: 12px;
       display: block;
-      margin: 14px 0 22px;
+      margin: 0 0 12px;
       box-shadow: 0 6px 18px rgba(20, 33, 61, 0.1);
     }
 
@@ -2354,14 +2354,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Normas, técnicas y documentación</button>
         <button data-section="informatica">ISO 2025–2026</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2390,8 +2389,7 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — guía del reto en Byteon (PDF)</button>
             <button data-goto="principal">📖 Material Principal — Reto No 4 (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — manual de RR.HH., ISO ciberseguridad 2025 e ISO
-              9001:2026</button>
+            <button data-goto="material">📂 Documentos Complementarios — informe de investigación, presentación institucional, manual de RR.HH., ISO ciberseguridad 2025 e ISO 9001:2026</button>
             <button data-goto="tipos">📚 Normas, técnicas y documentación asociada</button>
             <button data-goto="informatica">💻 ISO 2025–2026 — ediciones vigentes y cambios esperados</button>
             <button data-goto="evaluador">🧭 Evaluador — preguntas de opción única, falso/verdadero, listas, tarjetas y
@@ -2399,65 +2397,65 @@
             <button data-goto="juego">🎮 Juego — clasifica 12 casos: norma, técnica o documentación</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — auditoría express en Byteon</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — esquema conceptual del reto</button>
             <button data-goto="aduana">🛃 Aduana — Sistema central de entrega y acumulación de NEXs</button>
           </div>
         </div>
       </div>
 
-      <!-- Cuadros con previsualización, descarga, apertura e impresión de documentos -->
-      <div class="intro-preview-grid">
-        <!-- Cuadro Izquierdo: Tratamiento y almacenamiento de información_ informe de investigación.html -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">📑</div>
-            <div class="card-info">
-              <span class="tag">DOCUMENTO TÉCNICO COMPLEMENTARIO</span>
-              <h3>Tratamiento y Almacenamiento de Información — Informe de Investigación</h3>
-              <p>Normas, técnicas y documentación asociada aplicadas al talento humano. Análisis del ciclo de vida,
-                modelos de seguridad y marco normativo.</p>
-            </div>
-          </div>
-          <div class="doc-actions-bar">
-            <a href="Tratamiento y almacenamiento de información_ informe de investigación.html" target="_blank"
-              class="doc-btn doc-btn-primary">Abrir documento ↗</a>
-            <a href="Tratamiento y almacenamiento de información_ informe de investigación.html"
-              download="Tratamiento y almacenamiento de información_ informe de investigación.html"
-              class="doc-btn doc-btn-secondary">Descargar ⬇</a>
-            <button type="button"
-              onclick="printExternalDoc('Tratamiento y almacenamiento de información_ informe de investigación.html', 'frameIntroHtml')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="frameIntroHtml" src="Tratamiento y almacenamiento de información_ informe de investigación.html"
-              class="doc-preview-frame"
-              title="Previsualización: Tratamiento y almacenamiento de información - informe de investigación"></iframe>
+
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Tratamiento y almacenamiento de informaci&oacute;n
+          </h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual del reto: normas, t&eacute;cnicas, documentaci&oacute;n asociada y buenas
+            pr&aacute;cticas.
+          </p>
+        </div>
+        <div class="mapamental-actions">
+          <a href="#" id="mapaOpen" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            Abrir en pesta&ntilde;a
+          </a>
+          <a href="#" id="mapaDl" class="mapa-btn-dl" title="Descargar imagen">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            Descargar SVG
+          </a>
+        </div>
+      </div>
+
+      <div class="mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+          <div class="mapamental-img" id="mapaHost"></div>
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
           </div>
         </div>
-
-        <!-- Cuadro Derecho: Gobernanza_de_Datos_Byteon.pdf -->
-        <div class="doc-preview-card">
-          <div class="card-header-row">
-            <div class="card-icon">📊</div>
-            <div class="card-info">
-              <span class="tag">PRESENTACIÓN INSTITUCIONAL PDF</span>
-              <h3>Gobernanza de Datos Byteon</h3>
-              <p>Presentación técnica institucional sobre directrices, gobernanza y marcos de datos en el planeta
-                Byteon.</p>
-            </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Normas</span>
+            <span class="mapa-badge b-secondary">T&eacute;cnicas</span>
+            <span class="mapa-badge b-tertiary">Documentaci&oacute;n</span>
           </div>
-          <div class="doc-actions-bar">
-            <a href="Gobernanza_de_Datos_Byteon.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir presentación
-              ↗</a>
-            <a href="Gobernanza_de_Datos_Byteon.pdf" download="Gobernanza_de_Datos_Byteon.pdf"
-              class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
-            <button type="button" onclick="printExternalDoc('Gobernanza_de_Datos_Byteon.pdf', 'frameIntroPdf')"
-              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
-          </div>
-          <div class="doc-preview-container">
-            <iframe id="frameIntroPdf" src="Gobernanza_de_Datos_Byteon.pdf#toolbar=1&navpanes=0"
-              class="doc-preview-frame" title="Previsualización: Gobernanza de Datos Byteon"></iframe>
-          </div>
+          <span class="mapa-note">Diagrama SVG generado en la p&aacute;gina</span>
         </div>
       </div>
     </section>
@@ -2515,11 +2513,66 @@
         </iframe></div>
     </section>
     <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Documentos PDF de referencia sobre tratamiento y
-        almacenamiento de información, y sobre las normas ISO vigentes y esperadas.</p>
       <img src="tratamiento4.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
         onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../tratamiento4.png';}">
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <p style="color:var(--ink-soft);margin-bottom:14px;">Documentos PDF de referencia sobre tratamiento y
+        almacenamiento de información, y sobre las normas ISO vigentes y esperadas.</p>
+      <!-- Cuadros con previsualización, descarga, apertura e impresión de documentos -->
+      <div class="intro-preview-grid">
+        <!-- Cuadro Izquierdo: Tratamiento y almacenamiento de información_ informe de investigación.html -->
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📑</div>
+            <div class="card-info">
+              <span class="tag">DOCUMENTO TÉCNICO COMPLEMENTARIO</span>
+              <h3>Tratamiento y Almacenamiento de Información — Informe de Investigación</h3>
+              <p>Normas, técnicas y documentación asociada aplicadas al talento humano. Análisis del ciclo de vida,
+                modelos de seguridad y marco normativo.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Tratamiento y almacenamiento de información_ informe de investigación.html" target="_blank"
+              class="doc-btn doc-btn-primary">Abrir documento ↗</a>
+            <a href="Tratamiento y almacenamiento de información_ informe de investigación.html"
+              download="Tratamiento y almacenamiento de información_ informe de investigación.html"
+              class="doc-btn doc-btn-secondary">Descargar ⬇</a>
+            <button type="button"
+              onclick="printExternalDoc('Tratamiento y almacenamiento de información_ informe de investigación.html', 'frameIntroHtml')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameIntroHtml" src="Tratamiento y almacenamiento de información_ informe de investigación.html"
+              class="doc-preview-frame"
+              title="Previsualización: Tratamiento y almacenamiento de información - informe de investigación"></iframe>
+          </div>
+        </div>
+
+        <!-- Cuadro Derecho: Gobernanza_de_Datos_Byteon.pdf -->
+        <div class="doc-preview-card">
+          <div class="card-header-row">
+            <div class="card-icon">📊</div>
+            <div class="card-info">
+              <span class="tag">PRESENTACIÓN INSTITUCIONAL PDF</span>
+              <h3>Gobernanza de Datos Byteon</h3>
+              <p>Presentación técnica institucional sobre directrices, gobernanza y marcos de datos en el planeta
+                Byteon.</p>
+            </div>
+          </div>
+          <div class="doc-actions-bar">
+            <a href="Gobernanza_de_Datos_Byteon.pdf" target="_blank" class="doc-btn doc-btn-primary">Abrir presentación
+              ↗</a>
+            <a href="Gobernanza_de_Datos_Byteon.pdf" download="Gobernanza_de_Datos_Byteon.pdf"
+              class="doc-btn doc-btn-secondary">Descargar PDF ⬇</a>
+            <button type="button" onclick="printExternalDoc('Gobernanza_de_Datos_Byteon.pdf', 'frameIntroPdf')"
+              class="doc-btn doc-btn-print">Imprimir 🖨️</button>
+          </div>
+          <div class="doc-preview-container">
+            <iframe id="frameIntroPdf" src="Gobernanza_de_Datos_Byteon.pdf#toolbar=1&navpanes=0"
+              class="doc-preview-frame" title="Previsualización: Gobernanza de Datos Byteon"></iframe>
+          </div>
+        </div>
+      </div>
       <div class="material-grid"><a href="manual-tratamiento-almacenamiento-hr.pdf" target="_blank"
           class="material-card">
           <div class="material-icon">📄</div>
@@ -2915,65 +2968,6 @@
         </div>
       </div>
     </section>
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Tratamiento y almacenamiento de informaci&oacute;n
-          </h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual del reto: normas, t&eacute;cnicas, documentaci&oacute;n asociada y buenas
-            pr&aacute;cticas.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <a href="#" id="mapaOpen" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir en pesta&ntilde;a
-          </a>
-          <a href="#" id="mapaDl" class="mapa-btn-dl" title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar SVG
-          </a>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <div class="mapamental-img" id="mapaHost"></div>
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Normas</span>
-            <span class="mapa-badge b-secondary">T&eacute;cnicas</span>
-            <span class="mapa-badge b-tertiary">Documentaci&oacute;n</span>
-          </div>
-          <span class="mapa-note">Diagrama SVG generado en la p&aacute;gina</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA DE EVIDENCIAS BYTEON -->
     <section data-section="aduana">
       <div class="aduana-wrapper">
@@ -3178,16 +3172,16 @@
     const ITEMS = [
       { text: "Estándar internacional que establece cómo implementar un Sistema de Gestión de Seguridad de la Información (SGSI) y garantiza la tríada CID.", type: "primaria", explain: "Es la ISO 27001: una norma que fija los requisitos de seguridad de la información." },
       { text: "Ley 1581 de 2012 en Colombia, que obliga a tratar los datos personales con el consentimiento del titular.", type: "primaria", explain: "Es una norma legal (Habeas Data), equivalente al GDPR europeo." },
-      { text: "Cláusula 7.5 que exige controlar la información documentada para saber quién aprobó un contrato y usar la versión más reciente de un formato.", type: "primaria", explain: "Es un requisito de la norma ISO 9001 que da trazabilidad." },
-      { text: "Reglamento General de Protección de Datos de la Unión Europea, que establece pautas para proteger datos personales.", type: "primaria", explain: "El GDPR es una norma de protección de datos personales." },
-      { text: "Convertir los resultados de exámenes médicos ocupacionales en un código secreto (AES-256) para que solo el médico y el empleado puedan abrirlos.", type: "secundaria", explain: "Es cifrado: una técnica que protege la información al almacenarla y transmitirla." },
+      { text: "Cláusula 7.5 que exige el control de la información documentada y su trazabilidad.", type: "primaria", explain: "Es un requisito de la norma ISO 9001: control de la información documentada y trazabilidad." },
+      { text: "Reglamento europeo (GDPR) que, igual que Habeas Data, exige tratar los datos personales con consentimiento del titular.", type: "primaria", explain: "El GDPR es una norma de protección de datos personales." },
+      { text: "Convertir los exámenes médicos en un código secreto (AES-256) para que solo los abran el titular y el área de salud.", type: "secundaria", explain: "Es cifrado: una técnica que protege la información al almacenarla y transmitirla." },
       { text: "Crear un índice interno para hallar «Ingeniero Industrial Bilingüe» entre 10.000 hojas de vida en un segundo.", type: "secundaria", explain: "Es indexación: una técnica que acelera las búsquedas." },
-      { text: "Guardar historias laborales en servidores remotos accesibles por internet para que un reclutador en Bogotá y un gerente en Medellín las vean a la vez.", type: "secundaria", explain: "Es almacenamiento en la nube: una técnica de acceso remoto y colaboración." },
-      { text: "Reducir hasta un 40 % el peso de expedientes históricos con ZIP o RAR antes de subirlos al repositorio.", type: "secundaria", explain: "Es compresión de datos: una técnica que ahorra espacio y costos." },
-      { text: "Documento maestro que fija reglas como «Escritorios limpios y pantallas bloqueadas».", type: "terciaria", explain: "Es la Política de Seguridad de la Información (PSI), parte de la documentación asociada." },
-      { text: "Archivo generado automáticamente que registra usuario, fecha, hora, IP y acción (lectura o descarga) y sirve de «caja negra» ante una filtración.", type: "terciaria", explain: "Es un registro de auditoría (log): evidencia documental del sistema." },
-      { text: "Paso a paso para bloquear, en máximo 2 horas, los accesos a correo y bases de datos de un empleado que renunció.", type: "terciaria", explain: "Es un manual de procedimiento (SOP): documenta cómo hacer el proceso." },
-      { text: "Documento que detalla la evaluación de los sistemas de información para verificar su cumplimiento con las normas establecidas.", type: "terciaria", explain: "Es un informe de auditoría, parte de la documentación asociada." }
+      { text: "Guardar los expedientes en servidores remotos para tener acceso remoto en tiempo real, frente a un disco duro con mayor control físico.", type: "secundaria", explain: "Es almacenamiento en la nube: una técnica de acceso remoto en tiempo real." },
+      { text: "Reducir hasta un 40 % el peso de expedientes históricos con ZIP o RAR.", type: "secundaria", explain: "Es compresión de datos: una técnica que reduce el peso de los archivos." },
+      { text: "Documento de políticas de seguridad con reglas como «Escritorios limpios y pantallas bloqueadas».", type: "terciaria", explain: "Es la Política de Seguridad de la Información (PSI), parte de la documentación asociada." },
+      { text: "Registro que guarda usuario, fecha, hora, IP y acción realizada; es la «caja negra» del sistema.", type: "terciaria", explain: "Es un registro de auditoría (LOG): evidencia documental del sistema." },
+      { text: "Paso a paso para bloquear los accesos en máximo 2 horas tras la desvinculación de un empleado.", type: "terciaria", explain: "Es un manual de procedimiento (SOP): documenta cómo hacer el proceso." },
+      { text: "Informes de auditoría y manuales de usuario que acompañan el tratamiento de la información.", type: "terciaria", explain: "Son informes de auditoría y manuales de usuario, parte de la documentación asociada." }
     ];
 
     // ---------- Registro del aprendiz (capturado en index.html) ----------
@@ -3272,28 +3266,28 @@
       Object.entries(evalPanels).forEach(([key, panel]) => panel.classList.toggle('active', key === b.dataset.eval));
     }));
 
-    // ---------- Evaluador: banco de preguntas (tomadas de los PDF del reto) ----------
+    // ---------- Evaluador: banco de preguntas (tomadas de las pestañas «Normas, técnicas y documentación» e «ISO 2025–2026») ----------
     // Tipos: single (opción única), tf (falso/verdadero), sel (listas desplegables), drag (arrastrar tarjetas),
     // mem (concéntrese), multi (selección múltiple). Cada pregunta vale 0, 1 o 2 puntos.
     const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
     const shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1));[a[i], a[j]] = [a[j], a[i]]; } return a; };
     const QS = {
       general: [
-        { t: 'single', k: 'Tríada CID (ISO 27001)', q: 'Un empleado de nómina modifica sin autorización una cifra del desprendible ya calculado. ¿Qué pilar de la tríada CID de la ISO 27001 se vulneró?', o: ['Confidencialidad', 'Integridad', 'Disponibilidad', 'Trazabilidad'], a: 1, e: 'Integridad: garantiza que las cifras de la nómina no sean alteradas accidental o maliciosamente tras su cálculo. La confidencialidad limita quién ve los datos y la disponibilidad asegura que se pueda acceder a ellos.' },
-        { t: 'tf', k: 'Habeas Data y consentimiento', q: 'Como un candidato envió su hoja de vida, la empresa puede usar su correo para enviarle publicidad y compartir el currículum con terceros.', a: false, e: 'Falso. Según la Ley 1581 de 2012 y el GDPR, los datos se tratan con el consentimiento del titular: no se comparte el currículum ni se usa el correo para publicidad, y se firma una «Autorización de Tratamiento de Datos» antes de estudios de seguridad o de verificar referencias.' },
-        { t: 'sel', k: 'ISO 9001 e información documentada', q: 'Completa la idea con las listas desplegables.', rows: ['La cláusula [] de la ISO 9001 exige controlar la [], lo que en Talento Humano permite tener [].'], opts: [['4.1', '7.5', '9.1'], ['información documentada', 'publicidad de la empresa', 'velocidad de internet'], ['trazabilidad', 'anonimato', 'aislamiento']], a: [1, 0, 0], e: 'La cláusula 7.5 de ISO 9001 pide controlar la información documentada: así se sabe quién aprobó un contrato, en qué fecha se firmó y se usa la versión más reciente del «Formato de Inducción».' },
-        { t: 'drag', k: 'Relación norma – concepto', q: 'Arrastra cada tarjeta a la norma con la que se relaciona.', b: ['ISO 27001', 'GDPR / Habeas Data', 'ISO 9001'], c: [['Sistema de Gestión de Seguridad de la Información (SGSI)', 0], ['Confidencialidad, integridad y disponibilidad', 0], ['Consentimiento del titular para tratar sus datos', 1], ['Autorización de tratamiento antes de verificar referencias', 1], ['Control de versiones de formatos, p. ej. el de inducción', 2], ['Trazabilidad de quién aprobó un contrato y cuándo', 2]], e: 'ISO 27001: SGSI y tríada CID. GDPR / Habeas Data: consentimiento y autorización del titular. ISO 9001 (7.5): información documentada, versiones y trazabilidad.' },
-        { t: 'mem', k: 'Concéntrese de normas', q: 'Encuentra las parejas: cada norma con su enfoque. Voltea dos tarjetas por turno.', p: [['ISO 27001', 'Seguridad de la información (SGSI)'], ['GDPR', 'Protección de datos personales en la Unión Europea'], ['ISO 9001', 'Gestión de la calidad e información documentada'], ['ISO 22301', 'Continuidad del negocio']], e: 'Cada norma tiene un enfoque distinto: 27001 protege la información, el GDPR protege a las personas titulares de los datos, 9001 gestiona la calidad y 22301 la continuidad del negocio.' },
-        { t: 'single', k: 'Actualización ISO/IEC 27001', q: 'Según el documento de ISO 2025, ¿qué agrega la Enmienda 1:2024 a la ISO/IEC 27001:2022?', o: ['Considerar el cambio climático en el contexto (4.1) y las partes interesadas', 'Elevar los controles del Anexo A de 93 a 114', 'Eliminar la evaluación de riesgos', 'Exigir certificar todos los sistemas de IA'], a: 0, e: 'La enmienda pide incluir el cambio climático al analizar el contexto y las partes interesadas, y reflejarlo en riesgos, oportunidades y continuidad.' },
+        { t: 'single', k: 'Tríada CID (ISO 27001)', q: '¿Qué norma establece el SGSI y la tríada CID (confidencialidad, integridad, disponibilidad)?', o: ['ISO 27001', 'ISO 9001', 'GDPR / Habeas Data', 'ISO/IEC 27018'], a: 0, e: 'ISO 27001: norma del Sistema de Gestión de Seguridad de la Información (SGSI) y de la tríada CID (confidencialidad, integridad, disponibilidad).' },
+        { t: 'tf', k: 'Habeas Data y consentimiento', q: 'Como un candidato envió su hoja de vida, la empresa puede tratar sus datos personales sin necesitar su consentimiento.', a: false, e: 'Falso. Según el GDPR y Habeas Data (Ley 1581 de 2012), los datos personales se tratan con el consentimiento del titular; por ejemplo, se firma la «Autorización de Tratamiento de Datos» antes de un estudio de seguridad.' },
+        { t: 'sel', k: 'ISO 9001 e información documentada', q: 'Completa la idea con las listas desplegables.', rows: ['La cláusula [] de la ISO 9001 exige el control de la [], lo que permite tener [].'], opts: [['4.1', '7.5', '9.1'], ['información documentada', 'publicidad de la empresa', 'velocidad de internet'], ['trazabilidad', 'anonimato', 'aislamiento']], a: [1, 0, 0], e: 'La cláusula 7.5 de ISO 9001 se centra en el control de la información documentada y su trazabilidad.' },
+        { t: 'drag', k: 'Relación norma – concepto', q: 'Arrastra cada tarjeta a la norma con la que se relaciona.', b: ['ISO 27001', 'GDPR / Habeas Data', 'ISO 9001'], c: [['Sistema de Gestión de Seguridad de la Información (SGSI)', 0], ['Confidencialidad, integridad y disponibilidad', 0], ['Tratar datos personales con consentimiento del titular', 1], ['Firmar la «Autorización de Tratamiento de Datos» antes de un estudio de seguridad', 1], ['Cláusula 7.5: control de la información documentada', 2], ['Trazabilidad de la información documentada', 2]], e: 'ISO 27001: SGSI y tríada CID. GDPR / Habeas Data: consentimiento del titular y autorización de tratamiento. ISO 9001 (7.5): control de la información documentada y trazabilidad.' },
+        { t: 'mem', k: 'Concéntrese de normas', q: 'Encuentra las parejas: cada norma con su enfoque. Voltea dos tarjetas por turno.', p: [['ISO 27001', 'SGSI y tríada CID'], ['GDPR / Habeas Data', 'Tratar datos personales con consentimiento del titular'], ['ISO 9001 (7.5)', 'Control de la información documentada y trazabilidad'], ['ISO/IEC 27018', 'Protección de datos personales (PII) en nubes públicas']], e: 'ISO 27001 trata el SGSI y la tríada CID; GDPR / Habeas Data, el consentimiento del titular; ISO 9001 (7.5), la información documentada y su trazabilidad; ISO/IEC 27018, la protección de PII en nubes públicas.' },
+        { t: 'single', k: 'Actualización ISO/IEC 27001', q: 'Según la pestaña ISO 2025–2026, ¿qué pide la Enmienda 1:2024 a la ISO/IEC 27001:2022?', o: ['Considerar el cambio climático en el contexto (4.1) y las partes interesadas (4.2)', 'Elevar los controles del Anexo A de 93 a 114', 'Eliminar la evaluación de riesgos', 'Exigir certificar todos los sistemas de IA'], a: 0, e: 'La enmienda pide considerar el cambio climático en el contexto (4.1) y las partes interesadas (4.2).' },
         { t: 'sel', k: 'Cambios esperados ISO 9001:2026', q: 'Une cada capítulo con el cambio esperado que presenta el material.', rows: ['Capítulo 4 · Contexto: []', 'Capítulo 5 · Liderazgo: []', 'Capítulo 8 · Operación: []', 'Capítulo 9 · Evaluación del desempeño: []'], opts: (() => { const o = ['Sostenibilidad e impacto ambiental en el análisis', 'Resiliencia y liderazgo ético', 'Trazabilidad digital en tiempo real', 'Nuevos indicadores y auditorías digitales']; return [o, o, o, o]; })(), a: [0, 1, 2, 3], e: 'Cap. 4: sostenibilidad en el contexto. Cap. 5: resiliencia y liderazgo ético. Cap. 8: trazabilidad digital en tiempo real. Cap. 9: indicadores ambientales y sociales, evaluación con big data y auditorías digitales.' }
       ],
       tecnico: [
-        { t: 'single', k: 'Cifrado', q: 'Los resultados de los exámenes médicos ocupacionales deben viajar por correo y solo el médico de la empresa y el empleado deben poder abrirlos. ¿Qué técnica aplicas?', o: ['Cifrado (AES-256)', 'Compresión (ZIP)', 'Indexación', 'Base de datos relacional'], a: 0, e: 'El cifrado convierte la información legible en un código secreto; solo quien tiene la clave puede abrir el archivo. La compresión solo reduce el peso y la indexación solo agiliza las búsquedas.' },
-        { t: 'tf', k: 'Compresión de datos', q: 'Comprimir con ZIP o RAR las historias laborales de empleados retirados puede reducir hasta cerca de un 40 % su peso antes de subirlas al repositorio.', a: true, e: 'Verdadero. La compresión reduce el peso de cientos de PDF escaneados y ahorra costos de almacenamiento en disco duro o nube.' },
-        { t: 'sel', k: 'Bases de datos relacionales', q: 'Completa la idea con las listas desplegables.', rows: ['Un ERP de RR.HH. usa una base de datos [] donde la tabla «Empleados» se cruza con la tabla [] para calcular la [] sin cruzar archivos de Excel a mano.'], opts: [['relacional (SQL)', 'de imágenes', 'de audio'], ['Incapacidades', 'Publicidad', 'Fondos de pantalla'], ['nómina', 'contraseña', 'licencia de software']], a: [0, 0, 0], e: 'Las bases de datos relacionales organizan la información en tablas conectadas (MySQL, PostgreSQL), lo que permite cruzar Empleados con Incapacidades y calcular la nómina automáticamente.' },
-        { t: 'drag', k: 'Documentación asociada (PSI, LOG, SOP)', q: 'Arrastra cada tarjeta al documento que describe.', b: ['PSI · Política de seguridad', 'LOG · Registro de auditoría', 'SOP · Manual de procedimiento'], c: [['«Escritorios limpios y pantallas bloqueadas»', 0], ['Documento maestro con las reglas de juego de la empresa', 0], ['Muestra usuario, fecha, hora, IP y acción de lectura o descarga', 1], ['«Caja negra» del sistema ante una filtración de datos', 1], ['Bloquear los accesos en máximo 2 horas tras una renuncia', 2], ['Paso a paso para que el proceso no dependa de la memoria de una persona', 2]], e: 'PSI: reglas generales de seguridad. LOG: rastro automático de quién hizo qué y cuándo. SOP: procedimiento paso a paso.' },
-        { t: 'mem', k: 'Concéntrese de técnicas', q: 'Encuentra las parejas: cada técnica con su ejemplo.', p: [['Indexación', 'Buscar «Ingeniero Industrial Bilingüe» entre 10.000 hojas de vida en 1 segundo'], ['Almacenamiento en la nube', 'Reclutador en Bogotá y gerente en Medellín ven el mismo portafolio'], ['Copia de seguridad', 'Copia de los datos originales para recuperarlos si se pierden o dañan'], ['Disco duro', 'Dispositivo físico: menos flexible que la nube pero con más control de seguridad']], e: 'Indexación acelera consultas; la nube facilita el acceso remoto; la copia de seguridad permite recuperar datos; el disco duro ofrece mayor control físico.' },
-        { t: 'multi', k: 'Documentación asociada', q: 'Marca TODOS los documentos que forman parte de la documentación asociada al tratamiento y almacenamiento de información.', o: ['Políticas de seguridad de la información', 'Registros de auditoría', 'Manuales de procedimiento', 'Informes de auditoría', 'Catálogo de productos de la empresa', 'Plan de vacaciones del gerente'], a: [0, 1, 2, 3], e: 'La documentación asociada incluye políticas, registros e informes de auditoría, manuales de procedimiento y manuales de usuario. El catálogo de productos y el plan de vacaciones no regulan el tratamiento de datos.' },
+        { t: 'single', k: 'Cifrado', q: 'Los resultados de los exámenes médicos ocupacionales solo deben poder abrirlos el titular y el área de salud. ¿Qué técnica aplicas?', o: ['Cifrado (AES-256)', 'Compresión (ZIP)', 'Indexación', 'Base de datos relacional'], a: 0, e: 'Cifrado (AES-256): protege los exámenes médicos para que solo los abran el titular y el área de salud.' },
+        { t: 'tf', k: 'Compresión de datos', q: 'Comprimir con ZIP o RAR los expedientes históricos puede reducir hasta un 40 % su peso.', a: true, e: 'Verdadero. La compresión (ZIP, RAR) reduce hasta un 40 % el peso de expedientes históricos.' },
+        { t: 'sel', k: 'Bases de datos relacionales', q: 'Completa la idea con las listas desplegables.', rows: ['Una base de datos [] conecta tablas, por ejemplo la tabla «Empleados» con la tabla [].'], opts: [['relacional (SQL)', 'de imágenes', 'de audio'], ['Incapacidades', 'Publicidad', 'Fondos de pantalla']], a: [0, 0], e: 'Las bases de datos relacionales (SQL) usan tablas conectadas, por ejemplo Empleados ↔ Incapacidades.' },
+        { t: 'drag', k: 'Documentación asociada (PSI, LOG, SOP)', q: 'Arrastra cada tarjeta al documento que describe.', b: ['PSI · Política de seguridad', 'LOG · Registro de auditoría', 'SOP · Manual de procedimiento'], c: [['«Escritorios limpios y pantallas bloqueadas»', 0], ['Políticas de seguridad de la información', 0], ['Muestra usuario, fecha, hora, IP y acción', 1], ['«Caja negra» del sistema', 1], ['Bloquear los accesos en máximo 2 horas tras una desvinculación', 2], ['Paso a paso de un procedimiento', 2]], e: 'PSI: políticas de seguridad. LOG: usuario, fecha, hora, IP y acción (la «caja negra» del sistema). SOP: paso a paso del procedimiento.' },
+        { t: 'mem', k: 'Concéntrese de técnicas', q: 'Encuentra las parejas: cada técnica con su ejemplo.', p: [['Indexación', 'Buscar «Ingeniero Industrial Bilingüe» entre 10.000 hojas de vida en 1 segundo'], ['Nube', 'Acceso remoto en tiempo real'], ['Copia de seguridad', 'Copia de los datos originales para recuperarlos si se pierden o dañan'], ['Disco duro', 'Mayor control físico']], e: 'Indexación: búsquedas rápidas; nube: acceso remoto en tiempo real; copia de seguridad: recuperar los datos originales; disco duro: mayor control físico.' },
+        { t: 'multi', k: 'Documentación asociada', q: 'Marca TODOS los documentos que forman parte de la documentación asociada al tratamiento y almacenamiento de información.', o: ['Políticas de seguridad de la información', 'Registros de auditoría', 'Manuales de procedimiento', 'Informes de auditoría', 'Catálogo de productos de la empresa', 'Plan de vacaciones del gerente'], a: [0, 1, 2, 3], e: 'La documentación asociada incluye políticas de seguridad, registros (LOG) e informes de auditoría, manuales de procedimiento (SOP) y manuales de usuario. El catálogo de productos y el plan de vacaciones no forman parte de ella.' },
         { t: 'sel', k: 'Clasificación de la información', q: 'Ordena los niveles de criticidad de la información, del menos al más crítico.', rows: ['Nivel 1 (menos crítico): []', 'Nivel 2: []', 'Nivel 3: []', 'Nivel 4 (más crítico): []'], opts: (() => { const o = ['Pública', 'Interna', 'Confidencial', 'Restringida']; return [o, o, o, o]; })(), a: [0, 1, 2, 3], e: 'La información se clasifica según su criticidad: pública, interna, confidencial o restringida. Además, el privilegio mínimo da a cada usuario solo el acceso que necesita.' }
       ]
     };

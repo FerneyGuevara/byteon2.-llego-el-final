@@ -340,11 +340,12 @@
 
     /* ---------- Material de apoyo ---------- */
     .material-banner-img {
-      max-width: 240px;
+      max-width: 320px;
+      width: 100%;
       height: auto;
       border-radius: 12px;
       display: block;
-      margin: 14px 0 22px;
+      margin: 0 0 14px;
       box-shadow: 0 6px 18px rgba(20, 33, 61, 0.1);
     }
 
@@ -2227,7 +2228,7 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="tipos">Modelos de SGBD</button>
         <button data-section="informatica">SGBD en la práctica</button>
         <button data-section="evaluador">Evaluador</button>
@@ -2235,7 +2236,6 @@
         <button data-section="talleres">Talleres</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduanas">Aduanas</button>
       </nav>
     </div>
@@ -2264,7 +2264,7 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — Matriz de conocimiento de Byteon (PDF)</button>
             <button data-goto="principal">📖 Material Principal — Bases de Datos (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 5 documentos técnicos de referencia</button>
+            <button data-goto="material">📂 Documentos Complementarios — investigación, presentación y 4 documentos técnicos de referencia</button>
             <button data-goto="tipos">📚 Modelos de SGBD — relacional, NoSQL y en la nube</button>
             <button data-goto="informatica">💻 SGBD en la práctica — arquitectura ANSI-SPARC y modelo
               relacional</button>
@@ -2273,11 +2273,171 @@
             <button data-goto="talleres">&#128221; Talleres &mdash; Taller Bases de Datos ACCESS (PDF)</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — auditoría exprés de una base de datos</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental - Esquema conceptual de los SGBD</button>
             <button data-goto="aduanas">🚀 Aduanas — Entrega de evidencias y acumulador de NEXs</button>
           </div>
         </div>
       </div>
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Gestores de Bases de Datos</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual de los componentes de un SGBD, los niveles ANSI-SPARC, los modelos de bases de
+            datos y los principios ACID.
+          </p>
+        </div>
+      </div>
+      <div class="mapamental-card">
+        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar el diagrama en pantalla completa">
+          <svg viewBox="0 0 1000 620" xmlns="http://www.w3.org/2000/svg" class="mapamental-svg" role="img"
+            aria-label="Mapa mental de Gestores de Bases de Datos">
+            <rect x="0" y="0" width="1000" height="620" fill="#FAFAFA" />
+            <rect x="360" y="18" width="280" height="74" rx="14" fill="#14213D" />
+            <text x="500" y="50" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF"
+              font-family="sans-serif">SGBD</text>
+            <text x="500" y="74" text-anchor="middle" font-size="12" fill="#C9D3E8" font-family="sans-serif">Sistema
+              Gestor de Bases de Datos</text>
+            <path d="M 500 92 C 500 130, 149.0 110, 149.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
+            <path d="M 500 92 C 500 130, 383.0 110, 383.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
+            <path d="M 500 92 C 500 130, 617.0 110, 617.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
+            <path d="M 500 92 C 500 130, 851.0 110, 851.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
+            <rect x="44.0" y="148" width="210" height="44" rx="10" fill="#5B6472" />
+            <text x="149.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
+              font-family="sans-serif">Componentes</text>
+            <path d="M 149.0 192 L 149.0 210" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="44.0" y="210" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
+              stroke-opacity="0.35" />
+            <text x="149.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Diccionario de datos</text>
+            <path d="M 149.0 252 L 149.0 266" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="44.0" y="266" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
+              stroke-opacity="0.35" />
+            <text x="149.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">DDL
+              (definición)</text>
+            <path d="M 149.0 308 L 149.0 322" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="44.0" y="322" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
+              stroke-opacity="0.35" />
+            <text x="149.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">DML
+              (manipulación)</text>
+            <path d="M 149.0 364 L 149.0 378" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="44.0" y="378" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
+              stroke-opacity="0.35" />
+            <text x="149.0" y="404" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Administrador (DBA)</text>
+            <rect x="278.0" y="148" width="210" height="44" rx="10" fill="#155A50" />
+            <text x="383.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
+              font-family="sans-serif">Niveles ANSI-SPARC</text>
+            <path d="M 383.0 192 L 383.0 210" stroke="#155A50" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="278.0" y="210" width="210" height="42" rx="8" fill="#E8F3F1" stroke="#155A50"
+              stroke-opacity="0.35" />
+            <text x="383.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Externo (usuario)</text>
+            <path d="M 383.0 252 L 383.0 266" stroke="#155A50" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="278.0" y="266" width="210" height="42" rx="8" fill="#E8F3F1" stroke="#155A50"
+              stroke-opacity="0.35" />
+            <text x="383.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Conceptual (negocio)</text>
+            <path d="M 383.0 308 L 383.0 322" stroke="#155A50" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="278.0" y="322" width="210" height="42" rx="8" fill="#E8F3F1" stroke="#155A50"
+              stroke-opacity="0.35" />
+            <text x="383.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Interno (almacenamiento)</text>
+            <rect x="512.0" y="148" width="210" height="44" rx="10" fill="#9C6D20" />
+            <text x="617.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
+              font-family="sans-serif">Modelos de SGBD</text>
+            <path d="M 617.0 192 L 617.0 210" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="512.0" y="210" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
+              stroke-opacity="0.35" />
+            <text x="617.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Relacional (SQL)</text>
+            <path d="M 617.0 252 L 617.0 266" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="512.0" y="266" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
+              stroke-opacity="0.35" />
+            <text x="617.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">NoSQL
+              (documental)</text>
+            <path d="M 617.0 308 L 617.0 322" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="512.0" y="322" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
+              stroke-opacity="0.35" />
+            <text x="617.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">En la
+              nube</text>
+            <path d="M 617.0 364 L 617.0 378" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="512.0" y="378" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
+              stroke-opacity="0.35" />
+            <text x="617.0" y="404" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Jerárquico / en red</text>
+            <rect x="746.0" y="148" width="210" height="44" rx="10" fill="#B14536" />
+            <text x="851.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
+              font-family="sans-serif">Principios ACID</text>
+            <path d="M 851.0 192 L 851.0 210" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="746.0" y="210" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
+              stroke-opacity="0.35" />
+            <text x="851.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Atomicidad</text>
+            <path d="M 851.0 252 L 851.0 266" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="746.0" y="266" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
+              stroke-opacity="0.35" />
+            <text x="851.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Consistencia</text>
+            <path d="M 851.0 308 L 851.0 322" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="746.0" y="322" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
+              stroke-opacity="0.35" />
+            <text x="851.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Aislamiento</text>
+            <path d="M 851.0 364 L 851.0 378" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
+            <rect x="746.0" y="378" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
+              stroke-opacity="0.35" />
+            <text x="851.0" y="404" text-anchor="middle" font-size="12.5" fill="#1D2430"
+              font-family="sans-serif">Durabilidad</text>
+          </svg>
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
+          </div>
+        </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Relacional</span>
+            <span class="mapa-badge b-secondary">NoSQL</span>
+            <span class="mapa-badge b-tertiary">En la nube</span>
+          </div>
+          <span class="mapa-note">Diagrama generado a partir del Reto No. 1 de Byteon</span>
+        </div>
+      </div>
+    </section>
+    <!-- MATERIAL PRINCIPAL -->
+    <section data-section="principal">
+      <div class="pdf-viewer-header">
+        <div>
+          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Bases de Datos — Conceptos, componentes y propiedades ACID</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión.
+            Puedes consultarla directamente aquí o abrirla en pantalla completa.</p>
+        </div>
+        <div class="pdf-actions">
+          <a href="Bases_de_Datos.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana nueva ↗</a>
+          <a href="Bases_de_Datos.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
+        </div>
+      </div>
+      <div class="pdf-container">
+        <iframe src="Bases_de_Datos.pdf#toolbar=1&navpanes=0" class="pdf-frame" title="Bases de Datos PDF">
+          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="Bases_de_Datos.pdf" target="_blank">Haz
+              clic aquí para abrirlo</a>.</p>
+        </iframe>
+      </div>
+    </section>
+    <!-- MATERIAL DE APOYO -->
+    <section data-section="material">
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
+      <p style="color:var(--ink-soft);margin-bottom:14px;">Documentos PDF de referencia y estudio sobre bases de
+        datos, sus sistemas gestores y las herramientas ofimáticas que los ponen en práctica.</p>
+      <img src="GESTOR2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
+        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../GESTOR2.png';}">
       <div class="document-grid">
         <article class="material-card document-card">
           <div class="material-icon" aria-hidden="true">📄</div>
@@ -2315,35 +2475,6 @@
           </div>
         </article>
       </div>
-    </section>
-    <!-- MATERIAL PRINCIPAL -->
-    <section data-section="principal">
-      <div class="pdf-viewer-header">
-        <div>
-          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Bases de Datos — Conceptos, componentes y propiedades ACID</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión.
-            Puedes consultarla directamente aquí o abrirla en pantalla completa.</p>
-        </div>
-        <div class="pdf-actions">
-          <a href="Bases_de_Datos.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana nueva ↗</a>
-          <a href="Bases_de_Datos.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
-        </div>
-      </div>
-      <div class="pdf-container">
-        <iframe src="Bases_de_Datos.pdf#toolbar=1&navpanes=0" class="pdf-frame" title="Bases de Datos PDF">
-          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="Bases_de_Datos.pdf" target="_blank">Haz
-              clic aquí para abrirlo</a>.</p>
-        </iframe>
-      </div>
-    </section>
-    <!-- MATERIAL DE APOYO -->
-    <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Documentos PDF de referencia y estudio sobre bases de
-        datos, sus sistemas gestores y las herramientas ofimáticas que los ponen en práctica.</p>
-      <img src="GESTOR2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
-        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../GESTOR2.png';}">
       <div class="material-grid">
         <a href="MD_Recurso01_GeneralidadesBDv2.pdf" target="_blank" class="material-card">
           <div class="material-icon">📄</div>
@@ -2380,15 +2511,6 @@
             <span class="tag">DOCUMENTO 04</span>
             <h3>Material de Apoyo No 4</h3>
             <p>Access 2016 — Manual práctico: tablas, consultas, informes, formularios y relaciones de datos.</p>
-            <span class="material-btn">Abrir documento PDF ↗</span>
-          </div>
-        </a>
-        <a href="Gestores_de_Bases_de_Datos_-_Byteon.pdf" target="_blank" class="material-card">
-          <div class="material-icon">📄</div>
-          <div class="material-body">
-            <span class="tag">DOCUMENTO 05</span>
-            <h3>Material de Apoyo No 5</h3>
-            <p>Gestores de Bases de Datos — Byteon: guía integral, modelos, arquitectura y aplicación práctica.</p>
             <span class="material-btn">Abrir documento PDF ↗</span>
           </div>
         </a>
@@ -2708,9 +2830,9 @@
           </div>
           <div class="criteria" data-qtype="truefalse">
             <span class="qtype-tag">Verdadero o falso</span>
-            <h4>2. Redundancia y consistencia</h4>
-            <p>Un buen SGBD debe evitar la duplicación innecesaria de datos para mantener la integridad y la
-              consistencia de la información.</p>
+            <h4>2. Alcance de un SGBD</h4>
+            <p>Un SGBD no es solo un programa para guardar registros: permite capturar, validar, consultar,
+              proteger, actualizar y transformar datos en información útil para decidir.</p>
             <div class="scale">
               <label><input type="radio" name="g2" value="2"> Verdadero</label>
               <label><input type="radio" name="g2" value="0"> Falso</label>
@@ -2813,19 +2935,20 @@
         <form id="evalFormTecnico" data-max="14" data-kind="tecnico">
           <div class="criteria" data-qtype="radio">
             <span class="qtype-tag">Opción múltiple</span>
-            <h4>1. Exactitud</h4>
-            <p>¿Los valores del registro representan correctamente el hecho medido, sin errores evidentes?</p>
+            <h4>1. Validación en la captura</h4>
+            <p>¿El dato se valida al capturarse, antes de almacenarse en el SGBD (primer paso del ciclo de vida del
+              dato)?</p>
             <div class="scale">
-              <label><input type="radio" name="t1" value="0"> No</label>
-              <label><input type="radio" name="t1" value="1"> Parcialmente</label>
-              <label><input type="radio" name="t1" value="2"> Sí</label>
+              <label><input type="radio" name="t1" value="0"> No, el dato se guarda tal como se digita</label>
+              <label><input type="radio" name="t1" value="1"> Parcialmente, solo se validan algunos campos</label>
+              <label><input type="radio" name="t1" value="2"> Sí, se valida antes de almacenarse</label>
             </div>
           </div>
           <div class="criteria" data-qtype="truefalse">
             <span class="qtype-tag">Verdadero o falso</span>
-            <h4>2. Completitud</h4>
-            <p>La completitud se refiere a que estén presentes todos los campos, registros o periodos que se
-              esperan en la base de datos.</p>
+            <h4>2. Diccionario de datos</h4>
+            <p>El diccionario de datos contiene los metadatos de cada campo: descripción, longitud, permisos de
+              acceso y representación física.</p>
             <div class="scale">
               <label><input type="radio" name="t2" value="2"> Verdadero</label>
               <label><input type="radio" name="t2" value="0"> Falso</label>
@@ -2833,34 +2956,33 @@
           </div>
           <div class="criteria field-select" data-qtype="select">
             <span class="qtype-tag">Lista desplegable</span>
-            <h4>3. Identifica la dimensión de calidad</h4>
-            <p>Un mismo cliente aparece dos veces en la base, cada vez con un identificador distinto. ¿Qué
-              dimensión de calidad se está incumpliendo?</p>
+            <h4>3. Relación entre tablas</h4>
+            <p>En una base de datos relacional, ¿mediante qué se relacionan las tablas entre sí?</p>
             <select name="t3">
               <option value="">Selecciona una opción...</option>
-              <option value="2">Unicidad</option>
-              <option value="0">Actualidad</option>
-              <option value="0">Interoperabilidad</option>
+              <option value="2">Claves primarias y foráneas</option>
+              <option value="0">Un único padre por cada nodo (modelo jerárquico)</option>
+              <option value="0">Pares clave-valor</option>
             </select>
           </div>
           <div class="criteria field-select" data-qtype="select">
             <span class="qtype-tag">Lista desplegable</span>
-            <h4>4. Trazabilidad</h4>
-            <p>Selecciona la palabra que falta: la posibilidad de reconstruir el origen y las transformaciones
-              aplicadas a un dato se llama <strong>______</strong>.</p>
+            <h4>4. Ciclo de vida del dato</h4>
+            <p>Selecciona la palabra que falta: en el ciclo de vida de un dato dentro de un SGBD, el paso que
+              viene después del respaldo es la <strong>______</strong>.</p>
             <select name="t4">
               <option value="">Selecciona una opción...</option>
-              <option value="0">Unicidad</option>
-              <option value="0">Consistencia</option>
-              <option value="0">Interoperabilidad</option>
-              <option value="2">Trazabilidad</option>
+              <option value="0">Captura</option>
+              <option value="0">Validación</option>
+              <option value="0">Almacenamiento</option>
+              <option value="2">Auditoría</option>
             </select>
           </div>
           <div class="criteria" data-qtype="radio">
             <span class="qtype-tag">Opción múltiple</span>
             <h4>5. Consistencia</h4>
-            <p>¿El registro cumple las reglas esperadas (por ejemplo, que la fecha de fin no sea anterior a la de
-              inicio) sin contradecirse internamente?</p>
+            <p>¿Los cambios sobre el registro se hacen con transacciones válidas, que llevan al sistema de un
+              estado válido a otro igual de válido, respetando las reglas de negocio?</p>
             <div class="scale">
               <label><input type="radio" name="t5" value="0"> No</label>
               <label><input type="radio" name="t5" value="1"> Parcialmente</label>
@@ -3089,141 +3211,6 @@
         </article>
       </div>
     </section>
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Gestores de Bases de Datos</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual de los componentes de un SGBD, los niveles ANSI-SPARC, los modelos de bases de
-            datos y los principios ACID.
-          </p>
-        </div>
-      </div>
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar el diagrama en pantalla completa">
-          <svg viewBox="0 0 1000 620" xmlns="http://www.w3.org/2000/svg" class="mapamental-svg" role="img"
-            aria-label="Mapa mental de Gestores de Bases de Datos">
-            <rect x="0" y="0" width="1000" height="620" fill="#FAFAFA" />
-            <rect x="360" y="18" width="280" height="74" rx="14" fill="#14213D" />
-            <text x="500" y="50" text-anchor="middle" font-size="22" font-weight="800" fill="#FFFFFF"
-              font-family="sans-serif">SGBD</text>
-            <text x="500" y="74" text-anchor="middle" font-size="12" fill="#C9D3E8" font-family="sans-serif">Sistema
-              Gestor de Bases de Datos</text>
-            <path d="M 500 92 C 500 130, 149.0 110, 149.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
-            <path d="M 500 92 C 500 130, 383.0 110, 383.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
-            <path d="M 500 92 C 500 130, 617.0 110, 617.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
-            <path d="M 500 92 C 500 130, 851.0 110, 851.0 148" stroke="#B9C2D0" stroke-width="2" fill="none" />
-            <rect x="44.0" y="148" width="210" height="44" rx="10" fill="#5B6472" />
-            <text x="149.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
-              font-family="sans-serif">Componentes</text>
-            <path d="M 149.0 192 L 149.0 210" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="44.0" y="210" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
-              stroke-opacity="0.35" />
-            <text x="149.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Diccionario de datos</text>
-            <path d="M 149.0 252 L 149.0 266" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="44.0" y="266" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
-              stroke-opacity="0.35" />
-            <text x="149.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">DDL
-              (definición)</text>
-            <path d="M 149.0 308 L 149.0 322" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="44.0" y="322" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
-              stroke-opacity="0.35" />
-            <text x="149.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">DML
-              (manipulación)</text>
-            <path d="M 149.0 364 L 149.0 378" stroke="#5B6472" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="44.0" y="378" width="210" height="42" rx="8" fill="#F3F4F6" stroke="#5B6472"
-              stroke-opacity="0.35" />
-            <text x="149.0" y="404" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Administrador (DBA)</text>
-            <rect x="278.0" y="148" width="210" height="44" rx="10" fill="#155A50" />
-            <text x="383.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
-              font-family="sans-serif">Niveles ANSI-SPARC</text>
-            <path d="M 383.0 192 L 383.0 210" stroke="#155A50" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="278.0" y="210" width="210" height="42" rx="8" fill="#E8F3F1" stroke="#155A50"
-              stroke-opacity="0.35" />
-            <text x="383.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Externo (usuario)</text>
-            <path d="M 383.0 252 L 383.0 266" stroke="#155A50" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="278.0" y="266" width="210" height="42" rx="8" fill="#E8F3F1" stroke="#155A50"
-              stroke-opacity="0.35" />
-            <text x="383.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Conceptual (negocio)</text>
-            <path d="M 383.0 308 L 383.0 322" stroke="#155A50" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="278.0" y="322" width="210" height="42" rx="8" fill="#E8F3F1" stroke="#155A50"
-              stroke-opacity="0.35" />
-            <text x="383.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Interno (almacenamiento)</text>
-            <rect x="512.0" y="148" width="210" height="44" rx="10" fill="#9C6D20" />
-            <text x="617.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
-              font-family="sans-serif">Modelos de SGBD</text>
-            <path d="M 617.0 192 L 617.0 210" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="512.0" y="210" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
-              stroke-opacity="0.35" />
-            <text x="617.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Relacional (SQL)</text>
-            <path d="M 617.0 252 L 617.0 266" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="512.0" y="266" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
-              stroke-opacity="0.35" />
-            <text x="617.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">NoSQL
-              (documental)</text>
-            <path d="M 617.0 308 L 617.0 322" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="512.0" y="322" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
-              stroke-opacity="0.35" />
-            <text x="617.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430" font-family="sans-serif">En la
-              nube</text>
-            <path d="M 617.0 364 L 617.0 378" stroke="#9C6D20" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="512.0" y="378" width="210" height="42" rx="8" fill="#FBF1E1" stroke="#9C6D20"
-              stroke-opacity="0.35" />
-            <text x="617.0" y="404" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Jerárquico / en red</text>
-            <rect x="746.0" y="148" width="210" height="44" rx="10" fill="#B14536" />
-            <text x="851.0" y="175" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF"
-              font-family="sans-serif">Principios ACID</text>
-            <path d="M 851.0 192 L 851.0 210" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="746.0" y="210" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
-              stroke-opacity="0.35" />
-            <text x="851.0" y="236" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Atomicidad</text>
-            <path d="M 851.0 252 L 851.0 266" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="746.0" y="266" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
-              stroke-opacity="0.35" />
-            <text x="851.0" y="292" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Consistencia</text>
-            <path d="M 851.0 308 L 851.0 322" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="746.0" y="322" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
-              stroke-opacity="0.35" />
-            <text x="851.0" y="348" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Aislamiento</text>
-            <path d="M 851.0 364 L 851.0 378" stroke="#B14536" stroke-width="1.5" fill="none" opacity="0.55" />
-            <rect x="746.0" y="378" width="210" height="42" rx="8" fill="#FBEAE7" stroke="#B14536"
-              stroke-opacity="0.35" />
-            <text x="851.0" y="404" text-anchor="middle" font-size="12.5" fill="#1D2430"
-              font-family="sans-serif">Durabilidad</text>
-          </svg>
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Relacional</span>
-            <span class="mapa-badge b-secondary">NoSQL</span>
-            <span class="mapa-badge b-tertiary">En la nube</span>
-          </div>
-          <span class="mapa-note">Diagrama generado a partir del Reto No. 1 de Byteon</span>
-        </div>
-      </div>
-    </section>
     <!-- ADUANAS -->
     <section data-section="aduanas">
       <div class="aduana-wrapper">
@@ -3386,18 +3373,18 @@
   <script>
     // ---------- Data: item bank for the classification game ----------
     const ITEMS = [
-      { text: "Oracle Database, usado para la nómina corporativa multisede con transacciones bancarias exigentes.", type: "relacional", explain: "Organiza los datos en tablas relacionadas mediante claves; usa SQL y garantiza transacciones ACID." },
-      { text: "MySQL, gestor de código abierto muy usado en portales web como el de vacaciones y certificados.", type: "relacional", explain: "Es un gestor relacional (SQL) de código abierto, muy popular en aplicaciones web." },
-      { text: "Microsoft SQL Server, integrado con T-SQL para reportes de asistencia y nómina.", type: "relacional", explain: "Es un SGBD relacional empresarial que usa el lenguaje T-SQL." },
-      { text: "PostgreSQL, con transacciones atómicas, usado para tableros de indicadores de Talento Humano.", type: "relacional", explain: "Es relacional y objeto-relacional; explica el principio de transacciones \"todo o nada\"." },
-      { text: "MongoDB, guarda cada hoja de vida como un documento con campos que cambian de un cargo a otro.", type: "nosql", explain: "Es un gestor documental NoSQL: cada registro es un documento con esquema flexible." },
+      { text: "Oracle Database, una de las alternativas para nómina y contratos por su integridad, transacciones y auditoría.", type: "relacional", explain: "Organiza los datos en tablas relacionadas mediante claves; usa SQL y garantiza transacciones ACID." },
+      { text: "MySQL, una opción para un portal web con presupuesto limitado.", type: "relacional", explain: "Es un gestor relacional (SQL) con costos flexibles y ecosistema web." },
+      { text: "Microsoft SQL Server, una de las alternativas para nómina y contratos.", type: "relacional", explain: "Es un SGBD relacional (SQL) que ofrece integridad, transacciones y auditoría." },
+      { text: "PostgreSQL, con transacciones atómicas, usado para nómina y contratos.", type: "relacional", explain: "Es relacional (SQL); sus transacciones siguen el principio ACID de \"todo o nada\"." },
+      { text: "MongoDB, guarda expedientes como documentos con atributos variables.", type: "nosql", explain: "Es un gestor documental NoSQL: modelo flexible que requiere gobierno de datos." },
       { text: "Una base de datos orientada a documentos donde cada registro admite atributos distintos según el empleado.", type: "nosql", explain: "Describe el modelo documental NoSQL, sin estructura de tablas fija." },
       { text: "Un modelo de datos flexible tipo JSON/BSON, ideal para expedientes con estructura variable.", type: "nosql", explain: "JSON/BSON es el formato típico de las bases de datos documentales NoSQL." },
-      { text: "Un sistema clave-valor usado como caché para acelerar sesiones y configuraciones de un portal.", type: "nosql", explain: "Los sistemas clave-valor son un tipo de base de datos NoSQL orientada a velocidad." },
-      { text: "Firebase, sincroniza en tiempo real la marcación de asistencia desde el celular de cada aprendiz.", type: "nube", explain: "Es un servicio en la nube con sincronización instantánea, típico de apps móviles." },
-      { text: "Un servicio administrado en la nube que aplica reglas de lectura y escritura por rutas y condiciones.", type: "nube", explain: "Así funcionan las reglas de seguridad de plataformas en la nube como Firebase." },
-      { text: "Un portal de autoservicio donde el empleado consulta su certificado y el cambio se sincroniza al instante entre dispositivos.", type: "nube", explain: "La sincronización instantánea entre dispositivos es característica de los servicios en la nube." },
-      { text: "AWS Aurora, servicio de base de datos relacional administrado en la nube para alta disponibilidad.", type: "nube", explain: "Aunque el motor es relacional, se ofrece como servicio administrado en la nube con alta disponibilidad." }
+      { text: "Redis, un sistema de pares clave-valor.", type: "nosql", explain: "Redis es un ejemplo de base de datos NoSQL clave-valor." },
+      { text: "Firebase, usado en una aplicación móvil con sincronización instantánea.", type: "nube", explain: "Es una plataforma en la nube con sincronización instantánea para aplicaciones web y móviles." },
+      { text: "Un servicio administrado con reglas de seguridad integradas, que exige configurar reglas, autenticación y validación.", type: "nube", explain: "La nube no garantiza seguridad automática: necesita reglas, autenticación y validación correctas." },
+      { text: "Una plataforma gestionada que ofrece sincronización instantánea y alta disponibilidad para aplicaciones web y móviles.", type: "nube", explain: "La sincronización instantánea y la alta disponibilidad son características de las plataformas en la nube." },
+      { text: "AWS Aurora, plataforma gestionada de alta disponibilidad.", type: "nube", explain: "AWS Aurora es uno de los ejemplos de bases de datos en la nube y en tiempo real." }
     ];
     // ---------- Data: casos para la actividad presencial (auditoría exprés) ----------
     const CASES = [

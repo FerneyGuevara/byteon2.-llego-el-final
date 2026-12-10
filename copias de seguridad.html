@@ -2763,14 +2763,13 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="documentos">Documentos Complementarios</button>
         <button data-section="tipos">Tipos de copias</button>
         <button data-section="informatica">Estrategia y normativa</button>
         <button data-section="evaluador">Evaluador</button>
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2800,7 +2799,7 @@
           <div class="quick-links">
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial y documento de Byteon</button>
             <button data-goto="principal">&#128214; Material Principal - Copias de Seguridad Reto (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 5 documentos de referencia en PDF</button>
+            <button data-goto="documentos">📂 Documentos Complementarios — documento técnico, presentación y 5 documentos de referencia</button>
             <button data-goto="tipos">💾 Tipos de copias — completa, incremental, diferencial, nube</button>
             <button data-goto="informatica">🛡️ Estrategia y normativa — fases, regla 3-2-1, software, GDPR e ISO
               27001</button>
@@ -2808,12 +2807,101 @@
             <button data-goto="juego">🎮 Juego — clasifica 12 estrategias de copia</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — simulacro «Operación Rescate de Datos»</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — esquema conceptual completo</button>
             <button data-goto="aduana">🛃 Aduana — Sistema central de entrega y acumulación de NEXs</button>
           </div>
         </div>
       </div>
 
+
+      <!-- MAPA MENTAL -->
+      <div style="margin-top:32px;">
+        <div class="mapamental-header">
+          <div>
+            <span class="tag">ESQUEMA CONCEPTUAL</span>
+            <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Copias de Seguridad</h2>
+            <p style="color:var(--ink-soft);margin-bottom:0;">
+              Estructura visual completa del concepto, las fases, la regla 3-2-1, los tipos de copia, el software y el
+              marco normativo.
+            </p>
+          </div>
+          <div class="mapamental-actions">
+            <button type="button" id="mapaOpenBtn" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              Abrir original
+            </button>
+            <button type="button" id="mapaDlBtn" class="mapa-btn-dl" title="Descargar imagen">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Descargar PNG
+            </button>
+          </div>
+        </div>
+
+        <div class="mapamental-card">
+          <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
+            <div class="mapa-svg-holder" id="mapaHolder" style="width:100%;"></div>
+            <div class="mapa-zoom-overlay">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                <line x1="11" y1="8" x2="11" y2="14"></line>
+                <line x1="8" y1="11" x2="14" y2="11"></line>
+              </svg>
+              <span>Clic para ampliar</span>
+            </div>
+          </div>
+          <div class="mapamental-footer">
+            <div class="mapa-badges">
+              <span class="mapa-badge b-primary">Completa</span>
+              <span class="mapa-badge b-secondary">Incremental</span>
+              <span class="mapa-badge b-tertiary">Diferencial</span>
+            </div>
+            <span class="mapa-note">Diagrama: mapa-mental-copias-de-seguridad</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERIAL PRINCIPAL -->
+    <section data-section="principal">
+      <div class="pdf-viewer-header">
+        <div>
+          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Copias de Seguridad Reto &mdash; Material Principal</h2>
+
+          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión. Puedes
+            consultarlo directamente aquí o abrirlo en pantalla completa.</p>
+        </div>
+        <div class="pdf-actions">
+          <a href="copias de seguridad reto.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana
+            nueva ↗</a>
+          <a href="copias de seguridad reto.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
+        </div>
+      </div>
+
+      <div class="pdf-container">
+        <iframe src="copias de seguridad reto.pdf#toolbar=1&navpanes=0" class="pdf-frame"
+          title="Copias de Seguridad Reto PDF">
+          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="copias de seguridad reto.pdf"
+              target="_blank">Haz clic aquí para abrirlo</a>.</p>
+        </iframe>
+      </div>
+    </section>
+
+    <!-- MATERIAL DE APOYO -->
+    <!-- DOCUMENTOS COMPLEMENTARIOS -->
+    <section data-section="documentos">
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
       <!-- Cuadros con previsualización, descarga, apertura e impresión de documentos -->
       <div class="intro-preview-grid">
         <!-- Cuadro Izquierdo: Copias de seguridad_ informe de investigación.html -->
@@ -2869,44 +2957,8 @@
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- MATERIAL PRINCIPAL -->
-    <section data-section="principal">
-      <div class="pdf-viewer-header">
-        <div>
-          <span class="tag">DOCUMENTO BASE DE LA MISIÓN</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Copias de Seguridad Reto &mdash; Material Principal</h2>
-
-          <p style="color:var(--ink-soft);margin-bottom:0;">Lectura central para el desarrollo de la misión. Puedes
-            consultarlo directamente aquí o abrirlo en pantalla completa.</p>
-        </div>
-        <div class="pdf-actions">
-          <a href="copias de seguridad reto.pdf" target="_blank" class="pdf-btn-open">Abrir en ventana
-            nueva ↗</a>
-          <a href="copias de seguridad reto.pdf" download class="pdf-btn-dl">Descargar PDF ⬇</a>
-        </div>
-      </div>
-
-      <div class="pdf-container">
-        <iframe src="copias de seguridad reto.pdf#toolbar=1&navpanes=0" class="pdf-frame"
-          title="Copias de Seguridad Reto PDF">
-          <p>Tu navegador no permite previsualizar el PDF embebido. <a href="copias de seguridad reto.pdf"
-              target="_blank">Haz clic aquí para abrirlo</a>.</p>
-        </iframe>
-      </div>
-    </section>
-
-    <!-- MATERIAL DE APOYO -->
-    <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
-      <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia: un estudio
-        introductorio, tres guías institucionales de entidades del Distrito Capital y el Reglamento General de
-        Protección de Datos de la Unión Europea.</p>
-      <img src="copia2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
-        onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../copia2.png';}">
-
-      <div class="material-grid">
+      <div class="material-grid" style="margin-top:24px;">
         <a href="manual-estrategico-copias-de-seguridad.pdf" target="_blank" class="material-card">
           <div class="material-icon">📄</div>
           <div class="material-body">
@@ -3523,65 +3575,6 @@
       </div>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Copias de Seguridad</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual completa del concepto, las fases, la regla 3-2-1, los tipos de copia, el software y el
-            marco normativo.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <button type="button" id="mapaOpenBtn" class="mapa-btn-open" title="Abrir imagen en pestaña nueva">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-              <polyline points="15 3 21 3 21 9"></polyline>
-              <line x1="10" y1="14" x2="21" y2="3"></line>
-            </svg>
-            Abrir original
-          </button>
-          <button type="button" id="mapaDlBtn" class="mapa-btn-dl" title="Descargar imagen">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-              <polyline points="7 10 12 15 17 10"></polyline>
-              <line x1="12" y1="15" x2="12" y2="3"></line>
-            </svg>
-            Descargar PNG
-          </button>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer" id="mapaViewer" title="Haz clic para ampliar la imagen en pantalla completa">
-          <div class="mapa-svg-holder" id="mapaHolder" style="width:100%;"></div>
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Completa</span>
-            <span class="mapa-badge b-secondary">Incremental</span>
-            <span class="mapa-badge b-tertiary">Diferencial</span>
-          </div>
-          <span class="mapa-note">Diagrama: mapa-mental-copias-de-seguridad</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ADUANA DE EVIDENCIAS BYTEON -->
     <section data-section="aduana">
       <div class="aduana-wrapper">
         <iframe id="aduanaFrame" src="aduana.html" class="aduana-frame"
@@ -3743,9 +3736,9 @@
       { text: "Ahorra espacio de disco y se ejecuta muy rápido, aunque su restauración es más compleja porque requiere reunir la cadena completa de copias.", type: "incremental", explain: "Menor tiempo y espacio de respaldo, a cambio de una restauración más compleja." },
       { text: "Cada día ocupa más espacio que el modelo incremental, porque repite los cambios acumulados desde la última copia completa.", type: "diferencial", explain: "Al acumular cambios desde la completa, requiere más espacio diario que la incremental." },
       { text: "Cada semana se respalda toda la base de datos de nómina del ERP como punto de partida de los respaldos diarios de esa semana.", type: "completa", explain: "Es el respaldo total semanal (Full) sobre el que se apoyan las copias de los demás días." },
-      { text: "Copia los archivos creados o modificados desde el último backup normal y no los marca como respaldados; por eso cada ejecución vuelve a incluir los cambios acumulados.", type: "diferencial", explain: "No marca los archivos, así que siempre parte de la última copia normal (completa)." },
+      { text: "Las bases de datos se respaldan varias veces al día con los cambios acumulados desde la última copia completa, y una vez por semana con una copia completa.", type: "diferencial", explain: "Es la copia diferencial varias veces al día, combinada con una completa semanal." },
       { text: "Todos los días se sincroniza hacia el servidor alterno solo lo modificado desde la copia inmediatamente anterior, con el fin de ser eficientes en el uso del disco duro.", type: "incremental", explain: "Copiar solo lo modificado desde la copia previa es lo que define a la incremental (busca eficiencia de espacio)." },
-      { text: "Copia todos los archivos seleccionados del plan y el sistema marca cada uno como respaldado (bit de modificación en 0); para restaurar solo se necesita la más reciente.", type: "completa", explain: "Es la copia normal o completa: al restaurar basta con la copia más reciente." }
+      { text: "Clona el 100 % de los datos seleccionados y, para restaurar, solo se necesita la copia más reciente de este tipo.", type: "completa", explain: "Es la copia completa: clona el 100 % de los datos y para restaurar basta con la más reciente." }
     ];
 
     // ---------- Evaluadores: preguntas de 5 formatos ----------
@@ -3754,44 +3747,44 @@
       general: {
         formId: 'evalFormGeneral',
         kind: 'general',
-        intro: 'Prueba 1 · Conceptos, tipos y fases. Lecturas recomendadas: Manual Estratégico de Copias de Seguridad, documento de Byteon (LucIA) y Reto No 3.',
+        intro: 'Prueba 1 · Conceptos, tipos y fases. Lecturas recomendadas: pestañas Tipos de copias y Estrategia y normativa.',
         sections: [
           {
             type: 'single', title: 'Sección 1 · Única respuesta', badge: '3 puntos',
             help: '<b>Cómo se responde:</b> lee el enunciado y marca <b>una sola</b> opción. Al pedir el veredicto verás cuál era la correcta y por qué.',
             items: [
               {
-                id: 'g1', topic: 'Definición de backup', src: 'Reto No 3 · Definición',
-                q: 'Una copia de seguridad (backup) es…',
+                id: 'g1', topic: 'Copia completa', src: 'Tipos de copias · C-01',
+                q: '¿Qué tipo de copia clona el 100 % de los datos seleccionados, hayan cambiado o no, y crea un bloque de datos independiente?',
                 opts: [
-                  'Un duplicado de los datos originales de un sistema, guardado en un lugar seguro para poder recuperarlos si se pierden, se dañan o se corrompen.',
-                  'El traslado de los archivos viejos a otra carpeta para liberar espacio en el equipo.',
-                  'Un programa que impide que entren virus al computador.',
-                  'El envío de los archivos por correo a los compañeros para que estén informados.'],
+                  'Copia completa (Full o «normal»).',
+                  'Copia incremental.',
+                  'Copia diferencial.',
+                  'Copia en la nube (Cloud Backup).'],
                 ans: 0,
-                why: 'Un backup es una copia de los datos originales almacenada en un lugar seguro para su posterior recuperación. Mover archivos no es respaldar (el original deja de estar donde estaba) y un antivirus previene, pero no permite recuperar.'
+                why: 'La copia completa clona todos los datos seleccionados, hayan cambiado o no. Para restaurar solo se necesita la copia completa más reciente. La nube es una ubicación de la copia, no un tipo.'
               },
               {
-                id: 'g2', topic: 'Restauración en cadena (completa + incrementales)', src: 'Manual Estratégico · Análisis de caso',
-                q: 'Un ransomware cifra los equipos de Talento Humano un miércoles por la tarde. La entidad hace una copia Completa el viernes y copias Incrementales el lunes, el martes y el miércoles a mediodía. ¿Qué debe restaurar y en qué orden?',
+                id: 'g2', topic: 'Restauración en cadena (completa + incrementales)', src: 'Tipos de copias · C-02',
+                q: 'Según la pestaña Tipos de copias, ¿qué se necesita para restaurar cuando se usaron copias incrementales?',
                 opts: [
-                  'Solo la Completa del viernes anterior.',
-                  'La Completa del viernes y, sobre ella, las Incrementales del lunes, el martes y el miércoles a mediodía, en ese orden.',
-                  'Solo la última Incremental (la del miércoles a mediodía).',
-                  'Ninguna: hay que empezar de cero con documentos nuevos.'],
-                ans: 1,
-                why: 'Cada incremental contiene solo lo que cambió desde la copia anterior, por eso hay que aplicar toda la cadena sobre la Completa. Así se pierde, como máximo, el trabajo posterior al último respaldo (unas 3 horas en el caso del manual) y no semanas de datos.'
+                  'La copia completa más todas las incrementales sucesivas.',
+                  'Solo la última copia incremental.',
+                  'Solo la copia completa más reciente.',
+                  'La copia completa más únicamente el último diferencial.'],
+                ans: 0,
+                why: 'Cada incremental respalda solo lo que cambió desde la última copia de cualquier tipo, por eso hay que reunir la completa y todas las incrementales sucesivas. La restauración es más compleja y con mayor riesgo de error o corrupción.'
               },
               {
-                id: 'g3', topic: 'Pruebas de restauración', src: 'Byteon · Fiabilidad · Manual Estratégico §4',
-                q: 'Un backup no es válido si no se puede restaurar. ¿Qué práctica permite comprobar que los archivos respaldados no están corruptos?',
+                id: 'g3', topic: 'Pruebas de restauración', src: 'Estrategia y normativa · Características (SLA)',
+                q: '¿Qué característica de fiabilidad permite comprobar que los archivos respaldados no están corruptos?',
                 opts: [
-                  'Realizar simulacros o pruebas de restauración de forma periódica.',
+                  'Realizar simulacros o pruebas de restauración.',
                   'Comprimir la copia con un nivel de compresión más alto.',
                   'Guardar la copia en la misma carpeta donde está el original.',
                   'Cambiarle el nombre a la copia cada mes.'],
                 ans: 0,
-                why: 'La característica de fiabilidad exige simulacros de restauración periódicos (incluso automáticos) para confirmar que la copia realmente sirve el día del desastre.'
+                why: 'La fiabilidad (SLA) pide simulacros de restauración para comprobar que no hay archivos corruptos.'
               }
             ]
           },
@@ -3800,37 +3793,37 @@
             help: '<b>Cómo se responde:</b> decide si cada afirmación es <b>verdadera</b> o <b>falsa</b>. Si es falsa, la retroalimentación te explicará qué la corrige.',
             items: [
               {
-                id: 'g4', topic: 'Incremental vs. diferencial', src: 'Manual Estratégico · Tipología estratégica',
+                id: 'g4', topic: 'Incremental vs. diferencial', src: 'Tipos de copias · C-02 y C-03',
                 q: 'Una copia incremental guarda todos los cambios realizados desde la última copia completa.',
                 ans: false,
-                why: 'Eso describe a la copia diferencial. La incremental guarda lo que cambió desde la última copia de cualquier tipo (completa o incremental), por eso es más pequeña pero más compleja de restaurar.'
+                why: 'Eso describe a la copia diferencial. La incremental guarda lo que cambió desde la última copia de cualquier tipo (completa o incremental): ejecución muy rápida, pero restauración más compleja.'
               },
               {
-                id: 'g5', topic: 'Regla 3-2-1', src: 'Byteon · Reglas y características técnicas',
+                id: 'g5', topic: 'Regla 3-2-1', src: 'Estrategia y normativa · Regla de oro 3-2-1',
                 q: 'La regla 3-2-1 pide tener 3 copias de los datos, almacenadas en 2 soportes distintos, y que 1 de ellas esté fuera de las instalaciones (nube u otra sede).',
                 ans: true,
-                why: 'Es la «regla de oro»: varias copias, en medios diferentes y al menos una fuera del lugar para sobrevivir a incendios, robos o fallas físicas locales.'
+                why: 'Es la «regla de oro»: 3 copias de los datos, 2 soportes o medios diferentes y 1 copia fuera de las instalaciones (nube u otra sede).'
               },
               {
-                id: 'g6', topic: 'Automatización vs. copia manual', src: 'Manual Estratégico · Infraestructura lógica',
-                q: 'Arrastrar y soltar archivos a una USB de vez en cuando basta para garantizar la integridad de los datos de nómina.',
+                id: 'g6', topic: 'Automatización vs. copia manual', src: 'Estrategia y normativa · Introducción',
+                q: 'Una copia de seguridad consiste simplemente en copiar y pegar archivos de vez en cuando.',
                 ans: false,
-                why: 'Las copias manuales son propensas al error humano y no garantizan la integridad. Se requiere software especializado que orqueste políticas automáticas de respaldo, cifrado y verificación.'
+                why: 'Falso. Una copia de seguridad es un proceso estructurado, automatizado y verificable, no un simple «copiar y pegar».'
               }
             ]
           },
           {
             type: 'select', title: 'Sección 3 · Listas desplegables', badge: '3 puntos',
             help: '<b>Cómo se responde:</b> completa el texto eligiendo, en cada lista desplegable, la fase del proceso de respaldo que corresponde.',
-            template: 'En la fase de {b1} los datos se comprimen y se cifran con software especializado; en la fase de {b2} los paquetes cifrados se transfieren a medios seguros y aislados (cintas LTO, servidores NAS o la nube); y en la fase de {b3} se extraen, se descifran y se devuelven los datos a su estado operativo cuando el sistema principal falla.',
+            template: 'En la fase de {b1} los datos se comprimen y se cifran con software especializado; en la fase de {b2} los paquetes cifrados se transfieren a medios seguros y aislados (cintas LTO, servidores NAS o la nube); y en la fase de {b3} se extraen, se descifran y se devuelven los datos a su estado operativo.',
             blanks: [
-              { id: 'g7', topic: 'Fases del proceso de respaldo', src: 'Byteon · Fases del proceso', opts: ['Recolección', 'Registro', 'Producción', 'Almacenamiento', 'Transmisión / Restauración'], ans: 2, why: 'Producción: el software procesa la información, la comprime y la encripta para optimizar espacio y seguridad.' },
-              { id: 'g8', topic: 'Fases del proceso de respaldo', src: 'Byteon · Fases del proceso', opts: ['Recolección', 'Registro', 'Producción', 'Almacenamiento', 'Transmisión / Restauración'], ans: 3, why: 'Almacenamiento: los paquetes ya cifrados se transfieren a discos, cintas LTO, servidores NAS o nube.' },
-              { id: 'g9', topic: 'Fases del proceso de respaldo', src: 'Manual Estratégico · Fases', opts: ['Recolección', 'Registro', 'Producción', 'Almacenamiento', 'Transmisión / Restauración'], ans: 4, why: 'Transmisión / Restauración: es el proceso inverso; permite extraer, descifrar y devolver los datos cuando se requiere (Disaster Recovery).' }
+              { id: 'g7', topic: 'Fases del proceso de respaldo', src: 'Estrategia y normativa · Fases del proceso de respaldo', opts: ['Recolección', 'Registro', 'Producción', 'Almacenamiento', 'Transmisión / Restauración'], ans: 2, why: 'Producción: los datos se procesan con software de backup, se comprimen y se cifran para optimizar el espacio y la seguridad.' },
+              { id: 'g8', topic: 'Fases del proceso de respaldo', src: 'Estrategia y normativa · Fases del proceso de respaldo', opts: ['Recolección', 'Registro', 'Producción', 'Almacenamiento', 'Transmisión / Restauración'], ans: 3, why: 'Almacenamiento: los paquetes cifrados se transfieren a medios seguros y aislados: discos, cintas LTO, servidores NAS o nube.' },
+              { id: 'g9', topic: 'Fases del proceso de respaldo', src: 'Estrategia y normativa · Fases del proceso de respaldo', opts: ['Recolección', 'Registro', 'Producción', 'Almacenamiento', 'Transmisión / Restauración'], ans: 4, why: 'Transmisión / Restauración: es el proceso inverso; se extraen, se descifran y se devuelven los datos a su estado operativo (Disaster Recovery).' }
             ]
           },
           {
-            type: 'drag', title: 'Sección 4 · Arrastrar tarjetas', badge: '3 puntos', topic: 'Software de respaldo', src: 'Manual Estratégico · Software destacado',
+            type: 'drag', title: 'Sección 4 · Arrastrar tarjetas', badge: '3 puntos', topic: 'Software de respaldo', src: 'Estrategia y normativa · Software destacado',
             help: '<b>Cómo se responde:</b> arrastra cada tarjeta hasta el software que describe. En celular o tableta puedes <b>tocar una tarjeta y luego tocar el recuadro</b> de destino. Para cambiar de opinión, mueve la tarjeta de nuevo.',
             slots: [
               { id: 'easeus', label: 'EaseUS Todo Backup' },
@@ -3838,18 +3831,18 @@
               { id: 'ninja', label: 'NinjaOne (RMM)' }
             ],
             cards: [
-              { id: 'gd1', slot: 'easeus', text: 'Ideal para pequeñas empresas: permite clonar discos enteros y programar copias automáticas con interfaz amigable.', why: 'EaseUS Todo Backup es la opción sencilla para pequeñas empresas (clonación y copias automatizadas).' },
-              { id: 'gd2', slot: 'acronis', text: 'Solución empresarial que combina imágenes completas de respaldo con protección activa contra malware impulsada por IA.', why: 'Acronis Cyber Protect une respaldo de imágenes completas con protección activa contra malware.' },
-              { id: 'gd3', slot: 'ninja', text: 'Plataforma de gestión remota que ofrece copias cifradas directas a la nube; ideal para equipos de RR. HH. en teletrabajo.', why: 'NinjaOne (RMM) se orienta a la gestión remota y a las copias cifradas en la nube.' }
+              { id: 'gd1', slot: 'easeus', text: 'Ideal para pequeñas empresas: permite clonar discos y programar copias automatizadas.', why: 'EaseUS Todo Backup es la opción para pequeñas empresas (clonación de discos y copias automatizadas).' },
+              { id: 'gd2', slot: 'acronis', text: 'Solución empresarial que combina imágenes completas de respaldo con protección activa contra malware.', why: 'Acronis Cyber Protect une respaldo de imágenes completas con protección activa contra malware.' },
+              { id: 'gd3', slot: 'ninja', text: 'Plataforma de gestión remota que ofrece copias cifradas a la nube; ideal para teletrabajo.', why: 'NinjaOne (RMM) se orienta a la gestión remota y a las copias cifradas a la nube, ideal para teletrabajo.' }
             ]
           },
           {
-            type: 'memory', title: 'Sección 5 · Concéntrese', badge: '3 puntos', topic: 'Terminología (RTO, ventana, retención)', src: 'Manual Estratégico · Tipología y fases · Guía G4_TIC · Definiciones',
+            type: 'memory', title: 'Sección 5 · Concéntrese', badge: '3 puntos', topic: 'Terminología (RTO, ventana, retención)', src: 'Tipos de copias · Estrategia y normativa',
             help: '<b>Cómo se responde:</b> voltea dos tarjetas por turno para encontrar cada <b>término</b> con su <b>significado</b>. Las parejas acertadas se quedan abiertas. Cada pareja vale 1 punto y pierdes 1 punto por cada 2 intentos fallidos (mínimo 0). Necesitas encontrar todas las parejas para pedir el veredicto.',
             pairs: [
-              { id: 'm1', a: 'RTO (Recovery Time Objective)', b: 'Velocidad requerida para recuperar los datos tras un incidente', why: 'RTO es el tiempo objetivo de recuperación: qué tan rápido debe volver a operar el sistema.' },
-              { id: 'm2', a: 'Ventana de backup', b: 'Tiempo disponible para ejecutar la copia', why: 'La ventana de backup es el tiempo que se tiene para correr el respaldo sin afectar la operación.' },
-              { id: 'm3', a: 'Retención', b: 'Periodo durante el cual se conservan las copias antes de eliminarlas', why: 'La política de retención define cuánto tiempo se guardan los respaldos (por ejemplo 7 días, 1 mes, 1 año).' }
+              { id: 'm1', a: 'RTO (Recovery Time Objective)', b: 'Velocidad requerida para recuperar los datos', why: 'RTO (Recovery Time Objective) es la velocidad requerida para recuperar los datos.' },
+              { id: 'm2', a: 'Ventana de backup', b: 'Tiempo disponible para ejecutar la copia', why: 'La ventana de backup es el tiempo disponible para ejecutar la copia.' },
+              { id: 'm3', a: 'Retención', b: 'Cuánto tiempo se guardan las copias', why: 'La política de retención define cuánto tiempo se guardan los respaldos (por ejemplo 7 días, 1 mes, 1 año).' }
             ]
           }
         ]
@@ -3858,44 +3851,44 @@
       tecnico: {
         formId: 'evalFormTecnico',
         kind: 'tecnico',
-        intro: 'Prueba 2 · Normativa y guías institucionales. Lecturas recomendadas: GDPR (arts. 32 y 33), Guía G4_TIC de ATENEA, Manual de la Secretaría Jurídica Distrital e Instructivo IDECA.',
+        intro: 'Prueba 2 · Normativa y guías institucionales. Lecturas recomendadas: pestaña Estrategia y normativa (GDPR, guías institucionales y estándares).',
         sections: [
           {
             type: 'single', title: 'Sección 1 · Única respuesta', badge: '3 puntos',
             help: '<b>Cómo se responde:</b> lee el enunciado y marca <b>una sola</b> opción. Al pedir el veredicto verás cuál era la correcta y en qué documento aparece.',
             items: [
               {
-                id: 't1', topic: 'Plazo de notificación de brechas', src: 'GDPR · Artículo 33.1',
-                q: 'Según el GDPR (art. 33), ante una violación de la seguridad de los datos personales, ¿en qué plazo debe notificarse a la autoridad de control, salvo que sea improbable que suponga un riesgo para las personas?',
+                id: 't1', topic: 'Plazo de notificación de brechas', src: 'Estrategia y normativa · GDPR art. 33',
+                q: 'Según el GDPR (art. 33), ¿en qué plazo máximo debe notificarse una violación de la seguridad a la autoridad de control?',
                 opts: [
                   'En 24 horas exactas, sin excepciones.',
-                  'Sin dilación indebida y, de ser posible, a más tardar 72 horas después de tener constancia de ella.',
+                  'En un plazo máximo de 72 horas; si no se cumple, se indican los motivos.',
                   'En 15 días hábiles.',
                   'No existe un plazo establecido.'],
                 ans: 1,
-                why: 'El art. 33 fija «72 horas» como referencia desde que el responsable tuvo constancia de la violación. Si se supera, la notificación debe ir acompañada de los motivos de la dilación.'
+                why: 'El art. 33 fija un plazo máximo de 72 horas para notificar la violación de seguridad a la autoridad de control; si no se cumple, hay que indicar los motivos.'
               },
               {
-                id: 't2', topic: 'GDPR art. 32: capacidad de restaurar', src: 'GDPR · Artículo 32.1.c',
-                q: 'El artículo 32.1.c del GDPR se relaciona directamente con las copias de seguridad porque exige…',
+                id: 't2', topic: 'GDPR art. 32: capacidad de restaurar', src: 'Estrategia y normativa · GDPR art. 32.1',
+                q: 'El artículo 32.1 del GDPR se relaciona directamente con las copias de seguridad porque exige…',
                 opts: [
                   'Borrar todas las copias cada 24 horas.',
-                  'La capacidad de restaurar la disponibilidad y el acceso a los datos personales de forma rápida en caso de incidente físico o técnico.',
+                  'La capacidad de restaurar la disponibilidad y el acceso a los datos de forma rápida tras un incidente físico o técnico.',
                   'Publicar las copias en un repositorio abierto.',
                   'Guardar los datos solo en equipos personales.'],
                 ans: 1,
-                why: 'Además de cifrar y seudonimizar, el responsable debe poder recuperar rápidamente los datos tras un incidente; sin copias verificadas eso no es posible. El Manual Estratégico lo resume como el requisito de restauración del RGPD.'
+                why: 'Además del cifrado y la seudonimización, el art. 32.1 exige poder restaurar de forma rápida la disponibilidad y el acceso a los datos tras un incidente físico o técnico, y verificar regularmente las medidas.'
               },
               {
-                id: 't3', topic: 'Almacenamiento institucional (G4_TIC)', src: 'Guía G4_TIC · 5.1 Generalidades',
-                q: 'Según la Guía Institucional G4_TIC de ATENEA, ¿dónde deben guardar los usuarios la información institucional para que quede cubierta por el esquema de respaldo?',
+                id: 't3', topic: 'Solicitudes de restauración (G4_TIC)', src: 'Estrategia y normativa · Solicitudes de restauración (G4_TIC)',
+                q: 'Según la Guía G4_TIC, ¿quién puede gestionar una solicitud de restauración de información?',
                 opts: [
-                  'En el disco local de su equipo personal o institucional.',
-                  'En una USB personal.',
-                  'En OneDrive y SharePoint de la dependencia (Microsoft 365).',
-                  'En su correo personal.'],
+                  'Cualquier usuario, enviando un correo personal.',
+                  'Únicamente un proveedor externo.',
+                  'Jefes de oficina, supervisores, gerentes, subgerentes o el director general.',
+                  'Cualquier funcionario, sin memorando ni mesa de ayuda.'],
                 ans: 2,
-                why: 'La guía establece que ninguna información institucional debe almacenarse de forma local, porque los equipos no hacen parte del esquema de respaldo; todo debe ir a los repositorios de Microsoft 365.'
+                why: 'Las solicitudes se tramitan por memorando oficial (SIGA) o mesa de ayuda, con el nombre del usuario, el motivo y el alcance, y solo pueden gestionarlas jefes de oficina, supervisores, gerentes, subgerentes o el director general. Toda restauración se documenta y se verifica su integridad.'
               }
             ]
           },
@@ -3904,37 +3897,37 @@
             help: '<b>Cómo se responde:</b> decide si cada afirmación es <b>verdadera</b> o <b>falsa</b>. La retroalimentación cita el documento donde aparece.',
             items: [
               {
-                id: 't4', topic: 'Retención de cuentas inactivas', src: 'Guía G4_TIC · 5.1 y 5.2',
-                q: 'Según la Guía G4_TIC, cuando se elimina a un usuario, su OneDrive permanece disponible 30 días y, cumplido el plazo de retención automática, la información se elimina de forma irreversible.',
-                ans: true,
-                why: 'OneDrive permanece 30 días tras la eliminación y el buzón puede retenerse hasta 30 días (en algunos casos hasta 93). Vencido el plazo, no hay recuperación parcial ni total.'
+                id: 't4', topic: 'Papelera de OneDrive/SharePoint', src: 'Estrategia y normativa · Frecuencia, retención y pruebas (G4_TIC)',
+                q: 'Según la Guía G4_TIC, la papelera de OneDrive/SharePoint conserva los archivos eliminados hasta 93 días, por lo que basta con ella para proteger la información crítica.',
+                ans: false,
+                why: 'Falso. La papelera conserva los archivos hasta 93 días, pero no se debe depender solo de ella para información crítica.'
               },
               {
-                id: 't5', topic: 'Frecuencia de pruebas de restauración', src: 'Instructivo IDECA · Procedimiento de copias',
-                q: 'El instructivo de IDECA recomienda sujetar el procedimiento de copias y recuperación a una verificación por lo menos dos veces al año, reconstruyendo los datos a partir de la última copia generada.',
+                id: 't5', topic: 'Frecuencia de pruebas de restauración', src: 'Estrategia y normativa · Frecuencia, retención y pruebas (IDECA)',
+                q: 'Según el Instructivo IDECA, el procedimiento de copias debe verificarse por lo menos dos veces al año.',
                 ans: true,
                 why: 'Es verdad. Cada entidad fija su frecuencia: IDECA recomienda mínimo dos veces al año, la guía G4_TIC simulacros semestrales y la Secretaría Jurídica pruebas mensuales.'
               },
               {
-                id: 't6', topic: 'Plazo de notificación de brechas', src: 'GDPR · Artículo 33.1',
+                id: 't6', topic: 'Plazo de notificación de brechas', src: 'Estrategia y normativa · GDPR art. 33',
                 q: 'Si una brecha se notifica pasadas las 72 horas, el GDPR permite hacerlo sin dar ninguna explicación.',
                 ans: false,
-                why: 'Si la notificación no se hace en 72 horas, debe ir acompañada de la indicación de los motivos de la dilación (art. 33.1).'
+                why: 'Si la notificación no se hace en 72 horas, debe indicar los motivos (art. 33).'
               }
             ]
           },
           {
             type: 'select', title: 'Sección 3 · Listas desplegables', badge: '3 puntos',
             help: '<b>Cómo se responde:</b> completa el texto sobre el Manual de la Secretaría Jurídica Distrital eligiendo la opción correcta en cada lista.',
-            template: 'En la Secretaría Jurídica Distrital la estrategia definida es una copia completa {b1} y una copia diferencial {b2}; además, las pruebas de restauración de las bases de datos en un servidor de pruebas se realizan {b3}.',
+            template: 'En la Secretaría Jurídica Distrital la estrategia definida es una copia completa {b1} y una copia diferencial {b2}; además, las pruebas de restauración en un servidor de pruebas se realizan {b3}.',
             blanks: [
-              { id: 't7', topic: 'Estrategia semanal + diaria (Secretaría Jurídica)', src: 'Manual SJD · 6.1 Estrategias de backup', opts: ['diaria', 'semanal', 'mensual', 'anual'], ans: 1, why: 'El manual indica «una copia completa semanal y una diferencial diaria» para los sistemas misionales y administrativos.' },
-              { id: 't8', topic: 'Estrategia semanal + diaria (Secretaría Jurídica)', src: 'Manual SJD · 6.1 Estrategias de backup', opts: ['diaria', 'semanal', 'mensual', 'anual'], ans: 0, why: 'La diferencial es diaria: captura los cambios acumulados desde la última completa.' },
-              { id: 't9', topic: 'Frecuencia de pruebas de restauración', src: 'Manual SJD · 4.1 Pruebas de restauración', opts: ['mensualmente', 'diariamente', 'cada cinco años', 'solo después de un desastre'], ans: 0, why: 'Las pruebas de restore se realizan cada mes: se escoge al azar una cinta de bases de datos y se restaura para validarla.' }
+              { id: 't7', topic: 'Estrategia semanal + diaria (Secretaría Jurídica)', src: 'Tipos de copias · Estrategias combinadas', opts: ['diaria', 'semanal', 'mensual', 'anual'], ans: 1, why: 'La estrategia adoptada por la Secretaría Jurídica Distrital es completa semanal + diferencial diaria.' },
+              { id: 't8', topic: 'Estrategia semanal + diaria (Secretaría Jurídica)', src: 'Tipos de copias · Estrategias combinadas', opts: ['diaria', 'semanal', 'mensual', 'anual'], ans: 0, why: 'La diferencial es diaria: guarda los cambios acumulados desde la última completa.' },
+              { id: 't9', topic: 'Frecuencia de pruebas de restauración', src: 'Estrategia y normativa · Frecuencia, retención y pruebas (Secretaría Jurídica)', opts: ['mensualmente', 'diariamente', 'cada cinco años', 'solo después de un desastre'], ans: 0, why: 'El Manual de la Secretaría Jurídica prevé pruebas mensuales en un servidor de pruebas.' }
             ]
           },
           {
-            type: 'drag', title: 'Sección 4 · Arrastrar tarjetas', badge: '3 puntos', topic: 'Clasifica por normativa', src: 'GDPR art. 32 · Guía G4_TIC 5.2 y 5.4 · Instructivo IDECA (Paso 3)',
+            type: 'drag', title: 'Sección 4 · Arrastrar tarjetas', badge: '3 puntos', topic: 'Clasifica por normativa', src: 'Estrategia y normativa · GDPR art. 32 · Guía G4_TIC · Instructivo IDECA',
             help: '<b>Cómo se responde:</b> arrastra cada tarjeta hasta el documento en el que aparece esa exigencia. En celular o tableta puedes <b>tocar la tarjeta y luego el recuadro</b> de destino.',
             slots: [
               { id: 'gdpr', label: 'GDPR (Reglamento UE 2016/679)' },
@@ -3942,18 +3935,18 @@
               { id: 'ideca', label: 'Instructivo IDECA' }
             ],
             cards: [
-              { id: 'td1', slot: 'gdpr', text: 'Exige medidas de seguridad adecuadas al riesgo: cifrado, resiliencia y capacidad de restaurar rápidamente el acceso a los datos tras un incidente (art. 32).', why: 'Es el art. 32 del GDPR sobre seguridad del tratamiento.' },
+              { id: 'td1', slot: 'gdpr', text: 'Exige cifrado y seudonimización, y la capacidad de restaurar rápidamente la disponibilidad y el acceso a los datos tras un incidente (art. 32.1).', why: 'Es el art. 32.1 del GDPR.' },
               { id: 'td2', slot: 'g4', text: 'Define copias automatizadas en Oracle Cloud, la retención de 14 a 93 días de Microsoft 365 y quién puede solicitar una restauración.', why: 'La guía G4_TIC de ATENEA cubre Oracle Cloud y Microsoft 365 y regula las solicitudes de restauración.' },
-              { id: 'td3', slot: 'ideca', text: 'Aconseja conservar la copia diaria una semana, la semanal un mes, una copia de cada mes durante un año y una copia anual.', why: 'Es la rotación sugerida por el instructivo de IDECA para la información geográfica.' }
+              { id: 'td3', slot: 'ideca', text: 'Aconseja conservar la copia diaria una semana, la semanal un mes, una copia de cada mes durante un año y una copia anual.', why: 'Es la rotación sugerida por el Instructivo IDECA.' }
             ]
           },
           {
-            type: 'memory', title: 'Sección 5 · Concéntrese', badge: '3 puntos', topic: 'Cifras clave de normativa', src: 'GDPR art. 33 · Manual Estratégico §6 · Guía G4_TIC 5.4',
+            type: 'memory', title: 'Sección 5 · Concéntrese', badge: '3 puntos', topic: 'Cifras clave de normativa', src: 'Estrategia y normativa · Marco normativo y estándares',
             help: '<b>Cómo se responde:</b> voltea dos tarjetas por turno para unir cada <b>cifra o control</b> con lo que significa. Las parejas acertadas se quedan abiertas. Cada pareja vale 1 punto y pierdes 1 punto por cada 2 intentos fallidos (mínimo 0). Debes encontrar todas las parejas para pedir el veredicto.',
             pairs: [
-              { id: 'n1', a: '72 horas', b: 'Plazo de referencia del GDPR (art. 33) para notificar una brecha de seguridad', why: 'El art. 33 pide notificar a la autoridad de control, de ser posible, en un máximo de 72 horas.' },
-              { id: 'n2', a: 'Control 8.13', b: 'ISO/IEC 27001:2022: controles sobre las copias de seguridad de la información', why: 'El Manual Estratégico cita el control 8.13 de la ISO/IEC 27001:2022 para los respaldos de datos.' },
-              { id: 'n3', a: '93 días', b: 'Tiempo máximo de la papelera de reciclaje de OneDrive y SharePoint según la guía G4_TIC', why: 'La guía G4_TIC indica que los archivos eliminados permanecen en la papelera hasta por 93 días.' }
+              { id: 'n1', a: '72 horas', b: 'Plazo de referencia del GDPR (art. 33) para notificar una brecha de seguridad', why: 'El art. 33 pide notificar a la autoridad de control en un plazo máximo de 72 horas.' },
+              { id: 'n2', a: 'Control 8.13', b: 'ISO/IEC 27001:2022: controles sobre las copias de seguridad de la información', why: 'La pestaña cita el control 8.13 de la ISO/IEC 27001:2022 sobre copias de seguridad.' },
+              { id: 'n3', a: '93 días', b: 'Tiempo máximo de la papelera de reciclaje de OneDrive y SharePoint según la guía G4_TIC', why: 'Según la guía G4_TIC, la papelera de OneDrive y SharePoint conserva los archivos hasta 93 días.' }
             ]
           }
         ]

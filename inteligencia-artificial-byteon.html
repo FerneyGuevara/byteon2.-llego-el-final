@@ -2732,7 +2732,11 @@
         display: none !important;
       }
 
-      body.printing-map>main>section:not([data-section="mapamental"]) {
+      body.printing-map>main>section:not([data-section="introduccion"]) {
+        display: none !important;
+      }
+
+      body.printing-map .intro-grid {
         display: none !important;
       }
 
@@ -2842,7 +2846,7 @@
         <button data-section="introduccion" class="active">Introducción</button>
         <button data-section="lucia">LucIA</button>
         <button data-section="principal">Material Principal</button>
-        <button data-section="material">Material de apoyo</button>
+        <button data-section="material">Documentos Complementarios</button>
         <button data-section="talleres">Talleres</button>
         <button data-section="tipos">Tipos de IA</button>
         <button data-section="aplicaciones">Funciones y aplicaciones</button>
@@ -2850,7 +2854,6 @@
         <button data-section="juego">Juego: clasifica</button>
         <button data-section="dashboard">Dashboard</button>
         <button data-section="fisica">Actividad presencial</button>
-        <button data-section="mapamental">Mapa Mental</button>
         <button data-section="aduana">Aduana</button>
       </nav>
     </div>
@@ -2886,7 +2889,7 @@
             <button data-goto="lucia">🤖 LucIA — Tutora de Inteligencia Artificial y documento de Byteon</button>
             <button data-goto="principal">📖 Material Principal — Reto No 2: definición, características y funcionalidad
               (PDF)</button>
-            <button data-goto="material">📂 Material de apoyo — 5 documentos de referencia en PDF</button>
+            <button data-goto="material">📂 Documentos Complementarios — 7 documentos</button>
             <button data-goto="talleres">🛠️ Talleres — Retos prácticos aplicados con Inteligencia Artificial</button>
             <button data-goto="tipos">📚 Tipos de IA — débil, fuerte, superinteligente; clases y clasificación</button>
             <button data-goto="aplicaciones">💻 Funciones y aplicaciones — sectores, desafíos y uso responsable</button>
@@ -2894,46 +2897,167 @@
             <button data-goto="juego">🎮 Juego — clasifica 12 ejemplos por enfoque técnico</button>
             <button data-goto="dashboard">📊 Dashboard — resultados, gráficos y análisis</button>
             <button data-goto="fisica">✋ Actividad presencial — el comité de IA responsable</button>
-            <button data-goto="mapamental">🗺️ Mapa Mental — esquema conceptual de la IA</button>
             <button data-goto="aduana">🚀 Aduana — Entrega de evidencias y acumulador de NEXs</button>
           </div>
         </div>
       </div>
 
-      <div class="support-doc-grid">
-        <div class="material-card support-doc">
-          <div class="support-preview">
-            <iframe src="Inteligencia_Artificial_Investigacion.html"
-              title="Investigación de Inteligencia Artificial"></iframe>
-          </div>
-          <div class="material-body">
-            <span class="tag">INVESTIGACIÓN</span>
-            <h3>Documento de investigación</h3>
-            <p>Explora la investigación de IA con su contexto, alcance, tipos y aplicaciones para ampliar la base
-              teórica del reto.</p>
-            <div class="support-actions">
-              <a href="Inteligencia_Artificial_Investigacion.html" target="_blank" class="material-btn">Abrir ↗</a>
-              <a href="Inteligencia_Artificial_Investigacion.html" download class="material-btn">Descargar ⬇</a>
-            </div>
-          </div>
+      <div style="margin-top:28px;">
+      <div class="mapamental-header">
+        <div>
+          <span class="tag">ESQUEMA CONCEPTUAL</span>
+          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Aplicaciones de Inteligencia Artificial</h2>
+          <p style="color:var(--ink-soft);margin-bottom:0;">
+            Estructura visual completa de la IA: definición, tipos, clases, características, funcionalidades,
+            aplicaciones, desafíos y uso responsable.
+          </p>
         </div>
+        <div class="mapamental-actions">
+          <button type="button" class="mapa-btn-open" id="mapaOpenBtn" title="Ver en pantalla completa">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            Ampliar
+          </button>
+          <button type="button" class="mapa-btn-dl" id="mapaPrintBtn" title="Imprimir el mapa mental">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            Imprimir
+          </button>
+        </div>
+      </div>
 
-        <div class="material-card support-doc">
-          <div class="support-preview">
-            <iframe src="Inteligencia_Artificial_en_Recursos_Humanos.pdf#toolbar=1&navpanes=0"
-              title="Presentación de IA en Recursos Humanos"></iframe>
-          </div>
-          <div class="material-body">
-            <span class="tag">PRESENTACIÓN</span>
-            <h3>IA en Recursos Humanos</h3>
-            <p>Revisa la presentación PDF sobre inteligencia artificial aplicada a recursos humanos y sus implicaciones
-              en procesos y decisiones.</p>
-            <div class="support-actions">
-              <a href="Inteligencia_Artificial_en_Recursos_Humanos.pdf" target="_blank" class="material-btn">Abrir ↗</a>
-              <a href="Inteligencia_Artificial_en_Recursos_Humanos.pdf" download class="material-btn">Descargar ⬇</a>
+      <div class="mapamental-card">
+        <div class="mapamental-viewer mm-viewer" id="mapaViewer"
+          title="Haz clic para ampliar el mapa en pantalla completa">
+          <div class="mm-map" id="mmMap">
+            <div class="mm-root">Inteligencia Artificial
+              <small>Máquinas que realizan tareas que requieren inteligencia humana</small>
+            </div>
+            <div class="mm-stem"></div>
+            <div class="mm-bar"></div>
+            <div class="mm-grid">
+
+              <div class="mm-branch g1">
+                <h4>1. Definición</h4>
+                <ul>
+                  <li>Capacidad de las máquinas para realizar tareas propias de la inteligencia humana</li>
+                  <li>Percepción, razonamiento, aprendizaje y resolución de problemas</li>
+                  <li>Crea agentes inteligentes que perciben, razonan y actúan</li>
+                  <li>No equivale a conciencia</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g1">
+                <h4>2. Tipos</h4>
+                <ul>
+                  <li>IA débil o estrecha — existe hoy</li>
+                  <li>IA fuerte o general — hipotética</li>
+                  <li>IA superinteligente — hipotética</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g1">
+                <h4>3. Características</h4>
+                <ul>
+                  <li>Autonomía</li>
+                  <li>Aprendizaje</li>
+                  <li>Razonamiento</li>
+                  <li>Percepción</li>
+                  <li>Adaptabilidad</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g2">
+                <h4>4. Clases y enfoques</h4>
+                <ul>
+                  <li>Sistemas basados en reglas («si X, hacer Y»)</li>
+                  <li>Aprendizaje automático: supervisado, no supervisado, por refuerzo</li>
+                  <li>Redes neuronales y aprendizaje profundo</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g2">
+                <h4>5. Clasificación</h4>
+                <ul>
+                  <li>IA simbólica (símbolos y reglas)</li>
+                  <li>IA conexionista (redes neuronales)</li>
+                  <li>IA híbrida (combina ambas)</li>
+                  <li>Basada en conocimiento vs. basada en datos</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g2">
+                <h4>6. Funcionalidades</h4>
+                <ul>
+                  <li>Reconocimiento de patrones</li>
+                  <li>Clasificación</li>
+                  <li>Predicción</li>
+                  <li>Optimización</li>
+                  <li>Generación de contenidos</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g3">
+                <h4>7. Aplicaciones</h4>
+                <ul>
+                  <li>Salud, finanzas, educación, transporte</li>
+                  <li>Manufactura, comercio, seguridad, agricultura, hogar</li>
+                  <li>Talento humano: hojas de vida, chatbots, rotación, turnos</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g3">
+                <h4>8. Desafíos</h4>
+                <ul>
+                  <li>Sesgo y discriminación</li>
+                  <li>Privacidad y ciberseguridad</li>
+                  <li>Caja negra y falta de transparencia</li>
+                  <li>Errores y alucinaciones</li>
+                  <li>Impacto laboral y ambiental</li>
+                </ul>
+              </div>
+
+              <div class="mm-branch g3">
+                <h4>9. Uso responsable</h4>
+                <ul>
+                  <li>Ciclo de 7 pasos: problema → datos → técnica → pruebas → responsables → información → monitoreo
+                  </li>
+                  <li>Supervisión humana (human-in-the-loop)</li>
+                  <li>NIST: gobernar, mapear, medir, gestionar</li>
+                </ul>
+              </div>
+
             </div>
           </div>
+          <div class="mapa-zoom-overlay">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              <line x1="11" y1="8" x2="11" y2="14"></line>
+              <line x1="8" y1="11" x2="14" y2="11"></line>
+            </svg>
+            <span>Clic para ampliar</span>
+          </div>
         </div>
+        <div class="mapamental-footer">
+          <div class="mapa-badges">
+            <span class="mapa-badge b-primary">Fundamentos</span>
+            <span class="mapa-badge b-secondary">Funcionamiento</span>
+            <span class="mapa-badge b-tertiary">Práctica responsable</span>
+          </div>
+          <span class="mapa-note">Mapa creado en HTML/CSS · sin imágenes externas</span>
+        </div>
+      </div>
       </div>
     </section>
 
@@ -2965,14 +3089,13 @@
 
     <!-- MATERIAL DE APOYO -->
     <section data-section="material">
-      <h2 style="font-size:1.5rem;margin-bottom:6px;">Material de apoyo y lecturas complementarias</h2>
+      <h2 style="font-size:1.5rem;margin-bottom:6px;">Documentos Complementarios</h2>
       <p style="color:var(--ink-soft);margin-bottom:14px;">Accede a los documentos PDF de referencia y estudio sobre
         inteligencia artificial: definiciones, usos cotidianos, límites, impacto social y formas de aprenderla.</p>
       <img src="lasIAs2.png" alt="Material de apoyo y lecturas complementarias" class="material-banner-img"
         onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='../lasIAs2.png';}">
-      <div class="banner-strip">📚 Las preguntas del Evaluador y los ejemplos del Juego se basan en estos documentos y
-        en
-        el Material Principal.</div>
+      <div class="banner-strip">📚 Las preguntas del Evaluador y los ejemplos del Juego se basan en las pestañas Tipos de IA y
+        Funciones y aplicaciones.</div>
 
       <div class="material-grid">
         <a href="informe_inteligencia_artificial_byteon.pdf" target="_blank" class="material-card">
@@ -3030,6 +3153,42 @@
             <span class="material-btn">Abrir documento PDF ↗</span>
           </div>
         </a>
+      </div>
+
+      <div class="support-doc-grid">
+        <div class="material-card support-doc">
+          <div class="support-preview">
+            <iframe src="Inteligencia_Artificial_Investigacion.html"
+              title="Investigación de Inteligencia Artificial"></iframe>
+          </div>
+          <div class="material-body">
+            <span class="tag">INVESTIGACIÓN</span>
+            <h3>Documento de investigación</h3>
+            <p>Explora la investigación de IA con su contexto, alcance, tipos y aplicaciones para ampliar la base
+              teórica del reto.</p>
+            <div class="support-actions">
+              <a href="Inteligencia_Artificial_Investigacion.html" target="_blank" class="material-btn">Abrir ↗</a>
+              <a href="Inteligencia_Artificial_Investigacion.html" download class="material-btn">Descargar ⬇</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="material-card support-doc">
+          <div class="support-preview">
+            <iframe src="Inteligencia_Artificial_en_Recursos_Humanos.pdf#toolbar=1&navpanes=0"
+              title="Presentación de IA en Recursos Humanos"></iframe>
+          </div>
+          <div class="material-body">
+            <span class="tag">PRESENTACIÓN</span>
+            <h3>IA en Recursos Humanos</h3>
+            <p>Revisa la presentación PDF sobre inteligencia artificial aplicada a recursos humanos y sus implicaciones
+              en procesos y decisiones.</p>
+            <div class="support-actions">
+              <a href="Inteligencia_Artificial_en_Recursos_Humanos.pdf" target="_blank" class="material-btn">Abrir ↗</a>
+              <a href="Inteligencia_Artificial_en_Recursos_Humanos.pdf" download class="material-btn">Descargar ⬇</a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -3703,165 +3862,6 @@
       </a>
     </section>
 
-    <!-- MAPA MENTAL -->
-    <section data-section="mapamental">
-      <div class="mapamental-header">
-        <div>
-          <span class="tag">ESQUEMA CONCEPTUAL</span>
-          <h2 style="font-size:1.5rem;margin:4px 0 6px;">Mapa Mental: Aplicaciones de Inteligencia Artificial</h2>
-          <p style="color:var(--ink-soft);margin-bottom:0;">
-            Estructura visual completa de la IA: definición, tipos, clases, características, funcionalidades,
-            aplicaciones, desafíos y uso responsable.
-          </p>
-        </div>
-        <div class="mapamental-actions">
-          <button type="button" class="mapa-btn-open" id="mapaOpenBtn" title="Ver en pantalla completa">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            Ampliar
-          </button>
-          <button type="button" class="mapa-btn-dl" id="mapaPrintBtn" title="Imprimir el mapa mental">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <polyline points="6 9 6 2 18 2 18 9"></polyline>
-              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
-              <rect x="6" y="14" width="12" height="8"></rect>
-            </svg>
-            Imprimir
-          </button>
-        </div>
-      </div>
-
-      <div class="mapamental-card">
-        <div class="mapamental-viewer mm-viewer" id="mapaViewer"
-          title="Haz clic para ampliar el mapa en pantalla completa">
-          <div class="mm-map" id="mmMap">
-            <div class="mm-root">Inteligencia Artificial
-              <small>Máquinas que realizan tareas que requieren inteligencia humana</small>
-            </div>
-            <div class="mm-stem"></div>
-            <div class="mm-bar"></div>
-            <div class="mm-grid">
-
-              <div class="mm-branch g1">
-                <h4>1. Definición</h4>
-                <ul>
-                  <li>Capacidad de las máquinas para realizar tareas propias de la inteligencia humana</li>
-                  <li>Percepción, razonamiento, aprendizaje y resolución de problemas</li>
-                  <li>Crea agentes inteligentes que perciben, razonan y actúan</li>
-                  <li>No equivale a conciencia</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g1">
-                <h4>2. Tipos</h4>
-                <ul>
-                  <li>IA débil o estrecha — existe hoy</li>
-                  <li>IA fuerte o general — hipotética</li>
-                  <li>IA superinteligente — hipotética</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g1">
-                <h4>3. Características</h4>
-                <ul>
-                  <li>Autonomía</li>
-                  <li>Aprendizaje</li>
-                  <li>Razonamiento</li>
-                  <li>Percepción</li>
-                  <li>Adaptabilidad</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g2">
-                <h4>4. Clases y enfoques</h4>
-                <ul>
-                  <li>Sistemas basados en reglas («si X, hacer Y»)</li>
-                  <li>Aprendizaje automático: supervisado, no supervisado, por refuerzo</li>
-                  <li>Redes neuronales y aprendizaje profundo</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g2">
-                <h4>5. Clasificación</h4>
-                <ul>
-                  <li>IA simbólica (símbolos y reglas)</li>
-                  <li>IA conexionista (redes neuronales)</li>
-                  <li>IA híbrida (combina ambas)</li>
-                  <li>Basada en conocimiento vs. basada en datos</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g2">
-                <h4>6. Funcionalidades</h4>
-                <ul>
-                  <li>Reconocimiento de patrones</li>
-                  <li>Clasificación</li>
-                  <li>Predicción</li>
-                  <li>Optimización</li>
-                  <li>Generación de contenidos</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g3">
-                <h4>7. Aplicaciones</h4>
-                <ul>
-                  <li>Salud, finanzas, educación, transporte</li>
-                  <li>Manufactura, comercio, seguridad, agricultura, hogar</li>
-                  <li>Talento humano: hojas de vida, chatbots, rotación, turnos</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g3">
-                <h4>8. Desafíos</h4>
-                <ul>
-                  <li>Sesgo y discriminación</li>
-                  <li>Privacidad y ciberseguridad</li>
-                  <li>Caja negra y falta de transparencia</li>
-                  <li>Errores y alucinaciones</li>
-                  <li>Impacto laboral y ambiental</li>
-                </ul>
-              </div>
-
-              <div class="mm-branch g3">
-                <h4>9. Uso responsable</h4>
-                <ul>
-                  <li>Ciclo de 7 pasos: problema → datos → técnica → pruebas → responsables → información → monitoreo
-                  </li>
-                  <li>Supervisión humana (human-in-the-loop)</li>
-                  <li>NIST: gobernar, mapear, medir, gestionar</li>
-                </ul>
-              </div>
-
-            </div>
-          </div>
-          <div class="mapa-zoom-overlay">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              <line x1="11" y1="8" x2="11" y2="14"></line>
-              <line x1="8" y1="11" x2="14" y2="11"></line>
-            </svg>
-            <span>Clic para ampliar</span>
-          </div>
-        </div>
-        <div class="mapamental-footer">
-          <div class="mapa-badges">
-            <span class="mapa-badge b-primary">Fundamentos</span>
-            <span class="mapa-badge b-secondary">Funcionamiento</span>
-            <span class="mapa-badge b-tertiary">Práctica responsable</span>
-          </div>
-          <span class="mapa-note">Mapa creado en HTML/CSS · sin imágenes externas</span>
-        </div>
-      </div>
-    </section>
-
     <!-- ADUANA -->
     <section data-section="aduana">
       <div class="aduana-wrapper">
@@ -4113,18 +4113,18 @@
       profundo: 'Redes neuronales profundas'
     };
     const ITEMS = [
-      { text: "Un sistema de nómina que verifica si una persona cumple las condiciones predefinidas antes de aplicar una deducción: «si ocurre X, realizar Y».", type: "reglas", explain: "Aplica instrucciones explícitas del tipo «si… entonces». Es fácil de auditar, pero falla ante situaciones nuevas o ambiguas." },
+      { text: "Un sistema de nómina que verifica si se cumplen las condiciones de una deducción.", type: "reglas", explain: "Es el ejemplo de los sistemas basados en reglas: aplican instrucciones del tipo «si ocurre X, realizar Y»." },
       { text: "Un filtro de correo no deseado que mejora al identificar los mensajes que los usuarios marcan como spam, aprendiendo de esos ejemplos ya etiquetados.", type: "ml", explain: "Aprende relaciones a partir de datos etiquetados: es aprendizaje automático supervisado." },
-      { text: "Un modelo con muchas capas de neuronas artificiales que clasifica imágenes en miles de categorías, como el que alcanzó 85 % de aciertos en ImageNet en 2012.", type: "profundo", explain: "Las redes neuronales de muchas capas (aprendizaje profundo) destacan en imágenes, audio y lenguaje." },
-      { text: "Un chatbot de preguntas frecuentes sobre beneficios que responde siguiendo un árbol de decisiones fijo, escrito de antemano por el equipo de talento humano.", type: "reglas", explain: "No aprende: sigue reglas y conocimientos predefinidos, por eso es auditable pero rígido." },
-      { text: "Un sistema que estima la rotación de personal a partir de datos históricos de la organización, sin que nadie escriba las reglas una por una.", type: "ml", explain: "Predice un resultado futuro aprendiendo patrones de datos históricos: aprendizaje automático." },
-      { text: "Un reconocedor de voz que convierte audio en texto usando redes neuronales de múltiples capas.", type: "profundo", explain: "El aprendizaje profundo procesa tareas complejas como el reconocimiento de voz y la visión por computador." },
-      { text: "Un termostato programado con la instrucción «si la temperatura supera 24 °C, encender el aire acondicionado».", type: "reglas", explain: "Es una regla explícita definida por una persona; no aprende de los datos." },
-      { text: "Un algoritmo que agrupa automáticamente las solicitudes de los empleados en categorías parecidas, sin que se le hayan dado etiquetas previas.", type: "ml", explain: "Busca agrupaciones o patrones ocultos por su cuenta: aprendizaje automático no supervisado." },
-      { text: "El sistema de visión de un vehículo autónomo que interpreta en tiempo real lo que captan sus cámaras (Deep Learning + visión por computador).", type: "profundo", explain: "La toma de decisiones en tiempo real sobre el entorno se apoya en aprendizaje profundo." },
-      { text: "Un validador que rechaza automáticamente toda solicitud de vacaciones que exceda los días permitidos por la política de la empresa.", type: "reglas", explain: "Compara con una condición fija establecida: sistema basado en reglas." },
-      { text: "Un sistema de detección de fraude que aprende de miles de transacciones marcadas como legítimas o fraudulentas para señalar operaciones inusuales.", type: "ml", explain: "Aprende de ejemplos etiquetados para reconocer patrones inusuales: aprendizaje automático supervisado." },
-      { text: "Un modelo de lenguaje grande (LLM) que genera texto natural con coherencia semántica en un asistente conversacional.", type: "profundo", explain: "Los modelos de lenguaje grandes son redes neuronales profundas entrenadas con enormes cantidades de texto." }
+      { text: "Un modelo con muchas capas de unidades conectadas que ajusta sus parámetros durante el entrenamiento para reconocer imágenes.", type: "profundo", explain: "Las redes neuronales con muchas capas (aprendizaje profundo) destacan en imágenes, audio y lenguaje." },
+      { text: "Un sistema que aplica instrucciones del tipo «si ocurre X, realizar Y» y es fácil de auditar porque sus reglas son claras.", type: "reglas", explain: "Los sistemas basados en reglas son fáciles de auditar cuando las reglas son claras, aunque pueden fallar ante situaciones nuevas o ambiguas." },
+      { text: "Un sistema que estima la rotación de personal a partir de datos históricos de la organización, sin que nadie escriba las reglas una por una.", type: "ml", explain: "Predice un resultado futuro aprendiendo relaciones a partir de datos históricos: aprendizaje automático." },
+      { text: "Un reconocedor de voz que convierte audio en texto usando redes neuronales de múltiples capas.", type: "profundo", explain: "El aprendizaje profundo usa muchas capas y destaca en imágenes, audio y lenguaje." },
+      { text: "Un sistema fácil de auditar cuando sus reglas son claras, pero que puede fallar ante situaciones nuevas o ambiguas.", type: "reglas", explain: "Esa es la descripción de los sistemas basados en reglas." },
+      { text: "Un algoritmo que agrupa automáticamente las solicitudes de los empleados en categorías parecidas, sin que se le hayan dado etiquetas previas.", type: "ml", explain: "Busca agrupaciones o patrones por su cuenta: aprendizaje automático no supervisado." },
+      { text: "Una red neuronal de muchas capas de la que se conocen las entradas y las respuestas, pero no el camino interno que lleva a la solución.", type: "profundo", explain: "Es el «problema de la caja negra» de las redes neuronales y del aprendizaje profundo." },
+      { text: "Un sistema de IA simbólica que manipula símbolos, conceptos y reglas para tomar decisiones.", type: "reglas", explain: "La IA simbólica trabaja con símbolos, conceptos y reglas explícitas, igual que los sistemas basados en reglas." },
+      { text: "Un sistema de detección de fraude que aprende de miles de transacciones marcadas como legítimas o fraudulentas para señalar operaciones inusuales.", type: "ml", explain: "Aprende de ejemplos etiquetados para reconocer patrones: aprendizaje automático supervisado." },
+      { text: "Un sistema con capas de unidades conectadas que ajustan sus parámetros en el entrenamiento y que destaca en audio y lenguaje.", type: "profundo", explain: "Las redes neuronales con muchas capas (aprendizaje profundo) destacan en imágenes, audio y lenguaje." }
     ];
 
     // ---------- Evaluador: bancos de preguntas ----------
@@ -4144,22 +4144,22 @@
         label: 'Conceptos y tipos de IA',
         questions: [
           {
-            type: 'single', topic: 'Definición de IA', title: 'La definición de IA',
-            prompt: 'Según el material de Byteon, ¿cuál es la mejor definición de inteligencia artificial?',
+            type: 'single', topic: 'Cómo funciona un sistema de IA', title: 'Qué hace un sistema de IA',
+            prompt: 'Según la pestaña Funciones y aplicaciones, ¿qué hace un sistema de IA?',
             options: [
-              'La capacidad de las máquinas para realizar tareas que normalmente requieren inteligencia humana, como percibir, razonar, aprender y resolver problemas.',
-              'Un programa que copia fielmente el pensamiento y la conciencia de una persona.',
-              'Cualquier software que guarda grandes cantidades de datos en tablas.',
-              'Una máquina que siempre decide mejor que un ser humano y no necesita supervisión.'
+              'Transforma datos de entrada en una salida útil: una predicción, un contenido, una recomendación o una decisión.',
+              'Reproduce el pensamiento y la conciencia de una persona.',
+              'Almacena datos en tablas sin producir ninguna salida.',
+              'Decide siempre mejor que una persona y no necesita supervisión.'
             ],
             answer: 0,
-            explain: 'El Reto 2 la define como la capacidad de las máquinas de realizar tareas que normalmente requieren inteligencia humana. El informe ampliado aclara que la IA no equivale a conciencia ni a pensamiento humano.'
+            explain: 'Un sistema de IA transforma datos de entrada en una salida útil (predicción, contenido, recomendación o decisión). Su valor depende de que sea adecuado para el problema, esté evaluado con datos confiables y sea supervisado por personas responsables.'
           },
           {
             type: 'tf', topic: 'IA débil', title: '¿Qué puede hacer la IA débil?',
             prompt: 'La IA débil o estrecha está diseñada para tareas específicas y, aun así, puede aprender y adaptarse dentro del objetivo para el que fue creada.',
             answer: true,
-            explain: 'Es verdadero. El Material Principal dice que la IA débil no aprende, pero el informe ampliado precisa que sí puede aprender y adaptarse dentro de su objetivo (como un filtro de spam o un recomendador). Lo que no tiene es inteligencia general.'
+            explain: 'Es verdadero. La IA débil puede usar aprendizaje automático y mejorar dentro del objetivo para el que fue creada (como un filtro de spam o un recomendador). Lo que no tiene es inteligencia general comparable a la humana.'
           },
           {
             type: 'drag', topic: 'Tipos de IA', title: 'Clasifica según el alcance',
@@ -4167,84 +4167,84 @@
             buckets: ['IA débil (existe y se usa hoy)', 'IA fuerte o general (hipotética)', 'IA superinteligente (hipotética)'],
             cards: [
               { t: 'Filtro de correo no deseado', b: 0 },
-              { t: 'Recomendador de canciones y series', b: 0 },
-              { t: 'Sistema que comprende, aprende y transfiere conocimiento a cualquier tarea con flexibilidad similar a la humana', b: 1 },
-              { t: 'Sistema que superaría ampliamente a las personas en prácticamente todos los ámbitos intelectuales', b: 2 },
-              { t: 'Detección de fraude en transacciones bancarias', b: 0 },
-              { t: 'Máquina capaz de aprender cualquier tarea humana sin haber sido diseñada para ella', b: 1 }
+              { t: 'Recomendación de canciones y series', b: 0 },
+              { t: 'Sistema que comprende, aprende y transfiere conocimiento a una gran variedad de tareas con flexibilidad similar a la humana', b: 1 },
+              { t: 'Sistema que superaría ampliamente la inteligencia humana en prácticamente todos los ámbitos intelectuales', b: 2 },
+              { t: 'Detección de fraude bancario', b: 0 },
+              { t: 'Máquina capaz de aprender cualquier tarea humana sin diseño previo', b: 1 }
             ],
-            explain: 'La IA débil está diseñada para tareas específicas y es la que se usa hoy. La IA fuerte (general) y la superinteligencia son conceptos hipotéticos, útiles para discutir escenarios futuros pero no tecnologías demostradas.'
+            explain: 'La IA débil está diseñada para tareas específicas y es la que se usa hoy. La IA fuerte (general) y la superinteligente son conceptos hipotéticos, útiles para discutir escenarios futuros pero no tecnologías demostradas.'
           },
           {
             type: 'match', topic: 'Funcionalidades de la IA', title: 'Funcionalidad y ejemplo',
             prompt: 'Elige, en cada ejemplo, la funcionalidad de la IA que está en juego.',
             options: ['Reconocimiento de patrones', 'Clasificación', 'Predicción', 'Optimización', 'Generación'],
             items: [
-              { text: 'Detectar que ciertas transacciones se parecen a operaciones fraudulentas.', answer: 0 },
-              { text: 'Asignar solicitudes de talento humano a vacaciones, incapacidades, contratación o formación.', answer: 1 },
-              { text: 'Pronosticar la rotación de personal o la demanda de atención con datos históricos.', answer: 2 },
-              { text: 'Organizar turnos considerando disponibilidad, competencias y horas máximas.', answer: 3 },
-              { text: 'Producir texto, imágenes, audio o código nuevos.', answer: 4 }
+              { text: 'Identificar transacciones que se parecen a operaciones fraudulentas.', answer: 0 },
+              { text: 'Asignar solicitudes de talento humano como vacaciones, incapacidades o formación.', answer: 1 },
+              { text: 'Estimar la rotación de personal o la demanda de atención con datos históricos.', answer: 2 },
+              { text: 'Organizar turnos según disponibilidad, competencias y horas máximas.', answer: 3 },
+              { text: 'Producir texto, imágenes, audio o código.', answer: 4 }
             ],
-            explain: 'Reconocer patrones identifica regularidades; clasificar asigna categorías; predecir estima resultados futuros; optimizar busca la mejor solución bajo restricciones; y generar produce contenidos nuevos (que requieren revisión humana).'
+            explain: 'Reconocer patrones identifica regularidades; clasificar asigna elementos a categorías; predecir estima un resultado futuro con datos históricos; optimizar busca una solución conveniente bajo restricciones; y generar produce contenidos que requieren revisión.'
           },
           {
             type: 'fillsel', topic: 'Aprendizaje automático', title: 'Formas de aprender de una máquina',
             prompt: 'Completa cada espacio con la opción correcta.',
-            text: 'En el aprendizaje {0} el modelo se entrena con ejemplos etiquetados; en el aprendizaje {1} busca agrupaciones o estructuras por su cuenta; y en el aprendizaje {2} mejora una estrategia gracias a recompensas y penalizaciones.',
+            text: 'En el aprendizaje {0} el modelo se entrena con ejemplos etiquetados; en el aprendizaje {1} busca agrupaciones o patrones por su cuenta; y en el aprendizaje {2} mejora una estrategia gracias a recompensas y penalizaciones.',
             blanks: [
               { options: ['supervisado', 'no supervisado', 'por refuerzo', 'generativo'], answer: 0 },
               { options: ['supervisado', 'no supervisado', 'por refuerzo', 'generativo'], answer: 1 },
               { options: ['supervisado', 'no supervisado', 'por refuerzo', 'generativo'], answer: 2 }
             ],
-            explain: 'Supervisado: usa ejemplos con la respuesta conocida. No supervisado: solo recibe datos de entrada y encuentra patrones. Por refuerzo: aprende con recompensas y penalizaciones.'
+            explain: 'Supervisado: ejemplos etiquetados. No supervisado: busca agrupaciones o patrones. Por refuerzo: mejora una estrategia con recompensas y penalizaciones.'
           },
           {
             type: 'fillsel', topic: 'Clasificación de la IA', title: 'Simbólica, conexionista e híbrida',
             prompt: 'Completa cada espacio con la opción correcta.',
-            text: 'La IA {0} manipula símbolos y reglas para tomar decisiones; la IA {1} simula la actividad neuronal para procesar y analizar datos; y la IA {2} combina ambos enfoques para desarrollar sistemas más avanzados.',
+            text: 'La IA {0} manipula símbolos, conceptos y reglas para tomar decisiones; la IA {1} simula la actividad neuronal y aprende representaciones numéricas mediante redes neuronales; y la IA {2} combina ambos enfoques para aprovechar el razonamiento explícito y el aprendizaje estadístico.',
             blanks: [
               { options: ['simbólica', 'conexionista', 'híbrida', 'débil'], answer: 0 },
               { options: ['simbólica', 'conexionista', 'híbrida', 'débil'], answer: 1 },
               { options: ['simbólica', 'conexionista', 'híbrida', 'débil'], answer: 2 }
             ],
-            explain: 'La simbólica trabaja con símbolos y reglas; la conexionista, con redes neuronales; la híbrida integra ambas para aprovechar el razonamiento explícito y el aprendizaje estadístico.'
+            explain: 'La simbólica manipula símbolos, conceptos y reglas; la conexionista simula la actividad neuronal con redes neuronales; la híbrida combina ambos enfoques para aprovechar el razonamiento explícito y el aprendizaje estadístico.'
           },
           {
             type: 'fill', topic: 'Características de la IA', title: 'Nombra la característica',
             prompt: 'Escribe la palabra que completa cada definición. Puedes tocar una palabra del banco para llenar el siguiente espacio vacío.',
-            text: 'La capacidad de actuar de manera independiente, sin instrucciones humanas en cada paso, se llama {0}. La capacidad de interpretar texto, voz, imágenes o señales de sensores se llama {1}.',
+            text: 'La capacidad de ejecutar parte de una tarea sin instrucciones humanas en cada paso se llama {0}. La capacidad de interpretar texto, voz, imágenes, video o señales de sensores se llama {1}.',
             blanks: [
               { accept: ['autonomia'], show: 'autonomía' },
               { accept: ['percepcion'], show: 'percepción' }
             ],
             bank: ['autonomía', 'percepción', 'razonamiento', 'aprendizaje'],
-            explain: 'Autonomía es actuar sin instrucciones humanas en cada paso; percepción es interpretar el entorno mediante sensores, texto, voz, imágenes o video.'
+            explain: 'Autonomía es ejecutar parte de una tarea sin instrucciones humanas en cada paso; percepción es interpretar texto, voz, imágenes, video o señales de sensores.'
           },
           {
             type: 'multi', topic: 'Características de la IA', title: 'Características que sí describe el material',
-            prompt: 'Selecciona TODAS las opciones que son características de la IA según el material.',
-            options: ['Autonomía', 'Aprendizaje', 'Razonamiento', 'Percepción', 'Adaptabilidad', 'Conciencia y emociones propias', 'Sentido común equivalente al humano'],
+            prompt: 'Selecciona TODAS las opciones que son características de la IA según la pestaña Tipos de IA.',
+            options: ['Autonomía', 'Aprendizaje', 'Razonamiento', 'Percepción', 'Adaptabilidad', 'Conciencia y emociones propias', 'Comprensión del mundo igual a la de una persona'],
             answer: [0, 1, 2, 3, 4],
-            explain: 'El material menciona autonomía, aprendizaje, razonamiento, percepción y adaptabilidad. La IA no tiene conciencia ni emociones propias, y su falta de sentido común es una de sus limitaciones.'
+            explain: 'La pestaña presenta autonomía, aprendizaje, razonamiento, percepción y adaptabilidad. La IA no es conciencia ni pensamiento humano: puede producir respuestas convincentes sin comprender el mundo como una persona.'
           },
           {
             type: 'tf', topic: 'IA fuerte o general', title: 'Muchas tareas no significan IA general',
             prompt: 'Un chatbot que realiza muchas tareas distintas demuestra por sí solo que ya existe una IA fuerte o general.',
             answer: false,
-            explain: 'Es falso. El informe advierte que la amplitud de funciones no demuestra inteligencia general: una herramienta generativa sigue siendo IA débil, aunque haga muchas cosas.'
+            explain: 'Es falso. La IA fuerte no debe confundirse con un chatbot: que una herramienta haga muchas cosas no demuestra inteligencia general.'
           },
           {
             type: 'single', topic: 'IA basada en datos', title: 'IA basada en conocimiento vs. en datos',
-            prompt: '¿Qué caracteriza a la IA basada en datos, según López de Mántaras y Brunet?',
+            prompt: '¿Qué caracteriza a la IA basada en datos?',
             options: [
-              'Modela el conocimiento humano con lógica y reglas, de arriba hacia abajo.',
-              'Extrae patrones de grandes cantidades de datos con algoritmos estadísticos de aprendizaje, de abajo hacia arriba.',
+              'Parte de cómo razonan las personas en un dominio y lo formaliza con lógica, bases de conocimiento y ontologías, de arriba hacia abajo.',
+              'Extrae patrones de enormes cantidades de datos con algoritmos estadísticos de aprendizaje, de abajo hacia arriba.',
               'Funciona sin datos, únicamente con instrucciones escritas una a una.',
               'Solo sirve para razonar y planificar, nunca para imágenes ni lenguaje.'
             ],
             answer: 1,
-            explain: 'La IA basada en datos aprende patrones de enormes conjuntos de datos y es muy útil en imágenes y lenguaje. La basada en conocimiento (arriba hacia abajo) destaca en razonamiento y planificación; se espera cada vez más una combinación de ambas.'
+            explain: 'La IA basada en datos va de abajo hacia arriba: extrae patrones de enormes cantidades de datos, funciona bien en imágenes y lenguaje, y requiere datos de alta calidad y mucha potencia de cálculo. La basada en conocimiento va de arriba hacia abajo y funciona bien en razonamiento y planificación; se espera cada vez más una combinación de ambas.'
           }
         ]
       },
@@ -4257,112 +4257,112 @@
             prompt: 'Elige el sector al que corresponde cada aplicación de la IA (sobra una opción).',
             options: ['Salud', 'Finanzas', 'Educación', 'Transporte', 'Manufactura', 'Agricultura'],
             items: [
-              { text: 'Detección de enfermedades en plantas mediante imágenes.', answer: 5 },
+              { text: 'Monitoreo de cultivos y detección de enfermedades en plantas.', answer: 5 },
               { text: 'Diagnóstico asistido y descubrimiento de fármacos.', answer: 0 },
-              { text: 'Evaluación de riesgo crediticio y detección de fraude.', answer: 1 },
-              { text: 'Tutores virtuales y aprendizaje adaptativo.', answer: 2 },
-              { text: 'Mantenimiento predictivo y control de calidad automatizado.', answer: 4 }
+              { text: 'Detección de fraude y riesgo crediticio.', answer: 1 },
+              { text: 'Tutoría y aprendizaje adaptativo.', answer: 2 },
+              { text: 'Control de calidad y mantenimiento predictivo.', answer: 4 }
             ],
-            explain: 'La IA está presente en muchos campos: agricultura (monitoreo de cultivos), salud (diagnóstico y fármacos), finanzas (fraude y riesgo), educación (tutoría adaptativa) y manufactura (mantenimiento predictivo). Transporte era la opción sobrante.'
+            explain: 'Agricultura: monitoreo de cultivos; Salud: diagnóstico asistido y fármacos; Finanzas: fraude y riesgo crediticio; Educación: tutoría y aprendizaje adaptativo; Manufactura: control de calidad y mantenimiento predictivo. Transporte era la opción sobrante.'
           },
           {
             type: 'drag', topic: 'IA en talento humano', title: 'Aplicaciones y riesgos en talento humano',
             prompt: 'Separa lo que es una aplicación práctica de lo que es un riesgo asociado.',
             buckets: ['Aplicación práctica', 'Riesgo asociado'],
             cards: [
-              { t: 'Extraer y analizar hojas de vida para detectar competencias clave', b: 0 },
-              { t: 'Chatbot 24/7 que responde dudas de nómina y beneficios', b: 0 },
-              { t: 'Predicción de rotación y optimización de turnos de trabajo', b: 0 },
-              { t: 'Sesgos y discriminación si los datos históricos son desiguales', b: 1 },
-              { t: 'Alucinaciones o falta de empatía en situaciones humanas complejas', b: 1 },
-              { t: 'Vulneración de la privacidad si no se anonimiza la información', b: 1 }
+              { t: 'Clasificación de hojas de vida', b: 0 },
+              { t: 'Chatbots de nómina', b: 0 },
+              { t: 'Predicción de rotación y optimización de turnos', b: 0 },
+              { t: 'Sesgo y discriminación si los datos históricos reflejan desigualdades', b: 1 },
+              { t: 'Errores y alucinaciones: respuestas fluidas pero con datos inventados', b: 1 },
+              { t: 'Riesgos de privacidad si no se anonimizan ni se minimizan los datos personales', b: 1 }
             ],
-            explain: 'La IA puede agilizar la selección, atender consultas y predecir necesidades, pero trae riesgos: sesgos, respuestas inventadas o poco empáticas y pérdida de privacidad si los datos personales no se protegen.'
+            explain: 'En talento humano la IA se aplica en clasificación de hojas de vida, chatbots de nómina, predicción de rotación y optimización de turnos. Los desafíos son el sesgo y la discriminación, los errores y alucinaciones, y la privacidad de los datos.'
           },
           {
             type: 'single', topic: 'Sesgo y discriminación', title: 'Datos históricos y sesgo',
-            prompt: 'Un sistema de selección de personal se entrena con las decisiones de contratación de los últimos años. ¿Qué riesgo es más probable?',
+            prompt: 'Según el desafío «Sesgo y discriminación», si los datos históricos reflejan desigualdades, ¿qué puede hacer el modelo?',
             options: [
-              'Que reproduzca o amplifique las desigualdades presentes en esos datos históricos.',
-              'Que sea perfectamente imparcial, porque las máquinas no tienen prejuicios.',
-              'Que deje de necesitar datos para funcionar.',
-              'Que solo cometa errores de ortografía.'
+              'Reproducirlas o amplificarlas.',
+              'Ser perfectamente imparcial, porque las máquinas no tienen prejuicios.',
+              'Dejar de necesitar datos para funcionar.',
+              'Corregirlas por sí solo sin ninguna revisión.'
             ],
             answer: 0,
-            explain: 'Si los datos reflejan desigualdades, el modelo puede reproducirlas o amplificarlas. Por eso se deben auditar los datos de entrenamiento y mantener supervisión humana.'
+            explain: 'Si los datos históricos reflejan desigualdades, el modelo puede reproducirlas o amplificarlas. Por eso se recomienda mitigar los sesgos auditando los datos de entrenamiento.'
           },
           {
-            type: 'single', topic: 'Transparencia y prejuicios', title: 'El caso del bot Tay',
-            prompt: 'El bot Tay, de Microsoft, aprendió expresiones racistas y misóginas en pocas horas al interactuar en Twitter. ¿Qué ilustra este caso, según la nota INCyTU?',
+            type: 'single', topic: 'Privacidad y datos', title: 'Privacidad y datos',
+            prompt: 'Según el desafío «Privacidad y datos», ¿qué hay que definir?',
             options: [
-              'Que los sistemas inteligentes pueden aprender prejuicios de los datos con los que interactúan y, sin transparencia, es difícil controlarlos.',
-              'Que los bots nunca deben usar redes sociales por razones técnicas.',
-              'Que la IA siempre mejora con cualquier tipo de dato.',
-              'Que los prejuicios solo aparecen cuando el bot tiene conciencia propia.'
+              'Finalidad, acceso, conservación, seguridad y mecanismos para corregir información.',
+              'Únicamente el nombre del proveedor del servicio.',
+              'Solo la velocidad de procesamiento del modelo.',
+              'Nada: los datos personales no requieren reglas si el modelo es preciso.'
             ],
             answer: 0,
-            explain: 'Los sistemas aprenden de lo que reciben, incluidos los prejuicios. Sin un modelo transparente es muy difícil hacer valer condiciones sociales como el respeto hacia otros usuarios.'
+            explain: 'Hay que definir finalidad, acceso, conservación, seguridad y mecanismos para corregir información. En talento humano, además, se recomienda anonimizar y minimizar los datos personales.'
           },
           {
             type: 'tf', topic: 'Supervisión humana', title: 'Decisiones críticas',
             prompt: 'En talento humano, un sistema de IA puede decidir por sí solo quién es contratado o despedido, sin revisión humana.',
             answer: false,
-            explain: 'Es falso. Las decisiones críticas (contratación, promoción, despido) no deben automatizarse por completo: la responsabilidad final es siempre humana (human-in-the-loop) y las personas afectadas deben poder pedir explicación o corrección.'
+            explain: 'Es falso. No se deben automatizar sin revisión las decisiones de contratación, promoción o despido: la supervisión humana (human-in-the-loop) es una buena práctica y las personas afectadas deben poder pedir explicación o corrección.'
           },
           {
             type: 'fill', topic: 'Alucinaciones y responsabilidad', title: 'Palabras clave del uso responsable',
             prompt: 'Escribe la palabra que completa cada frase. Puedes tocar una palabra del banco para llenar el siguiente espacio vacío.',
-            text: 'Cuando una IA generativa redacta respuestas fluidas pero inventa datos, fuentes o hechos, se dice que sufre {0}. Con la supervisión humana, la {1} final de la decisión siempre es de una persona.',
+            text: 'Cuando una IA generativa redacta respuestas fluidas pero inventa datos, fuentes o hechos, se habla de errores y {0}. En aplicaciones críticas debe haber supervisión final de una persona experta que responda por la {1}.',
             blanks: [
               { accept: ['alucinaciones', 'alucinacion'], show: 'alucinaciones' },
-              { accept: ['responsabilidad'], show: 'responsabilidad' }
+              { accept: ['decision', 'decisión'], show: 'decisión' }
             ],
-            bank: ['privacidad', 'alucinaciones', 'autonomía', 'responsabilidad'],
-            explain: 'Las alucinaciones son respuestas fluidas pero inventadas: hay que verificar fechas, cifras y referencias. Y con la supervisión humana la responsabilidad final siempre recae en las personas.'
+            bank: ['privacidad', 'alucinaciones', 'autonomía', 'decisión'],
+            explain: 'Las alucinaciones son respuestas fluidas pero con datos, fuentes o hechos inventados. En aplicaciones críticas debe haber supervisión final de una persona experta que responda por la decisión.'
           },
           {
             type: 'fillsel', topic: 'Caja negra y transparencia', title: 'El problema de la caja negra',
             prompt: 'Completa cada espacio con la opción correcta.',
-            text: 'Las redes neuronales profundas suelen funcionar como una {0}: se conocen los datos de entrada y las respuestas, pero no la forma en que se llega a la solución. Los modelos gráficos probabilísticos son más {1} porque dejan un registro de cada decisión que puede revisarse.',
+            text: 'Las redes neuronales suelen ser una {0}: se conocen las entradas y las respuestas, pero no el camino interno. Por eso se recomiendan sistemas auditables y decisiones {1}.',
             blanks: [
               { options: ['caja negra', 'caja de reglas', 'base de datos', 'hoja de cálculo'], answer: 0 },
-              { options: ['transparentes', 'opacos', 'autónomos', 'impredecibles'], answer: 0 }
+              { options: ['comprensibles', 'ocultas', 'automáticas', 'impredecibles'], answer: 0 }
             ],
-            explain: 'La falta de transparencia de las redes neuronales dificulta explicar sus decisiones. Los modelos gráficos probabilísticos permiten interrogar al modelo y medir la confiabilidad de sus predicciones, aunque hoy rinden menos en tareas muy complejas.'
+            explain: 'La transparencia y la explicabilidad piden sistemas auditables y decisiones comprensibles, porque en las redes neuronales no se conoce el camino interno hacia la respuesta.'
           },
           {
             type: 'order', topic: 'Ciclo de implementación', title: 'Ciclo de implementación responsable',
             prompt: 'Ordena los pasos del ciclo de implementación responsable de la IA, del primero al último.',
             hint: 'Usa las flechas ▲ y ▼ para subir o bajar cada paso.',
             items: [
-              'Definir el problema y la finalidad',
-              'Revisar los datos: calidad, permisos, privacidad y sesgos',
-              'Seleccionar la técnica adecuada',
+              'Definir el problema',
+              'Revisar los datos',
+              'Elegir la técnica',
               'Probar antes de desplegar',
               'Asignar responsabilidades',
               'Informar a las personas',
               'Monitorear y mejorar'
             ],
-            explain: 'Primero se define la necesidad (no se empieza por la herramienta), luego se revisan los datos, se elige la técnica, se prueba, se asignan responsables, se informa a las personas y se monitorea de forma continua.'
+            explain: 'El ciclo es: definir el problema, revisar los datos, elegir la técnica, probar antes de desplegar, asignar responsabilidades, informar a las personas y monitorear y mejorar.'
           },
           {
             type: 'multi', topic: 'IA confiable (NIST)', title: 'Rasgos de una IA confiable',
-            prompt: 'Según el marco NIST citado en el informe, selecciona TODAS las características de una IA confiable.',
+            prompt: 'Según el marco NIST descrito en la pestaña, selecciona TODAS las características de una IA confiable.',
             options: ['Explicable e interpretable', 'Respetuosa de la privacidad', 'Segura y resiliente', 'Justa, con los sesgos dañinos gestionados', 'Opaca por diseño para proteger el modelo', 'Sin ninguna supervisión humana', 'Entrenada solo con datos sin verificar'],
             answer: [0, 1, 2, 3],
-            explain: 'NIST propone que una IA confiable sea válida y fiable, segura y resiliente, responsable y transparente, explicable e interpretable, respetuosa de la privacidad y justa. Ser opaca, no tener supervisión o usar datos sin verificar va en contra de esos principios.'
+            explain: 'Una IA confiable es válida y fiable, segura y resiliente, responsable y transparente, explicable e interpretable, respetuosa de la privacidad y justa con los sesgos dañinos gestionados. Ser opaca, no tener supervisión o usar datos sin verificar va en contra de esos principios.'
           },
           {
             type: 'single', topic: 'Impacto laboral', title: 'Empleos y automatización',
-            prompt: 'Según la nota INCyTU, ¿qué empleos tienen menor probabilidad de automatizarse?',
+            prompt: 'Según la pestaña, ¿qué empleos tienen menor probabilidad de automatizarse?',
             options: [
-              'Los que requieren habilidades manuales repetitivas.',
-              'Los que requieren habilidades sociales, de análisis, negociación, tutoría, empatía y creatividad.',
-              'Los de mercadotecnia por teléfono y cajeros.',
+              'Los que requieren tareas manuales repetitivas.',
+              'Los que requieren habilidades sociales, análisis, negociación, tutoría, empatía y creatividad.',
+              'Los de los países en vías de desarrollo, que tienen menor proporción de empleos en riesgo.',
               'Ninguno: todos se automatizarán por igual.'
             ],
             answer: 1,
-            explain: 'Las tareas manuales repetitivas tienen mayor probabilidad de automatizarse; las que exigen habilidades sociales, análisis, negociación, empatía y creatividad tienen menor probabilidad (por ejemplo, ser maestro de primaria).'
+            explain: 'Las tareas manuales repetitivas tienen mayor probabilidad de automatizarse; las que requieren habilidades sociales, análisis, negociación, tutoría, empatía y creatividad tienen menor probabilidad. Además, los países en vías de desarrollo tienen una mayor proporción de empleos con riesgo de automatización.'
           }
         ]
       }
