@@ -1350,19 +1350,11 @@
       }
 
       .report-org {
-        font-size: 8pt;
+        font-size: 14pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
         text-transform: uppercase;
-      }
-
-      .report-center {
-        font-size: 13pt;
-        font-weight: 900;
-        color: #14213D;
-        margin: 2px 0;
-        line-height: 1.15;
       }
 
       .report-competencia {
@@ -3321,8 +3313,7 @@
       <div class="report-header-top">
         <img src="sena.png" alt="Logo SENA" class="report-logo" onerror="this.style.display='none'" />
         <div class="report-header-text">
-          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE SENA &bull; REGIONAL DISTRITO CAPITAL</div>
-          <h1 class="report-center">CENTRO DE GESTI&Oacute;N ADMINISTRATIVA</h1>
+          <div class="report-org">SERVICIO NACIONAL DE APRENDIZAJE</div>
           <div class="report-competencia">
             <strong>COMPETENCIA:</strong> 210601026 - OPERAR HERRAMIENTAS INFORM&Aacute;TICAS Y DIGITALES DE ACUERDO CON
             PROTOCOLOS Y MANUALES T&Eacute;CNICOS
@@ -3364,8 +3355,8 @@
           </div>
           <div class="report-field"><span class="label">Fecha y hora de emisi&oacute;n:</span> <span class="reg-val"
               id="reportDate"></span></div>
-          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"></span>
-          </div>
+          <div class="report-field"><span class="label">Instructor / Evaluador:</span> <span class="reg-val"
+              id="regInstructor"></span></div>
         </div>
       </div>
     </header>
@@ -3400,23 +3391,6 @@
       <div class="report-card">
         <h3 class="report-card-title">Historial de Partidas en el Simulador</h3>
         <div id="reportGameTable"></div>
-      </div>
-      <div class="report-signatures">
-        <div class="report-obs">
-          <strong>Observaciones y Recomendaciones del Instructor / Evaluador:</strong>
-          <div class="obs-lines"></div>
-          <div class="obs-lines" style="margin-top:6px;"></div>
-        </div>
-        <div class="sig-grid">
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Aprendiz</div>
-          </div>
-          <div class="sig-box">
-            <div class="sig-line"></div>
-            <div class="sig-label">Firma del Instructor / Evaluador</div>
-          </div>
-        </div>
       </div>
     </div>
   </div><!-- /#printReport -->
@@ -4261,8 +4235,15 @@
       setReg('regDocumento', reg.documento);
       setReg('regFicha', reg.ficha);
       setReg('regPrograma', reg.programa || 'Programa Técnico en Talento Humano');
-      setReg('regCentro', reg.centro || 'Centro de Gestión Administrativa');
-      setReg('regRegional', reg.regional || 'Regional Distrito Capital');
+      let indexRegistro = null;
+      try {
+        indexRegistro = JSON.parse(localStorage.getItem('sena_registro_aprendiz') || 'null');
+      } catch (error) {
+        console.error('No fue posible cargar el registro de index.html.', error);
+      }
+      setReg('regCentro', (indexRegistro && indexRegistro.centro) || reg.centro || 'Centro de Gestión Administrativa');
+      setReg('regRegional', (indexRegistro && indexRegistro.regional) || reg.regional || 'Regional Distrito Capital');
+      setReg('regInstructor', indexRegistro && indexRegistro.instructor);
 
       const chartsWrap = document.getElementById('reportCharts');
       if (chartsWrap) {
