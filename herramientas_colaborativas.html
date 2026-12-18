@@ -1350,7 +1350,7 @@
       }
 
       .report-org {
-        font-size: 14pt;
+        font-size: 16pt;
         font-weight: 800;
         letter-spacing: 0.5px;
         color: #14213D;
@@ -4231,16 +4231,16 @@
       renderDashboard();
       const reg = getRegistro();
       const setReg = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value || ''; };
-      setReg('regNombre', reg.nombre);
-      setReg('regDocumento', reg.documento);
-      setReg('regFicha', reg.ficha);
-      setReg('regPrograma', reg.programa || 'Programa Técnico en Talento Humano');
       let indexRegistro = null;
       try {
         indexRegistro = JSON.parse(localStorage.getItem('sena_registro_aprendiz') || 'null');
       } catch (error) {
         console.error('No fue posible cargar el registro de index.html.', error);
       }
+      setReg('regNombre', (indexRegistro && indexRegistro.nombre) || reg.nombre);
+      setReg('regDocumento', (indexRegistro && indexRegistro.documento) || reg.documento);
+      setReg('regFicha', (indexRegistro && indexRegistro.ficha) || reg.ficha);
+      setReg('regPrograma', (indexRegistro && indexRegistro.programa) || reg.programa || 'Programa Técnico en Talento Humano');
       setReg('regCentro', (indexRegistro && indexRegistro.centro) || reg.centro || 'Centro de Gestión Administrativa');
       setReg('regRegional', (indexRegistro && indexRegistro.regional) || reg.regional || 'Regional Distrito Capital');
       setReg('regInstructor', indexRegistro && indexRegistro.instructor);
