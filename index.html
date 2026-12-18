@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 
 <head>
@@ -545,18 +545,24 @@
                         </div>
 
                         <div>
-                            <label class="reg-label" for="reg-centro"><i class="fas fa-lock text-[10px] mr-1"></i>Centro
-                                de
-                                formación</label>
-                            <input id="reg-centro" type="text" class="reg-input reg-locked"
-                                value="Centro de Gestión Administrativa" readonly tabindex="-1" />
+                            <label class="reg-label" for="reg-centro">Centro de formación</label>
+                            <input id="reg-centro" name="centro" type="text" class="reg-input"
+                                placeholder="Ej: Centro de Gestión Administrativa" maxlength="80" />
+                            <p class="reg-error" data-error-for="reg-centro"></p>
                         </div>
 
                         <div>
-                            <label class="reg-label" for="reg-regional"><i
-                                    class="fas fa-lock text-[10px] mr-1"></i>Regional</label>
-                            <input id="reg-regional" type="text" class="reg-input reg-locked"
-                                value="Regional Distrito Capital" readonly tabindex="-1" />
+                            <label class="reg-label" for="reg-regional">Regional</label>
+                            <input id="reg-regional" name="regional" type="text" class="reg-input"
+                                placeholder="Ej: Regional Distrito Capital" maxlength="80" />
+                            <p class="reg-error" data-error-for="reg-regional"></p>
+                        </div>
+
+                        <div class="sm:col-span-2">
+                            <label class="reg-label" for="reg-instructor">Instructor</label>
+                            <input id="reg-instructor" name="instructor" type="text" class="reg-input"
+                                placeholder="Nombre del docente / instructor" maxlength="80" />
+                            <p class="reg-error" data-error-for="reg-instructor"></p>
                         </div>
 
                         <div
@@ -2622,6 +2628,21 @@
                 el: document.getElementById('reg-ficha'),
                 check: v => /^\d{5,10}$/.test(v),
                 msg: 'Solo números, entre 5 y 10 dígitos.'
+            },
+            centro: {
+                el: document.getElementById('reg-centro'),
+                check: v => /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9\s'.,()&-]{4,}$/.test(v),
+                msg: 'Escribe el nombre del centro de formación.'
+            },
+            regional: {
+                el: document.getElementById('reg-regional'),
+                check: v => /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9][A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9\s'.,()&-]{3,}$/.test(v),
+                msg: 'Escribe el nombre de la regional.'
+            },
+            instructor: {
+                el: document.getElementById('reg-instructor'),
+                check: v => /^[A-Za-zÁÉÍÓÚÜÑáéíóúüñ'.-]{2,}(\s+[A-Za-zÁÉÍÓÚÜÑáéíóúüñ'.-]{1,})+$/.test(v),
+                msg: 'Escribe el nombre completo del instructor.'
             }
         };
         const lockedTabs = () => document.querySelectorAll('.tab-btn[data-tab]:not([data-tab="registro"])');
@@ -2657,8 +2678,9 @@
                 documento: regFields.documento.el.value.trim(),
                 ficha: regFields.ficha.el.value.trim(),
                 programa: document.getElementById('reg-programa').value,
-                centro: document.getElementById('reg-centro').value,
-                regional: document.getElementById('reg-regional').value
+                centro: regFields.centro.el.value.trim().replace(/\s+/g, ' '),
+                regional: regFields.regional.el.value.trim().replace(/\s+/g, ' '),
+                instructor: regFields.instructor.el.value.trim().replace(/\s+/g, ' ')
             };
             // Compartir el registro con las páginas de cada reto (almacenamiento local + enlace)
             window.aprendiz = aprendiz;
@@ -2698,13 +2720,17 @@
         Object.keys(regFields).forEach(key => {
             const el = regFields[key].el;
             el.addEventListener('input', () => {
-                if (key !== 'nombre') {
+                if (key === 'documento' || key === 'ficha') {
                     el.value = el.value.replace(/\D/g, '');
                 }
                 validateField(key, false);
                 clearTimeout(advanceTimer);
                 const allOk = Object.keys(regFields).every(k => regFields[k].check(regFields[k].el.value.trim()));
-                if (allOk && !aprendiz) {
+                // Centro y Regional son de texto libre: no se avanza solo mientras se escriben
+                const typingFreeText = (key === 'centro' || key === 'regional' || key === 'instructor');
+                if (allOk && !aprendiz && typingFreeText) {
+                    setRegStatus('Datos completos. Presiona "Continuar a LucIA".', false);
+                } else if (allOk && !aprendiz) {
                     setRegStatus('Registro completo. Entrando a LucIA…', false);
                     advanceTimer = setTimeout(() => checkRegistration(true), 900);
                 } else if (!aprendiz) {
